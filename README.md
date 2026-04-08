@@ -16,6 +16,7 @@ Extracted assets from `com.supercell.clashquest_0.441.143-143.apkm`.
 - `metadata/`: original `.meta` and related package metadata files
 - `models/`: original model files plus Blender-importable converted GLBs
 - `shaders/`: `.vsh` and `.fsh` shader files
+- `scripts/`: helper scripts used to organize, convert, merge, import, and render the model assets
 - `supercell_sc/`: original Supercell `.sc` files plus extracted PNG/WEBP outputs
 - `textures/`: original `.ktx` textures and generated PNG previews named `*.ktx2.png`
 - `video/`: MP4 cutscenes/videos
@@ -48,6 +49,15 @@ Extracted assets from `com.supercell.clashquest_0.441.143-143.apkm`.
 - Non-standard files are in `models/glb_nonstandard_FLA2/`.
 - Blender-importable converted files are in `models/glb_converted_blender/`.
 - Full validation report: `models/glb_validation_report.txt`
+
+## Included Scripts
+
+- `scripts/organize_assets.py`: builds the browsable asset-only tree from the extracted package contents
+- `scripts/convert_supercell_fla2_models.py`: converts Supercell `FLA2` GLBs into Blender-importable GLBs
+- `scripts/merge_supercell_animation_glbs.py`: merges compatible animation-only GLBs with their rig GLBs
+- `scripts/import_glb_to_blend.py`: imports a GLB into Blender and saves a `.blend` file
+- `scripts/render_glb_preview_blender.py`: renders a single orbit preview video for a GLB via Blender + ffmpeg
+- `scripts/render_glb_preview_batch.py`: batch-renders preview videos for a directory of GLBs
 
 ## Supercell Extractor
 
