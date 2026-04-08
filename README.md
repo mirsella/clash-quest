@@ -14,7 +14,7 @@ Extracted assets from `com.supercell.clashquest_0.441.143-143.apkm`.
 - `fonts/`: TTF, OTF, BMFont, and font textures
 - `images/`: directly extracted PNG assets
 - `metadata/`: original `.meta` and related package metadata files
-- `models/`: original model files separated into valid standard GLB vs non-standard `FLA2`
+- `models/`: original model files plus Blender-importable converted GLBs
 - `shaders/`: `.vsh` and `.fsh` shader files
 - `supercell_sc/`: original Supercell `.sc` files plus extracted PNG/WEBP outputs
 - `textures/`: original `.ktx` textures and generated PNG previews named `*.ktx2.png`
@@ -46,6 +46,7 @@ Extracted assets from `com.supercell.clashquest_0.441.143-143.apkm`.
 
 - Valid standard GLB files are in `models/glb_standard_valid/`.
 - Non-standard files are in `models/glb_nonstandard_FLA2/`.
+- Blender-importable converted files are in `models/glb_converted_blender/`.
 - Full validation report: `models/glb_validation_report.txt`
 
 ## Supercell Extractor
