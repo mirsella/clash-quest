@@ -1,0 +1,12 @@
+Sig:º35±¨ª>K]9ÕÈ¥è&-@åË¡◊∑{ü€ KàKîîñ»–qëÀg'ì†gÉt¶g|äÓårú¡!¢∆Name,ContentType1,ContentAmount1,ContentType2,ContentAmount2,ContentType3,ContentAmount3,CostType,CostPrice,TID,ImageFileName,ImageExportName,InfoTID,SkipRewardPage,Disabled,BgExportName
+String,String,int,String,int,String,int,String,int,String,String,String,String,boolean,boolean,String
+GoldPack1,Gold,270,,,,,Gems,200,TID_SHOP_GOLD_PACK_1,sc/ui_cards.sc,coins_pouch,TID_INFO_GOLD,TRUE,,shop_bg_default
+GoldPack2,Gold,1200,,,,,Gems,880,TID_SHOP_GOLD_PACK_2,sc/ui_cards.sc,coins_bucket,TID_INFO_GOLD,TRUE,,shop_bg_default
+GoldPack3,Gold,6000,,,,,Gems,4100,TID_SHOP_GOLD_PACK_3,sc/ui_cards.sc,coins_cart,TID_INFO_GOLD,TRUE,,shop_bg_default
+Tokens1,EnergyScroll,5,,,,,Gems,145,TID_SHOP_TOKEN_PACK_1,sc/ui_cards.sc,tokens_few,TID_INFO_ENERGY_SCROLL,TRUE,TRUE,shop_bg_default
+Tokens2,EnergyScroll,10,,,,,Gems,280,TID_SHOP_TOKEN_PACK_2,sc/ui_cards.sc,tokens_pile,TID_INFO_ENERGY_SCROLL,TRUE,TRUE,shop_bg_default
+Tokens3,EnergyScroll,30,,,,,Gems,800,TID_SHOP_TOKEN_PACK_3,sc/ui_cards.sc,tokens_pouch,TID_INFO_ENERGY_SCROLL,TRUE,TRUE,shop_bg_default
+ElixirLootBox1,ElixirLootBox1,1,,,,,Gems,400,TID_SHOP_ELIXIR_LOOT_BOX_1,sc/ui_cards.sc,elixir_loot_box1,TID_INFO_ELIXIR_LOOT_BOX,,TRUE,elixir_bg
+MagicItemBundle1,MagicMissile,1,Shuffle,1,Reinforcement,1,Gems,115,TID_MAGIC_ITEM_BUNDLE_1,sc/ui_cards.sc,magic_item_bundle_01,TID_INFO_MAGIC_ITEM_BUNDLE_1,,,shop_bg_consumable
+MagicItemBundle2,MagicMissile,3,Shuffle,3,Reinforcement,3,Gems,330,TID_MAGIC_ITEM_BUNDLE_2,sc/ui_cards.sc,magic_item_bundle_02,TID_INFO_MAGIC_ITEM_BUNDLE_2,,,shop_bg_consumable
+MagicItemBundle3,MagicMissile,5,Shuffle,5,Reinforcement,5,Gems,530,TID_MAGIC_ITEM_BUNDLE_3,sc/ui_cards.sc,magic_item_bundle_03,TID_INFO_MAGIC_ITEM_BUNDLE_3,,,shop_bg_consumable

@@ -1,0 +1,17 @@
+Sig:g: ·iã˜î¯ %∏6ß”É-¡ñ‰Ä4
+'Ñ‚˜ÜDhÒ / Ñy§—M˚ÿUÒgﬂûw|üÄﬂw—hèÕIqmDefenseValue,MinDefenses,MaxDefenses,NewDefense1,NewDefense2,NewDefense3,NewDefense4,NewDefense5,NewDefense6,NewDefense7,NewDefense8,NewTroop1,NewTroop2,NewTroop3,NewTroop4,NewTroop5,NewTroop6,NewTroop7,NewSpell1,NewSpell2,NewSpell3,NewSpell4,NewSpell5,StageWinReward,DropGold,MinDropElixir,MaxDropElixir,DropEnergy,DropEnergyScroll,DropCap
+int,int,int,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,int,int,int,int,int,int
+0,5,10,GoldStorage,Cannon,EmptyHouse,GoblinTower,,,,,Barbarian,Archer,Wizard,Prince,,,,Step,Retreat,Log,Zap,,ChallengeChest1,0,0,0,0,0,0
+1100,6,10,SpearGoblinEnemy,Barrel,,,,,,,,,,,,,,,,,,,ChallengeChest2,0,0,0,0,0,0
+1300,6,11,Mortar,,,,,,,,,,,,,,,,,,,,ChallengeChest3,0,0,0,0,0,0
+1600,7,11,Xbow,,,,,,,,Goblin,,,,,,,Fireball,,,,,ChallengeChest4,0,0,0,0,0,0
+1900,7,12,,,,,,,,,,,,,,,,,,,,,ChallengeChest5,0,0,0,0,0,0
+2200,7,12,Inferno,,,,,,,,,,,,,,,,,,,,ChallengeChest6,0,0,0,0,0,0
+2500,7,12,,,,,,,,,BabyDragon,,,,,,,Charge,,,,,ChallengeChest7,0,0,0,0,0,0
+2800,7,12,Furnace,,,,,,,,,,,,,,,,,,,,ChallengeChest8,0,0,0,0,0,0
+3200,7,12,Tesla,,,,,,,,,,,,,,,EarthQuake,,,,,ChallengeChest9,0,0,0,0,0,0
+3400,7,12,AirDefense,,,,,,,,,,,,,,,,,,,,ChallengeChest9,0,0,0,0,0,0
+3600,7,12,LavaPupEnemy,,,,,,,,,,,,,,,,,,,,ChallengeChest9,0,0,0,0,0,0
+3800,7,12,WizardTower,,,,,,,,,,,,,,,,,,,,ChallengeChest9,0,0,0,0,0,0
+4000,7,12,DuneDragonEnemy,,,,,,,,Giant,,,,,,,,,,,,ChallengeChest9,0,0,0,0,0,0
+4200,7,12,SkeletonCowardEnemy,,,,,,,,,,,,,,,,,,,,ChallengeChest9,0,0,0,0,0,0

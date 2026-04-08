@@ -1,0 +1,5 @@
+Name,Rig,AppearAnimation,AppearEffect,AppearEffectDelay,DisappearAnimation,DisappearEffect,DisappearEffectDelay,HoldMinMS,IdleAnimation
+String,String,String,String,int,String,String,int,int,string
+BombMiner,sc3d/tunnel_tile.glb,sc3d/tunnel_open_bm.glb,,,sc3d/tunnel_close_dd.glb,,,,sc3d/tunnel_idle.glb
+DuneDragon,sc3d/tunnel_tile.glb,sc3d/tunnel_open_dd.glb,,,sc3d/tunnel_close_dd.glb,,,,sc3d/tunnel_idle.glb
+ScaredSkelly,sc3d/tunnel_tile.glb,sc3d/tunnel_open_dd.glb,,,sc3d/tunnel_close_dd.glb,,,,sc3d/tunnel_idle.glb

@@ -1,0 +1,27 @@
+{
+	"uuid":"238131fe-9282-46d2-9203-02ccb8c854aa",
+	"assetType":"scAssetJSONBundle",
+	"data":{
+		"childKeys":["dunedragon_aim_idle_ground","dunedragon_aim_idle_ground_dust","dunedragon_aim_idle_ground_hole","dunedragon_aim_idle_sandflow_left","dunedragon_aim_idle_sandflow_right","dunedragon_attack","dunedragon_attack_trail_ring","dunedragon_attack_trail_rock","dunedragon_attack_trail_sand","dunedragon_attack_trail_smoke",
+			"dunedragon_buried_idle_dust","dunedragon_buried_idle_frags","dunedragon_buried_idle_smoke","dunedragon_bury_frag","dunedragon_bury_smoke_01","dunedragon_bury_smoke_02","dunedragon_bury_smoke_03"]
+	},
+	"bundled":{
+		"dunedragon_aim_idle_ground":{"uuid":"21fb952f-0000-40f9-b9a8-725ea89af37d","assetType":"MovieClipEmitterData"},
+		"dunedragon_aim_idle_ground_dust":{"uuid":"21fb952f-0000-4032-b25f-9b0473491a8a","assetType":"MovieClipEmitterData"},
+		"dunedragon_aim_idle_ground_hole":{"uuid":"21fb952f-0000-4078-b861-aa4391acfa8f","assetType":"MovieClipEmitterData"},
+		"dunedragon_aim_idle_sandflow_left":{"uuid":"21fb952f-0000-4088-88ee-e91c8fd09df1","assetType":"MovieClipEmitterData"},
+		"dunedragon_aim_idle_sandflow_right":{"uuid":"21fb952f-0000-40fd-bdc7-13f0c5c47784","assetType":"MovieClipEmitterData"},
+		"dunedragon_attack":{"uuid":"21fb952f-0000-4031-b1cc-1cc852b0dd0d","assetType":"MovieClipEmitterData"},
+		"dunedragon_attack_trail_ring":{"uuid":"21fb952f-0000-40b5-b564-f997f4b19436","assetType":"MovieClipEmitterData"},
+		"dunedragon_attack_trail_rock":{"uuid":"21fb952f-0000-40aa-aaa1-f9a1f4ef2048","assetType":"MovieClipEmitterData"},
+		"dunedragon_attack_trail_sand":{"uuid":"21fb952f-0000-4089-8966-099aeee862b9","assetType":"MovieClipEmitterData"},
+		"dunedragon_attack_trail_smoke":{"uuid":"21fb952f-0000-4064-a466-0cefcf90fcbf","assetType":"MovieClipEmitterData"},
+		"dunedragon_buried_idle_dust":{"uuid":"21fb952f-0000-40a8-a887-3089d6e79030","assetType":"MovieClipEmitterData"},
+		"dunedragon_buried_idle_frags":{"uuid":"21fb952f-0000-4001-8140-ae20be2a8471","assetType":"MovieClipEmitterData"},
+		"dunedragon_buried_idle_smoke":{"uuid":"21fb952f-0000-4005-85ab-c87b3a11e942","assetType":"MovieClipEmitterData"},
+		"dunedragon_bury_frag":{"uuid":"21fb952f-0000-40e2-a237-569bd12e66a9","assetType":"MovieClipEmitterData"},
+		"dunedragon_bury_smoke_01":{"uuid":"21fb952f-0000-40ef-af48-de73efe56a65","assetType":"MovieClipEmitterData"},
+		"dunedragon_bury_smoke_02":{"uuid":"21fb952f-0000-40a2-a24a-de73efe66a65","assetType":"MovieClipEmitterData"},
+		"dunedragon_bury_smoke_03":{"uuid":"21fb952f-0000-4055-954c-de73efe76a65","assetType":"MovieClipEmitterData"}
+	}
+}

@@ -1,0 +1,27 @@
+{
+	"uuid":"238131fe-bc63-4ebc-bccf-04101ffc01df",
+	"assetType":"scAssetJSONBundle",
+	"data":{
+		"childKeys":["bomber_frozen_attack_back","bomber_frozen_attack_flake","bomber_frozen_attack_snow","bomber_frozen_attack_swirling","bomber_frozen_attack_twinkle","bomber_frozen_attack_wind","bomber_frozen_explosion_spark","bomber_lv1_frozen_attack_explosion","bomber_lv1_frozen_attack_explosion_decal","bomber_lv1_frozen_attack_explosion_hit",
+			"bomber_lv1_frozen_attack_explosion_smoke_top","bomber_rage_explosion_decal","bomber_rage_explosion_fire","bomber_rage_explosion_smoke_01","bomber_rage_explosion_spark","bomber_rage_trail_smoke_01","bomber_rage_trail_smoke_02"]
+	},
+	"bundled":{
+		"bomber_frozen_attack_back":{"uuid":"21fb952f-25b8-414b-93a5-b81c25a6a06b","assetType":"MovieClipEmitterData"},
+		"bomber_frozen_attack_flake":{"uuid":"21fb952f-45e6-4d22-b69b-d9135b643063","assetType":"MovieClipEmitterData"},
+		"bomber_frozen_attack_snow":{"uuid":"21fb952f-b0ab-4755-9b5f-70c28c5d3020","assetType":"MovieClipEmitterData"},
+		"bomber_frozen_attack_swirling":{"uuid":"21fb952f-0011-4ee0-a064-1e459e9d1c6e","assetType":"MovieClipEmitterData"},
+		"bomber_frozen_attack_twinkle":{"uuid":"21fb952f-adaa-4786-88d0-b892cf54ca73","assetType":"MovieClipEmitterData"},
+		"bomber_frozen_attack_wind":{"uuid":"21fb952f-4b5f-426b-ab54-b26c086693c9","assetType":"MovieClipEmitterData"},
+		"bomber_frozen_explosion_spark":{"uuid":"21fb952f-40cf-49ec-896b-df2061a6eb09","assetType":"MovieClipEmitterData"},
+		"bomber_lv1_frozen_attack_explosion":{"uuid":"21fb952f-8e5e-4542-9201-1aef55b5bf3c","assetType":"MovieClipEmitterData"},
+		"bomber_lv1_frozen_attack_explosion_decal":{"uuid":"21fb952f-f90a-4639-bce7-b1372c333e20","assetType":"MovieClipEmitterData"},
+		"bomber_lv1_frozen_attack_explosion_hit":{"uuid":"21fb952f-96db-477a-bbad-b71f06429d2e","assetType":"MovieClipEmitterData"},
+		"bomber_lv1_frozen_attack_explosion_smoke_top":{"uuid":"21fb952f-803b-497c-ab66-1e964139224f","assetType":"MovieClipEmitterData"},
+		"bomber_rage_explosion_decal":{"uuid":"21fb952f-9e5a-46fe-beb7-299c722ebae6","assetType":"MovieClipEmitterData"},
+		"bomber_rage_explosion_fire":{"uuid":"21fb952f-492e-4f29-a94b-6a6d36a63686","assetType":"MovieClipEmitterData"},
+		"bomber_rage_explosion_smoke_01":{"uuid":"21fb952f-10c9-4b70-b007-eacdb43c7de3","assetType":"MovieClipEmitterData"},
+		"bomber_rage_explosion_spark":{"uuid":"21fb952f-ba2a-489a-9a06-edc2d5efd98f","assetType":"MovieClipEmitterData"},
+		"bomber_rage_trail_smoke_01":{"uuid":"21fb952f-e1be-4e21-a165-1b29c26f33f7","assetType":"MovieClipEmitterData"},
+		"bomber_rage_trail_smoke_02":{"uuid":"21fb952f-28ba-4e08-8860-1b29c26c33f7","assetType":"MovieClipEmitterData"}
+	}
+}

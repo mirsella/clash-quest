@@ -1,0 +1,16 @@
+{
+	"uuid":"238131fe-9666-4fd6-9626-03babe93a921",
+	"assetType":"scAssetJSONBundle",
+	"data":{"childKeys":["inferno_hit_glow","inferno_lv1_aim_idle_glow","inferno_lv1_aim_idle_spark","inferno_lv1_atk_hit","inferno_lv1_atk_loading","inferno_lv2_atk_loading","inferno_lv3_atk_loading","inferno_lv4_atk_loading","inferno_lv5_atk_loading"]},
+	"bundled":{
+		"inferno_hit_glow":{"uuid":"21fb952f-0000-4046-8675-d2b4b6300e38","assetType":"MovieClipEmitterData"},
+		"inferno_lv1_aim_idle_glow":{"uuid":"21fb952f-0000-4035-b531-d8ff8adf874e","assetType":"MovieClipEmitterData"},
+		"inferno_lv1_aim_idle_spark":{"uuid":"21fb952f-0000-4029-a9ee-8a3321fc9893","assetType":"MovieClipEmitterData"},
+		"inferno_lv1_atk_hit":{"uuid":"21fb952f-0000-4095-95ef-f5c2a427216d","assetType":"MovieClipEmitterData"},
+		"inferno_lv1_atk_loading":{"uuid":"21fb952f-0000-40dc-9c02-d1ffb2397182","assetType":"MovieClipEmitterData"},
+		"inferno_lv2_atk_loading":{"uuid":"21fb952f-5bd0-4cfb-bbc2-cf9b05b17303","assetType":"MovieClipEmitterData"},
+		"inferno_lv3_atk_loading":{"uuid":"21fb952f-7406-44b4-b4ab-afab1cceb49d","assetType":"MovieClipEmitterData"},
+		"inferno_lv4_atk_loading":{"uuid":"21fb952f-69a6-4b49-89de-f51792da4757","assetType":"MovieClipEmitterData"},
+		"inferno_lv5_atk_loading":{"uuid":"21fb952f-425a-4542-82ed-412850deb672","assetType":"MovieClipEmitterData"}
+	}
+}

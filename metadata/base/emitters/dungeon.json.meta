@@ -1,0 +1,28 @@
+{
+	"uuid":"238131fe-3b44-47db-9b67-c1dc255a41ad",
+	"assetType":"scAssetJSONBundle",
+	"data":{
+		"childKeys":["dungeon_bottom_water_base","dungeon_bottom_water_base_dis","dungeon_front_water","dungeon_front_water2","dungeon_front_water2_dis","dungeon_front_water_base","dungeon_front_water_base_dis","dungeon_front_water_dis","dungeon_waterSplash_ground_1","dungeon_waterSplash_ground_2",
+			"dungeon_waterSplash_ground_3","dungeon_waterSplash_ground_4","dungeon_waterSpray_1","dungeon_waterSpray_1_dis","dungeon_waterSpray_2","dungeon_waterSpray_2_dis","dungeon_waterSpray_3","dungeon_waterSpray_3_dis"]
+	},
+	"bundled":{
+		"dungeon_bottom_water_base":{"uuid":"21fb952f-6e2f-4b53-ab78-9789b3fe05ec","assetType":"MovieClipEmitterData"},
+		"dungeon_bottom_water_base_dis":{"uuid":"21fb952f-c531-4cdc-b81f-a988eef0f854","assetType":"MovieClipEmitterData"},
+		"dungeon_front_water":{"uuid":"21fb952f-5035-41a4-9308-b73d4f182da2","assetType":"MovieClipEmitterData"},
+		"dungeon_front_water2":{"uuid":"21fb952f-cae0-48a2-b929-3b068f563b46","assetType":"MovieClipEmitterData"},
+		"dungeon_front_water2_dis":{"uuid":"21fb952f-b3c8-4518-bce0-8d1a2668ce7c","assetType":"MovieClipEmitterData"},
+		"dungeon_front_water_base":{"uuid":"21fb952f-a85e-48f9-8ed8-a6baf603e8cf","assetType":"MovieClipEmitterData"},
+		"dungeon_front_water_base_dis":{"uuid":"21fb952f-cb82-4b93-ba1c-b3adc0686c3c","assetType":"MovieClipEmitterData"},
+		"dungeon_front_water_dis":{"uuid":"21fb952f-2d7a-4547-bff6-0eb01e74ad6a","assetType":"MovieClipEmitterData"},
+		"dungeon_waterSplash_ground_1":{"uuid":"21fb952f-0000-4074-b4d9-16d0e8a8847a","assetType":"MovieClipEmitterData"},
+		"dungeon_waterSplash_ground_2":{"uuid":"21fb952f-0000-408d-8dde-16d0e8ab847a","assetType":"MovieClipEmitterData"},
+		"dungeon_waterSplash_ground_3":{"uuid":"21fb952f-0000-40da-9adc-16d0e8aa847a","assetType":"MovieClipEmitterData"},
+		"dungeon_waterSplash_ground_4":{"uuid":"21fb952f-0000-405b-9bd4-16d0e8a5847a","assetType":"MovieClipEmitterData"},
+		"dungeon_waterSpray_1":{"uuid":"21fb952f-89ee-4ae7-91d8-ffa4cbf98665","assetType":"MovieClipEmitterData"},
+		"dungeon_waterSpray_1_dis":{"uuid":"21fb952f-5365-4b10-9075-2eed05e9ecd3","assetType":"MovieClipEmitterData"},
+		"dungeon_waterSpray_2":{"uuid":"21fb952f-f650-413b-8b2c-5d8a393ea083","assetType":"MovieClipEmitterData"},
+		"dungeon_waterSpray_2_dis":{"uuid":"21fb952f-86f1-4d6e-907c-b67091a88817","assetType":"MovieClipEmitterData"},
+		"dungeon_waterSpray_3":{"uuid":"21fb952f-24f7-4f88-af25-da75ee75d48c","assetType":"MovieClipEmitterData"},
+		"dungeon_waterSpray_3_dis":{"uuid":"21fb952f-1fbe-44cc-a91d-451e05f6fa20","assetType":"MovieClipEmitterData"}
+	}
+}

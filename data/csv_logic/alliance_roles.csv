@@ -1,0 +1,7 @@
+Sig:8˙U«åAÖÊ+—–\ÿﬂxíIq&cu†˘;ÉêE∫Oú;á.¢ﬁ7\AöÕá≥$™0‘E÷∆^ÒE£Name,Level,TID,PromoteTID,PromotedTo,DemoteTID,DemotedTo,CanInvite,CanSendMail,CanChangeAllianceSettings,CanAcceptJoinRequest,CanKick,CanPromote,CanDemote
+String,int,String,String,String,String,String,Boolean,Boolean,Boolean,Boolean,Boolean,Boolean,boolean
+NonMember,0,,,,,,,,,,,,
+Member,1,TID_ALLIANCE_ROLE_MEMBER,,Elder,TID_CLAN_DEMOTE_TO_MEMBER,,,,,,,,
+Leader,30,TID_ALLIANCE_ROLE_LEADER,TID_CLAN_PROMOTE_TO_LEADER,,,,true,true,true,true,true,TRUE,TRUE
+Elder,10,TID_ALLIANCE_ROLE_ELDER,TID_CLAN_PROMOTE_TO_ELDER,Co-leader,TID_CLAN_DEMOTE_TO_ELDER,Member,true,true,,true,true,,
+Co-leader,20,TID_ALLIANCE_ROLE_CO_LEADER,TID_CLAN_PROMOTE_TO_CO_LEADER,Leader,,Elder,true,true,true,true,true,TRUE,TRUE

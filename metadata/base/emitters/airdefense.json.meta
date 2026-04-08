@@ -1,0 +1,35 @@
+{
+	"uuid":"238131fe-2789-4247-877a-3f956fcbffb6",
+	"assetType":"scAssetJSONBundle",
+	"data":{
+		"childKeys":["airdefense_lv6_atk_stripe_glow","airdefense_lv7_atk_stripe_glow","airdefense_lv8_atk_fire_01","airdefense_lv8_atk_fire_02","airdefense_lv8_atk_particle","airdefense_lv8_atk_smoke_01","airdefense_lv8_atk_smoke_ring","airdefense_lv8_atk_smoke_ring02","airdefense_lv8_atk_stripe_glow","airdefense_lv8_explosion_fire",
+			"airdefense_lv8_explosion_hit","airdefense_lv8_proj_smoke","airdefense_lv8_proj_smoke_blue","airdefense_lv8_proj_smoke_green","airdefense_lv8_proj_smoke_orange","airdefense_lv8_proj_smoke_purple","airdefense_lv8_proj_trail_01","airdefense_lv8_proj_trail_01_green","airdefense_lv8_proj_trail_02","airdefense_lv8_proj_trail_02_green",
+			"building_airdef_atk_explosion","building_airdef_atk_frags","building_airdef_atk_glow","building_airdef_atk_smoke"]
+	},
+	"bundled":{
+		"airdefense_lv6_atk_stripe_glow":{"uuid":"21fb952f-9d97-4e5d-9d79-641b59f03be9","assetType":"MovieClipEmitterData"},
+		"airdefense_lv7_atk_stripe_glow":{"uuid":"21fb952f-428b-4062-a258-e90c6185aa90","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_atk_fire_01":{"uuid":"21fb952f-c271-4962-a291-9083dc9d27b1","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_atk_fire_02":{"uuid":"21fb952f-2f70-49af-af8f-9083dc9c27b1","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_atk_particle":{"uuid":"21fb952f-de7c-4c5e-9eb3-a9060b1c47ee","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_atk_smoke_01":{"uuid":"21fb952f-5133-4731-b1c3-6f0f8e954f5c","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_atk_smoke_ring":{"uuid":"21fb952f-c466-4544-84b0-31c82cab913b","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_atk_smoke_ring02":{"uuid":"21fb952f-fd9f-4fdd-9d3e-548013fb20e9","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_atk_stripe_glow":{"uuid":"21fb952f-eb5b-41eb-ab43-bcba0b663253","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_explosion_fire":{"uuid":"21fb952f-8eb8-4a2e-aed9-1a1d74d5724c","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_explosion_hit":{"uuid":"21fb952f-24f3-41e4-a40f-2587496afd5d","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_proj_smoke":{"uuid":"21fb952f-1a3c-44da-9a71-297bfb0dc3ab","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_proj_smoke_blue":{"uuid":"21fb952f-4b38-462b-ab7e-9938498252e4","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_proj_smoke_green":{"uuid":"21fb952f-b677-4bf6-b687-4b1fcb367d6f","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_proj_smoke_orange":{"uuid":"21fb952f-b3c8-4a33-b368-b4bfe08ac2ca","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_proj_smoke_purple":{"uuid":"21fb952f-75b3-4135-b5e6-91c3844ba1ad","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_proj_trail_01":{"uuid":"21fb952f-935f-4113-9314-e28b690198ef","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_proj_trail_01_green":{"uuid":"21fb952f-cfb5-45cf-8fe7-4f0ed02754f0","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_proj_trail_02":{"uuid":"21fb952f-2661-41c6-8615-e28b690298ef","assetType":"MovieClipEmitterData"},
+		"airdefense_lv8_proj_trail_02_green":{"uuid":"21fb952f-5ad8-42ba-bae3-36934eeafe4a","assetType":"MovieClipEmitterData"},
+		"building_airdef_atk_explosion":{"uuid":"21fb952f-0000-40d4-9476-b4b0af9192b5","assetType":"MovieClipEmitterData"},
+		"building_airdef_atk_frags":{"uuid":"21fb952f-0000-401e-9eda-95ef603da392","assetType":"MovieClipEmitterData"},
+		"building_airdef_atk_glow":{"uuid":"21fb952f-0000-4020-a014-c63946c7a034","assetType":"MovieClipEmitterData"},
+		"building_airdef_atk_smoke":{"uuid":"21fb952f-0000-401a-9abf-8efbc8a54287","assetType":"MovieClipEmitterData"}
+	}
+}

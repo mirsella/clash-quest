@@ -1,0 +1,35 @@
+{
+	"uuid":"238131fe-d643-4156-9694-2c5b3fdf589a",
+	"assetType":"scAssetJSONBundle",
+	"data":{
+		"childKeys":["tesla_attack_loading_ground_glow_lv3","tesla_attack_loading_ground_glow_lv4","tesla_attack_loading_ground_glow_lv4_2","tesla_attack_loading_ground_glow_lv5","tesla_attack_loading_ground_glow_lv5_2","tesla_attack_loading_ground_glow_lv5_elec","tesla_attack_loading_ground_lv1","tesla_attack_loading_ground_lv2","tesla_attack_loading_ground_lv3","tesla_attack_loading_ground_lv4",
+			"tesla_attack_loading_ground_lv5","tesla_lv1_aim_sparks","tesla_lv1_attack_loading","tesla_lv3_aim_sparks","tesla_lv5_aim_sparks","tesla_shocked","tesla_shocked_2","tesla_shocked_3","tesla_smoke1","tesla_trail_fire_spark_lv1",
+			"tesla_trail_fire_spark_lv2","tesla_trail_fire_spark_lv3","tesla_trail_fire_spark_lv4","tesla_trail_fire_spark_lv5"]
+	},
+	"bundled":{
+		"tesla_attack_loading_ground_glow_lv3":{"uuid":"21fb952f-c810-43e8-a817-61520923399c","assetType":"MovieClipEmitterData"},
+		"tesla_attack_loading_ground_glow_lv4":{"uuid":"21fb952f-a718-4367-a720-61520928399c","assetType":"MovieClipEmitterData"},
+		"tesla_attack_loading_ground_glow_lv4_2":{"uuid":"21fb952f-ae57-4b2e-aeb9-8f914c943817","assetType":"MovieClipEmitterData"},
+		"tesla_attack_loading_ground_glow_lv5":{"uuid":"21fb952f-1417-43b4-b41e-61520927399c","assetType":"MovieClipEmitterData"},
+		"tesla_attack_loading_ground_glow_lv5_2":{"uuid":"21fb952f-1968-4439-b973-ce8d4cdde90f","assetType":"MovieClipEmitterData"},
+		"tesla_attack_loading_ground_glow_lv5_elec":{"uuid":"21fb952f-643e-49c4-8484-0ec163ba41bc","assetType":"MovieClipEmitterData"},
+		"tesla_attack_loading_ground_lv1":{"uuid":"21fb952f-a6e4-45a6-a6ec-b88037a5be71","assetType":"MovieClipEmitterData"},
+		"tesla_attack_loading_ground_lv2":{"uuid":"21fb952f-91db-4d51-9125-da2fa6aa4cbc","assetType":"MovieClipEmitterData"},
+		"tesla_attack_loading_ground_lv3":{"uuid":"21fb952f-fed9-4d9e-9e23-da2fa6a94cbc","assetType":"MovieClipEmitterData"},
+		"tesla_attack_loading_ground_lv4":{"uuid":"21fb952f-b7de-4db7-b728-da2fa6ac4cbc","assetType":"MovieClipEmitterData"},
+		"tesla_attack_loading_ground_lv5":{"uuid":"21fb952f-24dd-4d04-8427-da2fa6ab4cbc","assetType":"MovieClipEmitterData"},
+		"tesla_lv1_aim_sparks":{"uuid":"21fb952f-0000-403b-bb56-9170d47fdd49","assetType":"MovieClipEmitterData"},
+		"tesla_lv1_attack_loading":{"uuid":"21fb952f-0000-4010-90af-b75953b9e655","assetType":"MovieClipEmitterData"},
+		"tesla_lv3_aim_sparks":{"uuid":"21fb952f-cc59-442c-acf4-1b204113e749","assetType":"MovieClipEmitterData"},
+		"tesla_lv5_aim_sparks":{"uuid":"21fb952f-4582-4ea5-a589-c75021fe18c2","assetType":"MovieClipEmitterData"},
+		"tesla_shocked":{"uuid":"21fb952f-0000-4004-8427-ea5e4fd617db","assetType":"MovieClipEmitterData"},
+		"tesla_shocked_2":{"uuid":"21fb952f-2f52-410f-8f39-9e9ec5dfc974","assetType":"MovieClipEmitterData"},
+		"tesla_shocked_3":{"uuid":"21fb952f-9c50-415c-9c37-9e9ec5dec974","assetType":"MovieClipEmitterData"},
+		"tesla_smoke1":{"uuid":"21fb952f-0000-4029-a949-195e7f256e94","assetType":"MovieClipEmitterData"},
+		"tesla_trail_fire_spark_lv1":{"uuid":"21fb952f-623e-48c2-824c-8078d30b94b1","assetType":"MovieClipEmitterData"},
+		"tesla_trail_fire_spark_lv2":{"uuid":"21fb952f-cf3c-480f-8f4b-8078d30a94b1","assetType":"MovieClipEmitterData"},
+		"tesla_trail_fire_spark_lv3":{"uuid":"21fb952f-3c3b-485c-9c49-8078d30994b1","assetType":"MovieClipEmitterData"},
+		"tesla_trail_fire_spark_lv4":{"uuid":"21fb952f-a939-48a9-a947-8078d30894b1","assetType":"MovieClipEmitterData"},
+		"tesla_trail_fire_spark_lv5":{"uuid":"21fb952f-1638-48f6-b645-8078d30794b1","assetType":"MovieClipEmitterData"}
+	}
+}

@@ -1,0 +1,14 @@
+Sig:Oฬ1ิ…ฦÝญ=+—ึ^zู๊_•;ÛaW“|7๋(yว 1F*คcกรIฎนห
+ญ<มู์8…SName,Type,DefaultTurns,Destination,TimeType,AmountType,StackAmount,StackTurns,StackWaitTurn,Effect,ColorMul,ColorAdd,OutlineWidth,OutlineColor,VisualPriority,AnimState,Immunities,ApplyEffect,SpreadChance,SpreadPattern,TID,StatusTID,StatusIconSWF,StatusIconExportName
+string,string,int,string,string,string,boolean,boolean,boolean,string,string,string,int,string,int,string,string,string,int,string,string,string,string,string
+None,NONE,0,NONE,NONE,NONE,,,,,,,,,,,,,,,,,,
+Fire,FIRE,99,HEALTH,EVERYTURN,SUB,true,,,dot_burning,FFBF95,,,,,,,,,,TID_DOT_FIRE_NAME,TID_DOT_FIRE_STATUS,sc/ui.sc,icon_power_battle_fire_common
+Freeze,FREEZE,2,TURNCOUNTER,ONCESHOWTURNS,ADD,,true,true,dot_frozen,9595FF,,,,,,,,,,TID_DOT_FREEZE_NAME,TID_DOT_FREEZE_STATUS,sc/ui.sc,icon_power_battle_freeze_rare
+Hide,HIDE,3,VISIBILITY,ONCESHOWTURNS,NONE,,,,,3F3F3F3F,,,,,,,,,,TID_DOT_HIDE_NAME,TID_DOT_HIDE_STATUS,,
+Poison,POISON,5,HEALTH,EVERYTURN,SUB,,,,dot_poisoned,BFFFBF,,,,,,,,10,3x3,TID_DOT_POISON_NAME,TID_DOT_POISON_STATUS,,
+Heal,HEAL,0,HEALTH,ONCE,ADD,,,,dot_heal,,,,,,,,,,,TID_DOT_HEAL_NAME,TID_DOT_HEAL_STATUS,sc/ui.sc,icon_power_battle_heal_common
+Shock,SHOCK,2,TURNCOUNTER,ONCESHOWTURNS,ADD,,true,,spell_zap_stun,6F95FF,,,,,faint,,,,,TID_DOT_SHOCK_NAME,TID_DOT_SHOCK_STATUS,sc/ui.sc,icon_power_battle_defensezap_rare
+Rage,RAGE,99,DAMAGE,EVERYTURN,PERCENT,,,,rage,,,12,ccff94f2,1,,,,,,TID_DOT_RAGE_NAME,TID_DOT_RAGE_STATUS,sc/ui.sc,icon_power_battle_ragearea_common
+Shield,SHIELD,1,SELFDAMAGE,EVERYTURN,PERCENT,,,,,,,,,,,Fire,,,,TID_DOT_SHIELD_NAME,TID_DOT_SHIELD_STATUS,sc/ui.sc,icon_power_battle_shield_common
+Faint,FAINT,1,TURNCOUNTER,ONCESHOWTURNS,ADD,true,true,true,faint,909090,,,,,faint,,,,,TID_DOT_FAINT_NAME,TID_DOT_FAINT_STATUS,,
+DamageBuff,DAMAGEBUFF,99,DAMAGE,EVERYTURN,ADD,true,,,rage,,,8,ccff94f2,,,,,,,TID_DOT_DAMAGEBUFF_NAME,TID_DOT_DAMAGEBUFF_STATUS,sc/ui.sc,item_barbarian_critical_common

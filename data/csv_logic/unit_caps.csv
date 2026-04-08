@@ -1,0 +1,14 @@
+Sig:9ÜÀıÈ÷ì¶!‘d,+√f	w§¯±≤#˙ªöää(ÄπõoÅÃ+·¯D‹&Ã•úˇ6§∏Ü¨©"W"±ÂÉname,StartCount,CapCountW4,CapCountW3,CapCountW2,CapCountW1,DropEffect,TID,InfoTID,GemCost,Disabled
+string,int,int,int,int,int,String,String,String,int,boolean
+BarbarianCap,12,,,,,GainCrate,TID_CARD_BARBARIAN,TID_CARD_BARBARIAN_CAP,400,
+ArcherCap,10,,,,,GainCrate,TID_CARD_ARCHER,TID_CARD_ARCHER_CAP,400,
+GiantCap,7,,,,,GainCrate,TID_CARD_GIANT,TID_CARD_GIANT_CAP,600,
+WizardCap,9,,,,,GainCrate,TID_CARD_WIZARD,TID_CARD_WIZARD_CAP,400,
+PrinceCap,6,,,,,GainCrate,TID_CARD_PRINCE,TID_CARD_PRINCE_CAP,500,
+PekkaCap,1,,,,,GainCrate,TID_CARD_PEKKA,TID_CARD_PEKKA_CAP,800,
+BomberCap,8,,,,,GainCrate,TID_CARD_BOMBER,TID_CARD_BOMBER_CAP,500,
+GoblinCap,15,,,,,GainCrate,TID_CARD_GOBLIN,TID_CARD_GOBLIN_CAP,300,
+BabyDragonCap,8,,,,,GainCrate,TID_CARD_BABY_DRAGON,TID_CARD_BABY_DRAGON_CAP,500,
+MinionCap,12,,,,,GainCrate,TID_CARD_MINION,TID_CARD_MINION_CAP,300,
+BombMinerCap,10,,,,,GainCrate,TID_CARD_BOMBMINER,TID_CARD_BOMB_MINER_CAP,600,
+HogRiderCap,10,,,,,GainCrate,TID_CARD_HOGRIDER,TID_CARD_HOGRIDER_CAP,600,

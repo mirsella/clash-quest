@@ -1,0 +1,9 @@
+Sig:-æNvª¹LæYòH§Ó$‚†ÛéV
+¬^³^DĞm$¾ŠaÔ>Kn<*ÛåÁ‚Z+t<sş=²éŠname,Cap,TID,InfoTID,destinationBoard,noTargets,type,IconSWF,IconExportName,projectile,effect,areaPattern,level,upgradeCostGold,upgradeCostPoints,damage,freezeTurns,combatValue,DropEffect,animation,menuAnimation,ColorPrimary,ColorSecondary,Targeting,Sound,Disabled,BaseDamageMultiplier,DamageType,FrozenUnitsAllowed,ImageFileName,ImageExportName,CapImageFileName,CapImageExportName,EmptyTilesAllowed
+string,String,string,string,string,int,string,string,string,string,string,string,int,int,int,int,int,int,String,string,string,string,string,string,string,boolean,int,string,boolean,string,string,string,string,boolean
+DebugKillPlayer,,,,player,1,tactics,,,,,,,,,,,,,,,,,,,,,,true,,,,,
+DebugClonePlayer,,,,player,2,tactics,,,,,,,,,,,,,,,,,,,,,,true,,,,,true
+DebugSwapPlayer,,,,player,2,tactics,,,,,,,,,,,,,,,,,,,,,,true,,,,,true
+DebugKillEnemy,,,,enemy,1,tactics,,,,,,,,,,,,,,,,,,,,,,true,,,,,
+DebugCloneEnemy,,,,enemy,2,tactics,,,,,,,,,,,,,,,,,,,,,,true,,,,,true
+DebugSwapEnemy,,,,enemy,2,tactics,,,,,,,,,,,,,,,,,,,,,,true,,,,,true

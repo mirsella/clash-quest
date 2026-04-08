@@ -1,0 +1,4 @@
+Sig:+–vÁÚÎ‰Ú©9®íæo%ğ€NqS0Ğõm•ù¥Ï[Râ Ú×NáEjŠPš!¸Ş¨©8n­h0Name,Base,Promoted,Action,Spell,SpellLevel
+String,String,String,String,String,Int
+BarbarianRune,Barbarian,EliteBarbarian,OnAttackFullGroupRuneSpell,WarCry,2
+GoblinRune,Goblin,FireGoblin,OnAttackFullGroupUnitData,,

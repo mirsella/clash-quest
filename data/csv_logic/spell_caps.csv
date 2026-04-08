@@ -1,0 +1,15 @@
+Sig:ç◊É‚ôDS˝ÃqÜª˛àöïvÈ=ıï’≥ê€ﬂLQÅ¬P√ê¥+[8XÙ¯nÀn_ﬂ”	›}∞
+∞i¥¶Ã	name,StartCount,CapCountW4,CapCountW3,CapCountW2,CapCountW1,DropEffect,TID,InfoTID,GemCost,Disabled
+string,int,int,int,int,int,String,String,String,int,boolean
+FireballCap,2,,,,,GainCrate,TID_CARD_FIREBALL,TID_CARD_FIREBALL_CAP,800,
+ZapCap,4,,,,,GainCrate,TID_CARD_ZAP,TID_CARD_ZAP_CAP,400,
+RetreatCap,5,,,,,GainCrate,TID_CARD_RETREAT,TID_CARD_RETREAT_CAP,250,
+StepCap,3,,,,,GainCrate,TID_CARD_STEP,TID_CARD_STEP_CAP,300,
+ChargeCap,2,,,,,GainCrate,TID_CARD_CHARGE,TID_CARD_CHARGE_CAP,500,
+LogCap,3,,,,,GainCrate,TID_CARD_LOG,TID_CARD_LOG_CAP,600,
+RocketCap,2,,,,,GainCrate,TID_CARD_ROCKET,TID_CARD_ROCKET_CAP,600,
+RushCap,4,,,,,GainCrate,TID_CARD_RUSH,TID_CARD_RUSH_CAP,300,
+HealCap,6,,,,,GainCrate,TID_CARD_HEAL,TID_CARD_HEAL_CAP,300,
+FrontlineCap,4,,,,,GainCrate,TID_CARD_FRONTLINE,TID_CARD_FRONTLINE_CAP,250,
+EarthQuakeCap,3,,,,,GainCrate,TID_CARD_EARTHQUAKE,TID_CARD_EARTHQUAKE_CAP,600,
+SwitchCap,2,,,,,GainCrate,TID_CARD_SWITCH,TID_CARD_SWITCH_CAP,400,

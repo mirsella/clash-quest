@@ -1,0 +1,28 @@
+{
+	"uuid":"238131fe-8509-4b05-8500-4ed3ffb51d72",
+	"assetType":"scAssetJSONBundle",
+	"data":{
+		"childKeys":["ui_clear_ringwave","ui_clear_twinkle","ui_crate_spinning_1","ui_crate_spinning_2","ui_crate_spinning_3","ui_crate_spinning_4","ui_crate_spinning_5","ui_levelbadge_ringwave","ui_levelup_glow","ui_levelup_lights",
+			"ui_levelup_ringwave","ui_levelup_twinkle","ui_levelup_twinkle2","ui_open_crate_behind","ui_open_crate_front","ui_sword_clash_1","ui_sword_clash_2","ui_swordClash"]
+	},
+	"bundled":{
+		"ui_clear_ringwave":{"uuid":"21fb952f-0000-4051-9132-f2b91367350e","assetType":"MovieClipEmitterData"},
+		"ui_clear_twinkle":{"uuid":"21fb952f-0000-40aa-aaa8-a94f4fbcd027","assetType":"MovieClipEmitterData"},
+		"ui_crate_spinning_1":{"uuid":"21fb952f-0000-40d6-96e9-df9bf1a077fb","assetType":"MovieClipEmitterData"},
+		"ui_crate_spinning_2":{"uuid":"21fb952f-0000-4023-a3e8-df9bf19f77fb","assetType":"MovieClipEmitterData"},
+		"ui_crate_spinning_3":{"uuid":"21fb952f-0000-4070-b0e6-df9bf19e77fb","assetType":"MovieClipEmitterData"},
+		"ui_crate_spinning_4":{"uuid":"21fb952f-0000-4055-95f2-df9bf1a577fb","assetType":"MovieClipEmitterData"},
+		"ui_crate_spinning_5":{"uuid":"21fb952f-0000-40a2-a2f0-df9bf1a477fb","assetType":"MovieClipEmitterData"},
+		"ui_levelbadge_ringwave":{"uuid":"21fb952f-0000-40e9-a934-e34a8d2cc1ec","assetType":"MovieClipEmitterData"},
+		"ui_levelup_glow":{"uuid":"21fb952f-0000-4051-91ba-eb776db889a3","assetType":"MovieClipEmitterData"},
+		"ui_levelup_lights":{"uuid":"21fb952f-0000-40d5-9524-739a485dcc46","assetType":"MovieClipEmitterData"},
+		"ui_levelup_ringwave":{"uuid":"21fb952f-0000-400b-8b51-fc027fdc783c","assetType":"MovieClipEmitterData"},
+		"ui_levelup_twinkle":{"uuid":"21fb952f-0000-4060-a019-9c707d4c2c11","assetType":"MovieClipEmitterData"},
+		"ui_levelup_twinkle2":{"uuid":"21fb952f-0000-4056-9606-3f59264b5fca","assetType":"MovieClipEmitterData"},
+		"ui_open_crate_behind":{"uuid":"21fb952f-0000-4025-a58f-e202b2c24dbe","assetType":"MovieClipEmitterData"},
+		"ui_open_crate_front":{"uuid":"21fb952f-0000-4084-847f-eceba84ef02f","assetType":"MovieClipEmitterData"},
+		"ui_sword_clash_1":{"uuid":"21fb952f-0000-403f-bf28-79846372fe69","assetType":"MovieClipEmitterData"},
+		"ui_sword_clash_2":{"uuid":"21fb952f-0000-40f2-b229-79846373fe69","assetType":"MovieClipEmitterData"},
+		"ui_swordClash":{"uuid":"21fb952f-0000-406a-aaa3-1230bf71e5a8","assetType":"MovieClipEmitterData"}
+	}
+}

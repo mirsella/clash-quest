@@ -1,0 +1,6 @@
+Sig:ï.ñ"O|c‘öA…€žÓ"gH}Á´w¢´©¡¨Ð¨ÑJ¿ÂjÏOçÛDAz'±e$svF-EI$ËŠ~«ÅÅwName,RewardIconExportName,TID,RechargeTimeHours,RewardFrameLabel,QueueSize,IslandTransitionQueueFill,DistributeLootToEnemies
+String,String,String,int,String,int,int,boolean
+Gold,,,1,gold,6,6,FALSE
+Elixir,,,4,elixir,3,2,FALSE
+Items,,,8,gear_elixir,3,1,FALSE
+Dungeon,,,24,gem,3,3,FALSE

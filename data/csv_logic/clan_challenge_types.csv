@@ -1,0 +1,5 @@
+Sig:à"÷åJ`Ü˙H‚áYÇ·ç≤€€mÚ=˜ì0ê7Ô¸”ÉzfÖú4Æ:dÔ¶&ìÍg’∏tn§'≈¯Name,ProbabilityWeight,MaxCount,PersistProgress,TroopCount,TacticCount,SpellCount,DraftTacticCount,DraftSpellCount,StageCount,MinutesPerPlayer,RangeMinMultiplier,RangeMaxMultiplier,ExtraClanPointRewardD,ChatAttackStartedTID,ChatAttackEndedTID,ChatCompletedTID
+String,int,int,boolean,int,int,int,int,int,int,int,int,int,int,String,String,String
+Dungeon,20,2,TRUE,4,1,1,1,1,10,30,,,500,TID_CHAT_ATTACK_STARTED_DUNGEON,TID_CHAT_ATTACK_ENDED_DUNGEON,TID_CHAT_COMPLETED_DUNGEON
+SingleStage,20,3,,4,1,1,,,1,30,,,,TID_CHAT_ATTACK_STARTED_SINGLE_STAGE,TID_CHAT_ATTACK_ENDED_SINGLE_STAGE,TID_CHAT_COMPLETED_SINGLE_STAGE
+Boss,20,2,TRUE,100,100,100,,,1,30,60,150,,TID_CHAT_ATTACK_STARTED_BOSS,TID_CHAT_ATTACK_ENDED_BOSS,TID_CHAT_COMPLETED_BOSS

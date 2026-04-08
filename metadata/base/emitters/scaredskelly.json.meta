@@ -1,0 +1,27 @@
+{
+	"uuid":"238131fe-9fb9-491f-9fdb-b55d87696c06",
+	"assetType":"scAssetJSONBundle",
+	"data":{
+		"childKeys":["scaredskelly_lv5_attack","scaredskelly_lv6_attack","scaredskelly_lv6_explosion_hit","scaredskelly_lv6_proj_trail_01","scaredskelly_lv6_proj_trail_02","scaredskelly_lv7_atk_smoke","scaredskelly_lv7_attack","scaredskelly_lv7_explosion_hit","scaredskelly_lv7_proj_hit_smoke","scaredskelly_lv7_proj_trail_01",
+			"scaredskelly_lv7_proj_trail_02","scaredskelly_lv8_atk_smoke","scaredskelly_lv8_attack","scaredskelly_lv8_explosion_hit","scaredskelly_lv8_proj_hit_smoke","scaredskelly_lv8_proj_trail_01","scaredskelly_lv8_proj_trail_02"]
+	},
+	"bundled":{
+		"scaredskelly_lv5_attack":{"uuid":"21fb952f-de60-47fe-bec3-e53ea7c3de3f","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv6_attack":{"uuid":"21fb952f-7569-4b15-9581-f2f36e466c34","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv6_explosion_hit":{"uuid":"21fb952f-ca24-41ea-aaf6-841cf2e454fe","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv6_proj_trail_01":{"uuid":"21fb952f-f5d1-4395-956a-373207f6c725","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv6_proj_trail_02":{"uuid":"21fb952f-3ccd-437c-bc65-373207f3c725","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv7_atk_smoke":{"uuid":"21fb952f-c4b3-4d04-8458-bff7eb69e9f9","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv7_attack":{"uuid":"21fb952f-30b3-4ed0-90bd-c84feed8261d","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv7_explosion_hit":{"uuid":"21fb952f-61b9-42e1-a1fb-71bac62a379b","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv7_proj_hit_smoke":{"uuid":"21fb952f-a7d9-4627-a764-f444aef6a4f6","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv7_proj_trail_01":{"uuid":"21fb952f-2e25-4eee-ae82-1022055e03f4","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv7_proj_trail_02":{"uuid":"21fb952f-48e9-4a28-a869-9cf05969e0c5","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv8_atk_smoke":{"uuid":"21fb952f-ed9d-490d-8d13-75e49bed127f","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv8_attack":{"uuid":"21fb952f-3a7f-48ba-bab2-d6604d8e0fa3","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv8_explosion_hit":{"uuid":"21fb952f-977d-4c37-b7ef-951758ee4bbe","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv8_proj_hit_smoke":{"uuid":"21fb952f-e173-4141-8197-838bb037a595","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv8_proj_trail_01":{"uuid":"21fb952f-c84a-4a68-a8eb-76605d332df0","assetType":"MovieClipEmitterData"},
+		"scaredskelly_lv8_proj_trail_02":{"uuid":"21fb952f-3e32-4d3e-be3f-b961d4bb44e3","assetType":"MovieClipEmitterData"}
+	}
+}

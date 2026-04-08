@@ -1,0 +1,626 @@
+{
+  "SchemaVersion": 2,
+  "inventory": {
+	"levelStats": {
+		"ids": [
+			1000000
+		],
+		"v0": [
+			10
+		]
+	}
+  },
+  "current_puzzle": {
+	"level_data": 1000000,
+	"background_data": 13300008,
+	"levelId": 1,
+	"stageWidth": 3,
+	"stageHeight": 3,
+	"stageCount": 3,
+    "scene": {
+      "version": 2,
+      "random": 517288992,
+      "puzzleScene": {
+        "isEnabled": true,
+        "boardManager": {
+          "boardSequence": [
+            100100000,
+            100100001,
+            100100002,
+            100100003
+          ]
+        },
+        "battleManager": {
+          "draftDatas": []
+        },
+        "deckManager": {
+          "nonRndPulls": [
+            10000001,
+            10000004,
+            10000004,
+            10000000
+          ],
+          "spellCounts": [],
+          "troops": [
+            {
+              "objectType": 8066,
+              "data": 10000001,
+              "hp": 64
+            },
+            {
+              "objectType": 8066,
+              "data": 10000001,
+              "hp": 64
+            },
+            {
+              "objectType": 8066,
+              "data": 10000001,
+              "hp": 64
+            },
+            {
+              "objectType": 8066,
+              "data": 10000001,
+              "hp": 64
+            },
+            {
+              "objectType": 8066,
+              "data": 10000001,
+              "hp": 64
+            },
+            {
+              "objectType": 8066,
+              "data": 10000001,
+              "hp": 64
+            },
+            {
+              "objectType": 8066,
+              "data": 10000000,
+              "hp": 100
+            },
+            {
+              "objectType": 8066,
+              "data": 10000000,
+              "hp": 100
+            },
+            {
+              "objectType": 8066,
+              "data": 10000000,
+              "hp": 100
+            },
+            {
+              "objectType": 8066,
+              "data": 10000000,
+              "hp": 100
+            },
+            {
+              "objectType": 8066,
+              "data": 10000000,
+              "hp": 100
+            },
+            {
+              "objectType": 8066,
+              "data": 10000000,
+              "hp": 100
+            },
+            {
+              "objectType": 8066,
+              "data": 10000000,
+              "hp": 100
+            },
+            {
+              "objectType": 8066,
+              "data": 10000000,
+              "hp": 100
+            },
+            {
+              "objectType": 8066,
+              "data": 10000000,
+              "hp": 100
+            },
+            {
+              "objectType": 8066,
+              "data": 10000003,
+              "hp": 90
+            },
+            {
+              "objectType": 8066,
+              "data": 10000003,
+              "hp": 90
+            },
+            {
+              "objectType": 8066,
+              "data": 10000003,
+              "hp": 90
+            },
+            {
+              "objectType": 8066,
+              "data": 10000003,
+              "hp": 90
+            },
+            {
+              "objectType": 8066,
+              "data": 10000003,
+              "hp": 90
+            },
+            {
+              "objectType": 8066,
+              "data": 10000003,
+              "hp": 90
+            },
+            {
+              "objectType": 8066,
+              "data": 10000004,
+              "hp": 199
+            },
+            {
+              "objectType": 8066,
+              "data": 10000004,
+              "hp": 199
+            },
+            {
+              "objectType": 8066,
+              "data": 10000004,
+              "hp": 199
+            },
+            {
+              "objectType": 8066,
+              "data": 10000004,
+              "hp": 199
+            },
+            {
+              "objectType": 8066,
+              "data": 10000004,
+              "hp": 199
+            },
+            {
+              "objectType": 8066,
+              "data": 10000004,
+              "hp": 199
+            },
+            {
+              "objectType": 8066,
+              "data": 10000004,
+              "hp": 199
+            },
+            {
+              "objectType": 8066,
+              "data": 10000004,
+              "hp": 199
+            }
+          ],
+          "troopTypes": [
+            {
+              "objectType": 8066,
+              "data": 10000001,
+              "hp": 64
+            },
+            {
+              "objectType": 8066,
+              "data": 10000000,
+              "hp": 100
+            },
+            {
+              "objectType": 8066,
+              "data": 10000003,
+              "hp": 90
+            },
+            {
+              "objectType": 8066,
+              "data": 10000004,
+              "hp": 199
+            }
+          ]
+        },
+        "bossManager": {
+          "seqUpdated": false
+        },
+        "levelRandom": -2081141791,
+        "itemPowerRandom": 1983686583,
+        "targetingRandom": 1983686583,
+        "bossRandom": 1983686583,
+        "boardNextId": 4,
+		"board": 
+		[
+			{
+				"id": 100100000,
+				"data": 10200000,
+				"y": -1,
+				"team": 1,
+				"width": 3,
+				"height": 3,
+				"visible": true,
+				"overlapBack": true,
+				"tileMapWidth": 3,
+				"tileMapHeight": 4
+			},
+			{
+				"id": 100100001,
+				"data": 10200000,
+				"y": -5,
+				"width": 3,
+				"height": 3,
+				"segment": 1,
+				"visible": true,
+				"overlapFront": true,
+				"backWall": true,
+				"backWallLevel": 1,
+				"tileMapWidth": 3,
+				"tileMapHeight": 5
+			},
+			{
+				"id": 100100002,
+				"data": 10200000,
+				"y": -9,
+				"width": 3,
+				"height": 3,
+				"segment": 2,
+				"backWall": true,
+				"frontWall": true,
+				"backWallLevel": 1,
+				"tileMapWidth": 3,
+				"tileMapHeight": 5,
+				"wall": 1
+			},
+			{
+				"id": 100100003,
+				"data": 10200000,
+				"y": -12,
+				"width": 3,
+				"height": 3,
+				"segment": 3,
+				"frontWall": true,
+				"tileMapWidth": 3,
+				"tileMapHeight": 4,
+				"wall": 1
+			}
+		],
+        "unitNextId": 50,
+        "unit": [
+          {
+            "id": 100200000,
+            "data": 10000001,
+            "y": 1,
+            "team": 1,
+            "hp": 64,
+            "angle": 270,
+            "atkCntDwn": 2,
+            "nAtks": 1,
+            "board": 100100000,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200001,
+            "data": 10000003,
+            "y": 2,
+            "team": 1,
+            "hp": 90,
+            "angle": 270,
+            "atkCntDwn": 1,
+            "nAtks": 1,
+            "board": 100100000,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200002,
+            "data": 10000003,
+            "y": 3,
+            "team": 1,
+            "hp": 90,
+            "angle": 270,
+            "atkCntDwn": 1,
+            "nAtks": 1,
+            "board": 100100000,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200003,
+            "data": 10000001,
+            "x": 1,
+            "y": 1,
+            "team": 1,
+            "hp": 64,
+            "angle": 270,
+            "atkCntDwn": 2,
+            "nAtks": 1,
+            "board": 100100000,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200004,
+            "data": 10000003,
+            "x": 1,
+            "y": 2,
+            "team": 1,
+            "hp": 90,
+            "angle": 270,
+            "atkCntDwn": 1,
+            "nAtks": 1,
+            "board": 100100000,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200005,
+            "data": 10000001,
+            "x": 1,
+            "y": 3,
+            "team": 1,
+            "hp": 64,
+            "angle": 270,
+            "atkCntDwn": 3,
+            "nAtks": 1,
+            "board": 100100000,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200006,
+            "data": 10000001,
+            "x": 2,
+            "y": 1,
+            "team": 1,
+            "hp": 64,
+            "angle": 270,
+            "atkCntDwn": 1,
+            "nAtks": 1,
+            "board": 100100000,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200007,
+            "data": 10000003,
+            "x": 2,
+            "y": 2,
+            "team": 1,
+            "hp": 90,
+            "angle": 270,
+            "atkCntDwn": 1,
+            "nAtks": 1,
+            "board": 100100000,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200008,
+            "data": 10000000,
+            "x": 2,
+            "y": 3,
+            "team": 1,
+            "hp": 100,
+            "angle": 270,
+            "atkCntDwn": 2,
+            "nAtks": 1,
+            "board": 100100000,
+            "movePattern": {
+              "d": 0
+            },
+            "tgX": 200,
+            "tgY": 300
+          },
+          {
+            "id": 100200009,
+            "data": 11400002,
+            "y": 3,
+            "hp": 100,
+            "atkCntDwn": 3,
+            "nAtks": 1,
+            "board": 100100001,
+            "usedFlg": false,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200010,
+            "data": 11400000,
+            "x": 1,
+            "y": 2,
+            "hp": 70,
+            "atkCntDwn": 1,
+            "board": 100100001,
+            "usedFlg": false,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200011,
+            "data": 11400002,
+            "x": 1,
+            "y": 3,
+            "hp": 100,
+            "atkCntDwn": 3,
+            "nAtks": 1,
+            "board": 100100001,
+            "usedFlg": false,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200012,
+            "data": 11400002,
+            "x": 2,
+            "y": 3,
+            "hp": 100,
+            "atkCntDwn": 3,
+            "nAtks": 1,
+            "board": 100100001,
+            "usedFlg": false,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200016,
+            "data": 11400000,
+			"y": 1,
+            "hp": 70,
+            "atkCntDwn": 1,
+            "board": 100100002,
+            "usedFlg": false,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200017,
+            "data": 11400002,
+            "y": 3,
+            "hp": 100,
+            "atkCntDwn": 1,
+            "nAtks": 1,
+            "board": 100100002,
+            "usedFlg": false,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200018,
+            "data": 11400002,
+            "x": 1,
+            "y": 2,
+            "hp": 100,
+            "atkCntDwn": 2,
+            "nAtks": 1,
+            "board": 100100002,
+            "usedFlg": false,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200019,
+            "data": 11400002,
+            "x": 2,
+            "y": 3,
+            "hp": 100,
+            "atkCntDwn": 1,
+            "nAtks": 1,
+            "board": 100100002,
+            "usedFlg": false,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200020,
+            "data": 11400002,
+            "y": 1,
+            "hp": 100,
+            "atkCntDwn": 3,
+            "nAtks": 1,
+            "board": 100100003,
+            "usedFlg": false,
+            "movePattern": {
+              "d": 0
+            }
+          },
+          {
+            "id": 100200021,
+            "data": 11400015,
+            "x": 1,
+            "hp": 150,
+            "atkCntDwn": 1,
+            "nAtks": 1,
+            "board": 100100003,
+            "usedFlg": false,
+            "movePattern": {
+              "d": 0
+            }
+          },
+		{
+			"id": 100200030,
+			"data": 11400001,
+			"hp": 80,
+			"angle": 270,
+			"atkCntDwn": 1,
+			"board": 100100001,
+			"movePattern": 
+			{
+				"d": 0
+			}
+		},
+		{
+			"id": 100200031,
+			"data": 11400001,
+			"x": 1,
+			"hp": 80,
+			"angle": 270,
+			"atkCntDwn": 1,
+			"board": 100100001,
+			"movePattern": 
+			{
+				"d": 0
+			}
+		},
+		{
+			"id": 100200032,
+			"data": 11400001,
+			"x": 2,
+			"hp": 80,
+			"angle": 270,
+			"atkCntDwn": 1,
+			"board": 100100001,
+			"movePattern": 
+			{
+				"d": 0
+			}
+		},
+		{
+			"id": 100200033,
+			"data": 11400001,
+			"hp": 80,
+			"angle": 270,
+			"atkCntDwn": 1,
+			"board": 100100002,
+			"movePattern": 
+			{
+				"d": 0
+			}
+		},
+		{
+			"id": 100200034,
+			"data": 11400001,
+			"x": 1,
+			"hp": 80,
+			"angle": 270,
+			"atkCntDwn": 1,
+			"board": 100100002,
+			"movePattern": 
+			{
+				"d": 0
+			}
+		},
+		{
+			"id": 100200035,
+			"data": 11400001,
+			"x": 2,
+			"hp": 80,
+			"angle": 270,
+			"atkCntDwn": 1,
+			"board": 100100002,
+			"movePattern": 
+			{
+				"d": 0
+			}
+		}
+        ]
+      }
+    }
+  }
+}

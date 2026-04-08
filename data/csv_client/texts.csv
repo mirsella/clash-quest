@@ -1,0 +1,1817 @@
+tid,EN,DE
+string,string,string
+TID_LOADING,Loading,Lädt
+TID_UPDATING_CONTENT,Updating,Aktualisiert
+TID_SHUTDOWN_STARTED,A short maintenance break is coming up in a few minutes. The game can't be played during the break.,In ein paar Minuten gibt es eine kurze Wartungspause. Während dieser Pause kann das Spiel nicht gespielt werden.
+TID_NAME_CHANGED_SUCCESS,Your account has a new name,Dein Konto hat einen neuen Namen.
+TID_SETTINGS,Settings,Einstellungen
+TID_DAY,DAY,TAG
+TID_AMOUNT_OUT_OF_MAX,<amount> / <max>,<amount>/<max>
+TID_LEVEL,Level,Level
+TID_LEVEL_NUMBER,Level <num>,Level <num>
+TID_HIT_POINTS,Health: <total>,Trefferpunkte <total>
+TID_HIT_POINTS_CURRENT,Health: <current>/<total>,Trefferpunkte <current>/<total>
+TID_DAMAGE,Damage: <damage>,Schaden <damage>
+TID_DAMAGE_X_N,Damage: <damage> x <count>,Schaden <damage> x <count>
+TID_DAMAGE_MAX_HEALTH,Damage: One-shot,
+TID_QUEST_TARGET,Target of a Quest. Destroy for extra reward!,"Ziel für eine Quest. Zerstören, um eine zusätzliche Belohnung zu erhalten!"
+TID_ATTACK_COUNTER_IMMEDIATE,Will attack after your turn!,Greift nach deinem Zug an!
+TID_ATTACK_COUNTER,Will attack in <number> turns,Greift in <number> Zügen an.
+TID_MOVES,MOVES,ZÜGE
+TID_TRIES,Tries:,Versuche:
+TID_POPUP_EXIT_GAME_TITLE,Exit game,Spiel verlassen
+TID_POPUP_EXIT_GAME_TEXT,Are you sure you want to exit the game?,Möchtest du das Spiel wirklich verlassen?
+TID_BUTTON_YES,Yes,Ja
+TID_BUTTON_NO,No,Nein
+TID_BUTTON_OKAY,Okay,Okay
+TID_BUTTON_CANCEL,Cancel,Abbrechen
+TID_BUTTON_RETRY,Retry,Erneut versuchen
+TID_BUTTON_REFILL,Refill,Auffüllen
+TID_BUTTON_CONFIRM,Confirm,Bestätigen
+TID_BUTTON_CONNECT_ONLINE,Connect,Verbinden
+TID_BUTTON_RANK,Rank:,Rang:
+TID_BUTTON_USE_CONSUMABLE,Use,
+TID_BUTTON_FRIENDS,Friends,
+TID_BUTTON_NEWS,News,
+TID_BUTTON_EXIT_PUZZLE,Done,
+TID_BUTTON_PUZZLE_TRY_AGAIN,Try again,
+TID_BUTTON_PUZZLE_CONTINUE,Continue,
+TID_BUTTON_CLAN_KICK_OUT,Kick Out,
+TID_BUTTON_CLAN_PROMOTE,Promote,
+TID_BUTTON_CLAN_DEMOTE,Demote,
+TID_BUTTON_CLAN_SETTINGS_SAVE,Save,
+TID_ERROR_POP_UP_WRONG_CLIENT_VERSION_TITLE,Update Game,Spiel aktualisieren
+TID_ERROR_POP_UP_WRONG_CLIENT_VERSION,Click button to update the game,"Schaltfläche tippen, um das Spiel zu aktualisieren."
+TID_ERROR_POP_UP_WRONG_CLIENT_VERSION_BUTTON,Update,Update
+TID_ERROR_POP_UP_OUT_OF_SYNC_TITLE,OUT OF SYNC,SYNCHRONISIERUNGSFEHLER
+TID_ERROR_POP_UP_OUT_OF_SYNC,Something went wrong and the game is out of sync. Chillax!,Etwas ist schiefgelaufen und das Spiel ist nicht mehr synchronisiert. Keine Sorge!
+TID_ERROR_POP_UP_OUT_OF_SYNC_BUTTON,Reload,Neu laden
+TID_NO_PUZZLE_ENERGY,Out of Energy...,Energie vollständig verbraucht ...
+TID_NEXT_ENERGY_TIMER,Next life in:,Nächstes Leben in:
+TID_COST_FREE,FREE,GRATIS
+TID_EXTRA_MOVES,Buy extra moves for:,Kaufe zusätzliche Züge für:
+TID_LEVEL_FAILED_NO_MOVES,No possible moves left!,Keine möglichen Züge übrig!
+TID_LEVEL_FAILED_TITLE,Puzzle Failed!,Rätsel nicht geschafft!
+TID_LEVEL_COMPLETE,Well played!,Gut gespielt!
+TID_LEVEL_COMPLETE_TITLE,Puzzle Complete!,Rätsel komplett!
+TID_LEVEL_START_TITLE,Let's Go!,Los geht‘s!
+TID_LEVEL_START,Goal:,Ziel:
+TID_LEADERBOARD,Leaderboard,Bestenliste
+TID_NAME_INSTRUCTIONS,Pick a name you like. This is how other players will see you!,Such dir einen Namen aus. Er wird für andere Spieler sichtbar sein!
+TID_GIVE_NAME_TITLE,My name is...,Mein Name ist ...
+TID_BUTTON_DONE,Done,Fertig
+TID_NAME_TOO_SHORT,Name is too short!,Name zu kurz!
+TID_INVALID_NAME,Invalid name! Please try another one.,Ungültiger Name! Bitte versuche es mit einem anderen.
+TID_ENTER_NAME_TITLE,Enter Name,Namen eingeben
+TID_UNLOCK_LEVEL,Unlock after Puzzle Level,Freischalten ab Rätsel-Level
+TID_UNLOCK_LEVEL_WITH_NUMBER,Unlock after Puzzle Level <LEVEL>,Freischalten ab Rätsel-Level <LEVEL>
+TID_GEMS,Gems,Juwelen
+TID_PUZZLE_ENERGY,Energy,Energie
+TID_ENERGY_FULL,Full,Voll
+TID_INFINITE_PUZZLE_ENERGY_TIME,Infinite Energy,Unbegrenzte Energie
+TID_TIME_DAYS,d,T.
+TID_TIME_HOURS,h,Std.
+TID_TIME_MINS,m,Min.
+TID_TIME_SECS,s,Sek.
+TID_QUIT_PUZZLE,Leave Battle?,Kampf verlassen?
+TID_QUIT_PUZZLE_TEXT,Leave this battle and return to main menu?\n\nYou will lose your progress in this level.,Kampf verlassen und zum Hauptmenü zurückkehren?\n\nDu behältst deine bisher gesammelte Beute.
+TID_BUTTON_PLAY_ON,Cancel,Abbrechen
+TID_BUTTON_QUIT,Leave,Verlassen
+TID_INFO_POP_UP_TOS_PP_TITLE,Important Notice,Wichtiger Hinweis
+TID_INFO_POP_UP_TOS_PP_NOTE,"Clash Quest is free to play, but you can speed up progress with in-app purchases (you can disable this in your device settings). Tap Okay to accept our <TOS>Terms</TOS> and <PP>Privacy Policy</PP>.","Clash Quest ist kostenlos spielbar, aber durch In-App-Käufe kann dein Fortschritt beschleunigt werden. Dies kannst du in den Einstellungen deines Geräts deaktivieren. Tippe auf Okay, um unsere <TOS>Nutzungsbedingungen</TOS> und <PP>Datenschutzrichtlinien</PP> zu akzeptieren."
+TID_INFO_POP_UP_TOS_PP_NOTE_ANDROID,"Clash Quest is free to play, but you can speed up progress with in-app purchases (to disable this, set up password protection in your Google Play Store app settings). Tap Okay to accept our <TOS>Terms</TOS> and <PP>Privacy Policy</PP>.","Clash Quest ist kostenlos spielbar, aber durch In-App-Käufe kann dein Fortschritt beschleunigt werden. Wenn du nichts kaufen willst, richte den Passwortschutz für Käufe in den App-Einstellungen des Google Play Stores ein. Tippe auf Okay, um unsere <TOS>Nutzungsbedingungen</TOS> und <PP>Datenschutzrichtlinien</PP> zu akzeptieren."
+TID_INFO_POP_UP_TOS_PP_BUTTON1,Okay,Okay
+TID_INFO_POP_UP_TOS_PP_BUTTON2,Terms of Service,Nutzungsbedingungen
+TID_INFO_POP_UP_IAP_NOTE_TITLE,Important Notice,Wichtiger Hinweis
+TID_INFO_POP_UP_IAP_NOTE,"Clash Quest is free to play, but you can speed up progress with in-app purchases (you can disable this in your device settings). Tap Okay to accept our Terms and Privacy Policy.","Clash Quest ist kostenlos spielbar, aber durch In-App-Käufe kann dein Fortschritt beschleunigt werden. Dies kannst du in den Einstellungen deines Geräts deaktivieren. Tippe auf Okay, um unsere Nutzungsbedingungen und Datenschutzrichtlinien zu akzeptieren."
+TID_INFO_POP_UP_IAP_NOTE_BUTTON,Okay,Okay
+TID_CONTACT_US_WELCOME_TEXT,Hello!,Hallo!
+TID_SELFHELP_UNAVAILABLE,Help and Support is unavailable right now. Please try later.,Hilfe und Support stehen momentan nicht zur Verfügung. Bitte versuche es später erneut.
+TID_MUSIC_ON,Music ON,Musik AN
+TID_MUSIC_OFF,Music OFF,Musik AUS
+TID_SOUNDS_ON,Sounds ON,Soundeffekte AN
+TID_SOUNDS_OFF,Sounds OFF,Soundeffekte AUS
+TID_ON,ON,AN
+TID_OFF,OFF,AUS
+TID_SOUNDS,Sound Effects,Soundeffekte
+TID_MUSIC,Music,Musik
+TID_BUTTON_CONNECT,Connect,Verbinden
+TID_WAITING_FOR_PENDING_TRANSACTION,Waiting for pending transaction,Warte auf ausstehende Transaktion.
+TID_HUD_ENERGY,<VALUE>,<VALUE>
+TID_HUD_ENERGY_LONG,<VALUE><cAABED0>/<MAXVALUE></c>,<VALUE><cAABED0>/<MAXVALUE></c>
+TID_RATE_APP_TITLE,Rate Clash Quest,Bewerte Clash Quest
+TID_RATE_APP_MESSAGE,Please rate or review Clash Quest on App Store to give us valuable feedback!,Bitte bewerte Clash Quest im App Store oder schreibe eine Rezension. Dein Feedback ist sehr wertvoll für uns!
+TID_RATE_APP_MESSAGE_ANDROID,Please rate or review Clash Quest on Play Store to give us valuable feedback!,Bitte bewerte Clash Quest im Play Store oder schreibe eine Rezension. Dein Feedback ist sehr wertvoll für uns!
+TID_BUTTON_RATE_APP_LATER,Later,Später
+TID_BUTTON_RATE_APP_REVIEW,Review,Bewerten
+TID_BUTTON_RATE_APP_NEVER,Never,Nie
+TID_BIND_TO_NEW_GAMECENTER_ACCOUNT_TITLE,New Game Center login,Neue Game Center-Anmeldung
+TID_BIND_TO_NEW_GAMECENTER_ACCOUNT,Do you want to save your current game on this Game Center account?,Möchtest du dein aktuelles Spiel auf diesem Game Center-Konto speichern?
+TID_GOOGLE_SERVICE_BOUND_TO_OTHER_ACCOUNT_TITLE,Google Account Alert,Google-Konto-Meldung
+TID_BOUND_TO_OTHER_ACCOUNT_LOAD_VILLAGE_TITLE,Load game?,Spiel laden?
+TID_BUTTON_VILLAGE_LOAD,Load,Laden
+TID_GAMECENTER_BOUND_TO_OTHER_ACCOUNT_TITLE,Game Center Alert,Game Center-Meldung
+TID_GOOGLE_SERVICE_BOUND_TO_OTHER_ACCOUNT,Do you want to load another account? Warning: progress in the current game will be lost.,
+TID_GAMECENTER_BOUND_TO_OTHER_ACCOUNT,Do you want to load another account? Warning: progress in the current game will be lost.,
+TID_CANNOT_SWITCH_TO_ACCOUNT_WITHOUT_SUPERCELL_ID,Do you want to load the account connected to your Supercell ID? Log in to do so.,
+TID_GOOGLE_ACCOUNT_ALREADY_BOUND,Google Play Sign-In failed! Your Google account is already associated with another game account.,Anmeldung bei Google Play fehlgeschlagen! Dein Google-Konto ist bereits mit einem anderen Spielkonto verknüpft.
+TID_CREDITS_BUTTON,Credits,Mitwirkende
+TID_ADVANCED_SETTINGS,More settings,
+TID_DELETE_ACCOUNT_BUTTON,Delete My Account,
+TID_SETTINGS_ON,On,
+TID_SETTINGS_OFF,Off,
+TID_LANGUAGE_BUTTON,Language,
+TID_ABOUT,Credits\n\n<names>\n\nClash Quest <version>\nCopyright 2021-2022 Supercell Ltd. All Rights Reserved.\nUS Patent Pending\nAll use of this software is subject to Terms and Conditions and Privacy Policy at www.supercell.com,"Mitwirkende\n\n<names>\n\nClash Quest <version>\nCopyright 2021 Supercell Ltd. Alle Rechte vorbehalten.\nUS-Patent ausstehend\nJegliche Nutzung der Software unterliegt den Nutzungsbedingungen und Datenschutzrichtlinien, die unter www.supercell.com einsehbar sind."
+TID_LANGUAGE_SCREEN_TITLE,Select Language,
+TID_NOT_ENOUGH_PUZZLE_ENERGY,Not enough Energy to play puzzle,"Nicht genug Energie, um Rätsel zu spielen"
+TID_NOT_ENOUGH_FARM_ENERGY_TITLE,Out of Farm Energy,Farmenergie vollständig verbraucht
+TID_HINT_WELCOME,"Loading Barbarians, Archers, Wizards etc.","Lädt Barbaren, Bogenschützinnen, Magier, etc."
+TID_POPUP_NOT_ENOUGH_COINS_TITLE,Not enough gold,Nicht genug Gold
+TID_POPUP_NOT_ENOUGH_COINS_TEXT,Use Gems to buy missing gold?,"Juwelen verwenden, um fehlendes Gold zu kaufen?"
+TID_POPUP_NOT_ENOUGH_GEMS_TITLE,Not enough Gems,Nicht genug Juwelen
+TID_POPUP_NOT_ENOUGH_GEMS_TEXT,More Gems are needed.\nGo to the Gem Shop?,Mehr Juwelen benötigt.\nZum Juwelen-Shop gehen?
+TID_POPUP_NOT_ENOUGH_GEMS_BUY_TEXT,Wanna buy some more?,
+TID_POPUP_NOT_ENOUGH_RESOURCES_TITLE,Not enough resources,
+TID_POPUP_NOT_ENOUGH_RESOURCES_TEXT,Use Gems to buy missing resources?,
+TID_SPEEDUP_TITLE,Complete now?,Jetzt abschließen?
+TID_SPEEDUP_COST,Speed up cost:,Kosten für Beschleunigung:
+TID_UNLOCKS,UNLOCKED!,FREIGESCHALTET!
+TID_SEASON_COMPLETE_TITLE,Season complete,Saison abgeschlossen.
+TID_SEASON_COMPLETE_TEXT,Congrats for completing a season!,Herzlichen Glückwunsch zum Abschließen der Saison!
+TID_SEASON_COMPLETE_GOODS_SOLD_TEXT,GOLD FROM MARKET,GOLD VOM MARKT
+TID_SELL_BUTTON,SELL,VERKAUFEN
+TID_DEFAULT_SEARCH_TEXT,Type Clan name to search,HIER NAMEN EINGEBEN
+TID_MEMBERS,Members,Mitglieder
+TID_TAB_BUTTON_ALLIANCE_CHAT,Chat,Chat
+TID_TAB_BUTTON_ALLIANCE_SEARCH,Search,Suchen
+TID_TAB_BUTTON_ALLIANCE_MEMBERS,Members,Mitglieder
+TID_CLAN_MEMBERS_ONLINE,Members online <NUM>/<SIZE>,<cF3F2C8>Mitglieder online:</c> <NUM>/<SIZE>
+TID_SORT_BY,View:,
+TID_SEASON_SCORE,Season score:,
+TID_SEASON_TOTAL_SCORE,Total score:,
+TID_SORT_BY_SEASON_SCORE_TOTAL,Points this Season,
+TID_SORT_BY_SEASON_SCORE_TODAY,Points Today,
+TID_SORT_BY_QUEST_PROGRESS,Quest Progress,
+TID_SORT_BY_JOIN_REQUESTS,Join requests,
+TID_PROGRESS_MAP_FINISHED,Quests finished,
+TID_NH_MEMBERS_ONLINE,Members online:,Mitglieder online:
+TID_CLAN_CREATE_TITLE,Create a Clan!,Clan gründen
+TID_CLAN_EDIT_TITLE,Edit,
+TID_NH_NAME,Clan Name,Clanname
+TID_NH_DESCRIPTION,Clan Description,Clanbeschreibung
+TID_LEAVE,Leave,Verlassen
+TID_JOIN,Join,Beitreten
+TID_CLAN_JOIN_FAIL_BANNED,"You were kicked from <CLAN_NAME>, cannot rejoin for <BAN_TIME_REMAINING>",
+TID_CLAN_JOIN_FAIL_CLOSED,Clan is closed!,
+TID_ALLIANCE_LEFT,Left clan!,Clan wurde verlassen!
+TID_ALLIANCE_KICKED_OUT,Kicked out from clan!,
+TID_ALLIANCE_CREATED,Clan created!,Clan wurde gegründet!
+TID_ALLIANCE_JOINED,Joined clan!,Clan beigetreten!
+TID_DEFAULT_ALLIANCE_NAME,INSERT NAME HERE,HIER NAMEN EINGEBEN
+TID_DEFAULT_ALLIANCE_DESCRIPTION,INSERT DESCRIPTION HERE,HIER BESCHREIBUNG EINGEBEN
+TID_TOO_SHORT_ALLIANCE_NAME,Clan name too short,Clanname zu kurz
+TID_ALLIANCE_ROLE_MEMBER,Member,Mitglied
+TID_ALLIANCE_ROLE_LEADER,Leader,Anführer
+TID_ALLIANCE_ROLE_ELDER,Elder,
+TID_ALLIANCE_ROLE_CO_LEADER,Co-Leader,Vize-Anführer
+TID_PROMOTE,Promote,Befördern
+TID_DEMOTE,Demote,Herabstufen
+TID_KICK,Kick,Rauswerfen
+TID_KICK_MESSAGE_TITLE,Kick Out?,
+TID_KICK_MESSAGE_TEXT,Kick out <NAME> from the clan?,
+TID_KICK_RESULT_SUCCESS,Member kicked out successfully.,
+TID_PROMOTE_TITLE,Promote?,
+TID_CLAN_PROMOTE_TO_LEADER,Promote <NAME> to Leader? You will lose Leader role.,
+TID_CLAN_PROMOTE_TO_ELDER,Promote <NAME> to Elder?,
+TID_CLAN_PROMOTE_TO_CO_LEADER,Promote <NAME> to Co-Leader?,
+TID_DEMOTE_TITLE,Demote?,
+TID_CLAN_DEMOTE_TO_MEMBER,Demote <NAME> to Member?,
+TID_CLAN_DEMOTE_TO_ELDER,Demote <NAME> to Elder?,
+TID_STREAM_SENDER_YOU,You,Du
+TID_STREAM_ENTRY_AGE,<time> ago,vor <time>
+TID_STREAM_EVENT_JOINED,<name> joined.,<name> ist dem Clan beigetreten.
+TID_STREAM_EVENT_LEFT,<name> left.,<name> hat den Clan verlassen.
+TID_STREAM_EVENT_KICKED,Was kicked from clan by <name>.,<name> wurde aus dem Clan geworfen.
+TID_STREAM_EVENT_PROMOTED,Promoted by <name>.,<name> wurde befördert.
+TID_STREAM_EVENT_DEMOTED,Demoted by <name>.,<name> wurde herabgestuft.
+TID_STREAM_EVENT_ACCEPTED,Was accepted to clan by <name>.,<name> wurde in den Clan aufgenommen.
+TID_ALLIANCE_LEAVE_CONFIRMATION_TITLE,Leave clan?,Clan verlassen?
+TID_ALLIANCE_LEAVE_CONFIRMATION,Do you really want to leave this clan?,Möchtest du diesen Clan wirklich verlassen?
+TID_TAP_OPEN,Tap to open...,Zum Öffnen tippen ...
+TID_TAP_TO_CONTINUE,Tap to continue...,Zum Fortfahren tippen ...
+TID_SHOP,Shop,Shop
+TID_FRIENDS,Friends,Freunde
+TID_EVENTS,Challenges,Herausforderungen
+TID_MAIL,Mail,Post
+TID_ANIMAL_BUTTERFLY1,Butterfly,Schmetterling
+TID_ANIMAL_LOBSTER,Lobby,Hummi
+TID_CHECKING_NAME,Registering Name...,Name wird registriert ...
+TID_CHECKING_NAME_FAILED,Name not allowed.,Name nicht zulässig
+TID_NO_NAME_YET,Buddy,Kumpel
+TID_BUTTON_PURCHASE,Buy,Kaufen
+TID_BUTTON_PURCHASE_FREE,Get,Abholen
+TID_SHOP_CLOSED,"Sorry, closed!",Leider geschlossen!
+TID_SHOP_NEW,NEW!,NEU!
+TID_SHOP_UNLOCKED_AT,Unlock by reaching Main Quest <cf3f2c8><LEVEL></c>,
+TID_SHOP_HEADER_OFFERS,Special Offers,Sonderangebote
+TID_SHOP_HEADER_OFFERS_COLOR,cc4141,cc4141
+TID_SHOP_HEADER_DAILY_DEALS,Daily Deals,Tägliche Angebote
+TID_SHOP_HEADER_DAILY_DEALS_COLOR,cc4141,cc4141
+TID_SHOP_HEADER_DAILY_DEALS_TIME,<cF3F2C8>New deals in</c> <TIME>,<cF3F2C8>Neue Angebote in</c> <TIME>
+TID_SHOP_HEADER_GEMS,Gems,Juwelen
+TID_SHOP_HEADER_GEMS_COLOR,cc4141,cc4141
+TID_SHOP_HEADER_GOLD,Gold,Gold
+TID_SHOP_HEADER_GOLD_COLOR,cc4141,cc4141
+TID_SHOP_HEADER_BATTLE_TOKENS,Quest Tokens,Questmarken
+TID_SHOP_HEADER_BATTLE_TOKENS_COLOR,cc4141,cc4141
+TID_SHOP_HEADER_ELIXIR_LOOT_BOXES,Elixir Crate,Elixierkiste
+TID_SHOP_HEADER_ELIXIR_LOOT_BOXES_COLOR,cc4141,cc4141
+TID_SHOP_HEADER_MAGIC_ITEM_BUNDLES,Magic Item bundles,
+TID_SHOP_HEADER_MAGIC_ITEM_BUNDLES_COLOR,cc4141,cc4141
+TID_SHOP_DEAL_GOLD,Gold,<number> Gold
+TID_SHOP_DEAL_QUEST_TOKEN,Quest Token,Eine Questmarke
+TID_SHOP_DEAL_QUEST_TOKENS,Quest Tokens,<number> Questmarken
+TID_SHOP_DEAL_GEM,Gem,Ein Juwel
+TID_SHOP_DEAL_GEMS,Gems,<number> Juwelen
+TID_SHOP_DEAL_ELIXIR,<name> Elixir,Ein Elixier
+TID_SHOP_DEAL_ELIXIRS,<name> Elixir,<number> Elixier
+TID_SHOP_DEAL_GEAR_FRAGMENT,<name> Fragment,
+TID_SHOP_DEAL_GEAR_FRAGMENTS,<name> Fragments,
+TID_SHOP_DEAL_CAP,One more <name>,+1 <name>
+TID_SHOP_DEAL_CAPS,<number> more <name>s,<number> <name>
+TID_SHOP_GEM_PACK_1,Pile of Gems,Juwelenhaufen
+TID_SHOP_GEM_PACK_2,Bag of Gems,Juwelenbeutel
+TID_SHOP_GEM_PACK_3,Bucket of Gems,Juweleneimer
+TID_SHOP_GEM_PACK_4,Tub of Gems,Juwelenwanne
+TID_SHOP_GEM_PACK_5,Boat of Gems,Juwelenschiff
+TID_SHOP_GEM_PACK_6,Wave of Gems,Juwelenwelle
+TID_SHOP_SPECIAL_OFFER,Special Offer,
+TID_SHOP_GOLD_PACK_1,Pouch of Gold,<number> Gold
+TID_SHOP_GOLD_PACK_2,Bucket of Gold,<number> Gold
+TID_SHOP_GOLD_PACK_3,Tub of Gold,<number> Gold
+TID_SHOP_TOKEN_PACK_1,Fistful of Quest Tokens,<number> Questmarken
+TID_SHOP_TOKEN_PACK_2,Pile of Quest Tokens,<number> Questmarken
+TID_SHOP_TOKEN_PACK_3,Pouch of Quest Tokens,<number> Questmarken
+TID_SHOP_ELIXIR_LOOT_BOX_1,Elixir Crate,Elixierkiste
+TID_INFO_ELIXIR_LOOT_BOX,"Gain 20 elixir, randomly distributed between 4 different troops and spells!","20 Elixiereinheiten, die unter 4 verschiedenen Truppenarten geteilt werden!"
+TID_SHOP_CONFIRM_POPUP_MAX_ELIXIR,Maximum elixir is already reached.\n\nConfirm purchase on alternative reward of <GOLD_AMOUNT> Gold instead?,Die Obergrenze für Elixier ist bereits erreicht.\n\nStattdessen alternative Belohnung von <GOLD_AMOUNT> Gold kaufen?
+TID_SHOP_UNABLE_TO_BUY_ELIXIR_CRATE_FLOATER,Unable to buy Elixir Crate,Elixierkiste kann nicht gekauft werden
+TID_SHOP_MAX_RESOURCE_CAP_FLOATER,Resource cap reached,Ressourcen-Obergrenze erreicht
+TID_SHOP_FOR,For <NAME>,Für <NAME>
+TID_AREA_REWARDS,Rewards,Belohnungen
+TID_ADD_MOVES_AND_CONTINUE,Continue with <num> move moves?,Mit <num> Zügen weitermachen?
+TID_BUTTON_CONTINUE,Continue,Fortfahren
+TID_BUTTON_GIVE_UP,Give up,Aufgeben
+TID_OUT_OF_MOVES_TITLE,Out of Moves!,Alle Züge verbraucht!
+TID_LOSE_STREAK_TITLE,Are you sure?,Bist du sicher?
+TID_WIN_STREAK_BONUS_LOSE,You will lose your win streak!,Du brichst deine Gewinnserie ab!
+TID_LEVEL_GOALS,Goals:,Ziele:
+TID_BATTLE_BUTTON,Play,Spielen
+TID_SELECT_BOOSTERS,Select Boosters:,Booster auswählen:
+TID_ERROR_POP_UP_CONNECTION_FAILED_TITLE,Connection error,Verbindungsfehler
+TID_ERROR_POP_UP_CONNECTION_FAILED,Unable to connect with the server. Check your internet connection and try again.,Verbindung zum Server nicht möglich. Überprüfe deine Internetverbindung und versuche es erneut.
+TID_ERROR_POP_UP_CONNECTION_FAILED_BUTTON,Try again,Erneut versuchen
+TID_ERROR_POP_UP_AUTO_DISCONNECTED_TITLE,Connection error,Verbindungsfehler
+TID_ERROR_POP_UP_AUTO_DISCONNECTED,Unable to connect with the server. Check your internet connection and try again.,Verbindung zum Server nicht möglich. Überprüfe deine Internetverbindung und versuche es erneut.
+TID_ERROR_POP_UP_AUTO_DISCONNECTED_BUTTON,Try again,Erneut versuchen
+TID_ERROR_POP_UP_CONNECTION_LOST_TITLE,Connection lost,Verbindung verloren
+TID_ERROR_POP_UP_CONNECTION_LOST,You have lost connection with the server. Check your internet connection and try again.,Du hast die Verbindung zum Server verloren. Überprüfe deine Internetverbindung und versuche es erneut.
+TID_ERROR_POP_UP_CONNECTION_LOST_BUTTON,Try again,Erneut versuchen
+TID_ERROR_POP_UP_SERVER_MAINTENANCE_TITLE,Maintenance,Wartungsarbeiten
+TID_ERROR_POP_UP_SERVER_MAINTENANCE,"Sorry, the servers are under maintenance. Please try again later.","Tut uns leid, die Server werden gewartet. Bitte versuche es später erneut."
+TID_ERROR_POP_UP_SERVER_MAINTENANCE_ESTIMATED_SOON,"Sorry, the servers are under maintenance. Please try again later.","Tut uns leid, die Server werden gewartet. Bitte versuche es später erneut."
+TID_ERROR_POP_UP_SERVER_MAINTENANCE_ESTIMATED_MINUTES,"Sorry, the servers are under maintenance. Please try again later.","Tut uns leid, die Server werden gewartet. Bitte versuche es später erneut."
+TID_ERROR_POP_UP_SERVER_MAINTENANCE_ESTIMATED_HOUR,"Sorry, the servers are under maintenance. Please try again later.","Tut uns leid, die Server werden gewartet. Bitte versuche es später erneut."
+TID_ERROR_POP_UP_SERVER_MAINTENANCE_ESTIMATED_HOUR_AND_HALF,"Sorry, the servers are under maintenance. Please try again later.","Tut uns leid, die Server werden gewartet. Bitte versuche es später erneut."
+TID_ERROR_POP_UP_SERVER_MAINTENANCE_ESTIMATED_TWO_HOURS,"Sorry, the servers are under maintenance. Please try again later.","Tut uns leid, die Server werden gewartet. Bitte versuche es später erneut."
+TID_ERROR_POP_UP_SERVER_MAINTENANCE_ESTIMATED_LONG,"Sorry, the servers are under maintenance. Please try again later.","Tut uns leid, die Server werden gewartet. Bitte versuche es später erneut."
+TID_MAINTENANCE_ESTIMATED_UNKNOWN,Please try again later.,Bitte versuche es später erneut.
+TID_MAINTENANCE_ESTIMATED_SOON,Please try again later.,Bitte versuche es später erneut.
+TID_MAINTENANCE_ESTIMATED_MINUTES,Please try again later.,Bitte versuche es später erneut.
+TID_MAINTENANCE_ESTIMATED_HOUR,Please try again later.,Bitte versuche es später erneut.
+TID_MAINTENANCE_ESTIMATED_HOUR_AND_HALF,Please try again later.,Bitte versuche es später erneut.
+TID_MAINTENANCE_ESTIMATED_TWO_HOURS,Please try again later.,Bitte versuche es später erneut.
+TID_MAINTENANCE_ESTIMATED_LONG,Please try again later.,Bitte versuche es später erneut.
+TID_ERROR_POP_UP_SERVER_MAINTENANCE_BUTTON,Try again,Erneut versuchen
+TID_PUZZLE_REWARDS,You got:,Du erhältst:
+TID_PUZZLE_REWARDS_CHESTS_REMAINING,<cF3F2C8>Chests remaining: </c><VALUE>,<cF3F2C8>Truhen übrig: </c><VALUE>
+TID_CLAN_PUZZLE_REWARDS,Your clan got:,
+TID_COLLECTING_CLAN_DAILY_REWARDS,Your clan rewards from yesterday:,
+TID_UNLOCKED,You found:,Gefunden:
+TID_NO_REWARDS,You didn't gain any loot this time.\n\nBetter luck next time!,Du hast dieses Mal keine Beute gemacht.\n\nViel Glück beim nächsten Mal!
+TID_BUTTON_OK,OK!,Okay!
+TID_BUTTON_CONNECTED,Connected,Verbunden
+TID_BUTTON_DISCONNECTED,Disconnected,Getrennt
+TID_SUPERCELL_ID,Supercell ID,Supercell ID
+TID_SUPERCELL_ID_DESCRIPTION,Connect to Supercell ID to safeguard your progress and see the Friends Leaderboard.,"Verbinde dich mit der Supercell ID, um deinen Fortschritt zu speichern und deine Freundesrangliste zu sehen."
+TID_CONNECT_SUPERCELL_ID_BUTTON,Connect,Verbinden
+TID_SOCIAL_BUTTONS_LABEL,Check these out!,Schau dir das an!
+TID_BUTTON_ADD_FRIENDS,Add Friends,
+TID_FRIENDS_EMPTY_LIST,Your Friends list is empty. Add some friends!,
+TID_GOOGLE_PLAY,Google Play,Google Play
+TID_BUTTON_SIGN_IN,Sign-In,Anmelden
+TID_BUTTON_SIGNED_IN,Signed-In,Angemeldet
+TID_PLAYER_ID,Player ID: <HIGH>-<LOW>,Spieler-ID: <HIGH>-<LOW>
+TID_BUTTON_PLAY_WITHOUT_SCID,Play without Supercell ID,Ohne Supercell ID spielen
+TID_BUTTON_SCID_LOGIN,Log in with Supercell ID,Mit Supercell ID anmelden
+TID_POPUP_OFFLINE_TITLE,No connection,Keine Verbindung
+TID_POPUP_OFFLINE_TEXT,Go online and try again!,Gehe online und versuche es erneut!
+TID_OK_OFFLINE_POPUP,Continue,Fortfahren
+TID_SETTINGS_BUTTON_HELP,Help & Support,Hilfe & Support
+TID_SETTINGS_BUTTON_PRIVACY,Privacy,Datenschutz
+TID_SETTINGS_BUTTON_PARENTS,Parent's Guide,Leitfaden für Eltern
+TID_SETTINGS_BUTTON_TERMS,Terms of Service,Nutzungsbedingungen
+TID_NATIVE_DIALOG_LOGIN_WITH_NON_PRIMARY_ACCOUNT_TITLE,New device,Neues Gerät
+TID_NATIVE_DIALOG_LOGIN_WITH_NON_PRIMARY_ACCOUNT_MESSAGE,"Loading latest progress from server, play online to sync between devices","Der aktuellste Spielstand wird vom Server abgerufen. Spiele online, um Geräte zu synchronisieren."
+TID_NATIVE_DIALOG_LOGIN_WITH_NON_PRIMARY_ACCOUNT_BUTTON,Reload,Neu laden
+TID_ERROR_POP_UP_LOGIN_FAILED_TITLE,Login failed,Anmeldung fehlgeschlagen
+TID_ERROR_POP_UP_LOGIN_FAILED,Please try again later.,Bitte versuche es später erneut.
+TID_ERROR_POP_UP_LOGIN_FAILED_BUTTON,Try again,Erneut versuchen
+TID_ERROR_POP_UP_BANNED_TITLE,You have been banned!,Du wurdest gebannt!
+TID_ERROR_POP_UP_BANNED,You have been banned temporarily,Du wurdest vorübergehend gebannt.
+TID_ERROR_POP_UP_BANNED_BUTTON,OK,Okay
+TID_ERROR_POP_UP_BANNED_BUTTON_CONTACT_PS,Contact Support,Support kontaktieren
+TID_ERROR_POP_UP_PURCHASE_FAILED_TITLE,Purchase failed,Kauf fehlgeschlagen
+TID_ERROR_POP_UP_PURCHASE_FAILED,Billing server not responding. Please try again later.,Abrechnungsserver antwortet nicht. Bitte versuche es später erneut.
+TID_ERROR_POP_UP_PURCHASE_FAILED_BUTTON,OK,Okay
+TID_NATIVE_DIALOG_VERSION_NOT_UP_TO_DATE_STORE_NOT_READY_TITLE,Updating to new version,Aktualisierung auf neue Version
+TID_NATIVE_DIALOG_VERSION_NOT_UP_TO_DATE_STORE_NOT_READY_MESSAGE,We are updating to a new version of Clash Quest. Please check back in a short while!,Wir aktualisieren Clash Quest auf eine neue Version. Bitte schau in Kürze nochmal vorbei!
+TID_NATIVE_DIALOG_VERSION_NOT_UP_TO_DATE_STORE_NOT_READY_BUTTON,OK,Okay
+TID_ERROR_POP_UP_UNLOCK_UNAVAILABLE_TITLE,Account unlock unavailable,Kontofreischaltung nicht verfügbar
+TID_ERROR_POP_UP_UNLOCK_UNAVAILABLE,Account unlock is unavailable at the moment. Please try again later!,Die Freischaltung ist momentan nicht möglich. Bitte versuche es später erneut.
+TID_ERROR_POP_UP_UNLOCK_UNAVAILABLE_BUTTON,Try again,Erneut versuchen
+TID_POPUP_CONFLICTING_ACCOUNT_TITLE,Conflicting Account,Kontokonflikt
+TID_POPUP_CONFLICTING_ACCOUNT_TEXT,The account you are trying to log in with is different from the account stored locally. Switch to the current account?,"Das Konto, mit dem du dich anmelden willst, ist nicht das lokal gespeicherte Konto. Möchtest du zum aktuellen Konto wechseln?"
+TID_BUTTON_CONFLICTING_ACCOUNT_YES,"Yes, switch to current account.","Ja, zu aktuellem Konto wechseln."
+TID_BUTTON_CONFLICTING_ACCOUNT_NO,"No, use the original account.","Nein, ursprüngliches Konto verwenden."
+TID_ERROR_POP_UP_LOGGED_FROM_ANOTHER_DEVICE_TITLE,Connection lost,Verbindung verloren
+TID_ERROR_POP_UP_LOGGED_FROM_ANOTHER_DEVICE,Another device is connecting to this account,Ein anderes Gerät verbindet sich gerade mit diesem Konto.
+TID_ERROR_POP_UP_LOGGED_FROM_ANOTHER_DEVICE_BUTTON,Reload,Neu laden
+TID_ERROR_POP_UP_UNSUPPORTED_COUNTRY_TITLE,Login failed,Anmeldung fehlgeschlagen
+TID_ERROR_POP_UP_UNSUPPORTED_COUNTRY,"Sorry, this game is not available in your country yet.","Tut uns leid, dieses Spiel ist in deinem Land leider noch nicht verfügbar!"
+TID_ERROR_POP_UP_UNSUPPORTED_COUNTRY_BUTTON,OK,Okay
+TID_AVATAR_MESSAGE_SENDER_PLAYER_SUPPORT,Player Support,Spieler-Support
+TID_AVATAR_MESSAGE_TEXT_GEM_REVOKE,"A refund was requested for this account and it has been approved on <refundDate>. The refund will be made to the form of payment used when the order was made.\n\nA total of <totalRevokedGems> gems have been deducted from your account, to match the value of your refund. This may result in a negative gem balance. A positive balance can be restored by making additional orders and collecting resources in-game.","Es wurde eine Rückerstattung für dieses Konto beantragt, die am <refundDate> genehmigt wurde. Die Rückerstattung erfolgt mittels der Zahlungsart, die bei der Bestellung verwendet wurde.\n\nDeinem Konto wurden insgesamt <totalRevokedGems> Juwelen abgezogen, um den Wert deiner Rückerstattung auszugleichen. Das kann zu einer negativen Juwelen-Bilanz führen. Eine positive Bilanz lässt sich durch zusätzliche Bestellungen und das Sammeln von Ressourcen im Spiel erreichen."
+TID_AVATAR_MESSAGE_TEXT_GEM_REVOKE_PLURAL,"Refunds were requested for this account and they have been approved on <refundDate>. The refunds will be made to the form of payment used when the orders were made.\n\nA total of <totalRevokedGems> gems have been deducted from your account, to match the value of your refunds. This may result in a negative gem balance. A positive balance can be restored by making additional orders and collecting resources in-game.","Es wurden Rückerstattungen für dieses Konto beantragt, die am <refundDate> genehmigt wurden. Die Rückerstattungen erfolgen mittels der Zahlungsart, die bei den Bestellungen verwendet wurde.\n\nDeinem Konto wurden insgesamt <totalRevokedGems> Juwelen abgezogen, um den Wert deiner Rückerstattungen auszugleichen. Das kann zu einer negativen Juwelen-Bilanz führen. Eine positive Bilanz lässt sich durch zusätzliche Bestellungen und das Sammeln von Ressourcen im Spiel erreichen."
+TID_SHOP_CATEGORY_PUZZLE_PASS,Puzzle Pass,Rätselpass
+TID_SHOP_CATEGORY_CHRONOS_OFFERS,Special Offers,Sonderangebote
+TID_SHOP_CATEGORY_OFFERS,Offers,Angebote
+TID_SHOP_CATEGORY_PUZZLE_ENERGY,Gem Packs,Juwelenpakete
+TID_SHOP_CANNOT_PURCHASE_MORE,You have already purchased all the available offers,Du hast bereits alle verfügbaren Angebote erworben.
+TID_CANNOT_CHANGE_NAME_TIMER,You can only change your name every <TIME> hours,Du kannst deinen Namen nur alle <TIME> Stunden ändern.
+TID_BUTTON_ATTACK,Play,Angreifen
+TID_BUTTON_ATTACK_ENDLESS,Play,Angreifen
+TID_LEVEL_TRY_COUNT_POPOVER,You have played this level <NUM> times.,
+TID_LEVEL_TRY_COUNT_POPOVER_SINGULAR,You have played this level <NUM> times.,
+TID_LEVEL_LAST_PLAY_TIME,Your last play was <TIME> ago.,
+TID_LEVEL_COMPLETION_PERCENTAGE_POPOVER,You've completed <PERCENTAGE>% of the level on your best try.,
+TID_REGION_1_NAME,Goblin Kingdom,Koboldkönigreich
+TID_REGION_2_NAME,Lava Land,Lavaland
+TID_REGION_3_NAME,Shock Shores,Schockufer
+TID_REGION_4_NAME,Elixir Springs,Elixierquelle
+TID_REGION_5_NAME,Lava Jungle,
+TID_REGION_6_NAME,Boneyard Beach,
+TID_MAP_NODE_1_NAME,Mysterious Statue,Risikostrand
+TID_MAP_NODE_2_NAME,Hot Hot Huts,Palmenküste
+TID_MAP_NODE_3_NAME,Goblin King's Throne,Unsichere Insel
+TID_MAP_NODE_4_NAME,Boiling Bay,Rüstungsinsel
+TID_MAP_NODE_5_NAME,Scorching Skull,Kanonenkugel-Riff
+TID_MAP_NODE_6_NAME,Fiery Fortress,Totemhöhen
+TID_MAP_NODE_7_NAME,Hurtful Hill,Haubitzenhügel
+TID_MAP_NODE_8_NAME,P.E.K.K.A's Pools,Tödlicher Gipfel
+TID_MAP_NODE_9_NAME,Electro Enclave,Unheimlicher Unterschlupf
+TID_MAP_NODE_10_NAME,Cactus Cove,Brutzelfels
+TID_MAP_NODE_11_NAME,Snake Sanctuary,Glühender Gipfel
+TID_MAP_NODE_12_NAME,Shocking Slopes,Magmaufer
+TID_MAP_NODE_13_NAME,Viper's Vicinity,Siedendes Plateau
+TID_MAP_NODE_14_NAME,Runic Rock,P.E.K.K.A.s Pool
+TID_MAP_NODE_15_NAME,Crystal Cove,Brandmalberg
+TID_MAP_NODE_16_NAME,Magical Manor,Zackenberge
+TID_MAP_NODE_17_NAME,Elixir Estate,Knochensplitter
+TID_MAP_NODE_18_NAME,Spellbound Sandbar,Sengender Schädel
+TID_MAP_NODE_19_NAME,Dragon's District,Sturmberg
+TID_MAP_NODE_20_NAME,island 20,Verstärkter Fels
+TID_MAP_NODE_21_NAME,Pokey Point,Elektrowall
+TID_MAP_NODE_22_NAME,island 22,Kaktushügel
+TID_MAP_NODE_23_NAME,island 23,Schockhang
+TID_MAP_NODE_24_NAME,Reinforced Rock,Funkenpunkt
+TID_MAP_NODE_25_NAME,Cannon Country,Tesla-Insel
+TID_MAP_NODE_26_NAME,Riveting Refuge,Knallatoll
+TID_MAP_NODE_27_NAME,island 27,Wilde Berge
+TID_MAP_NODE_28_NAME,Tower Top,Turmspitze
+TID_MAP_NODE_29_NAME,Hoarder Hills,Kiefernfels
+TID_MAP_NODE_30_NAME,Runic Rock,Hamstererhügel
+TID_MAP_NODE_31_NAME,Crystal Cove,Kristallbucht
+TID_MAP_NODE_32_NAME,Magical Manor,Fernrohrschäre
+TID_MAP_NODE_33_NAME,Elixir Estate,Insel des Brauens
+TID_MAP_NODE_34_NAME,Spellbound Sandbar,Elixierdepot
+TID_MAP_NODE_35_NAME,Barrel Beach,Fässchenberg
+TID_MAP_NODE_36_NAME,Dragon's District,Glasschneiderhügel
+TID_MAP_NODE_37_NAME,Magma Mountain,
+TID_MAP_NODE_38_NAME,Fiery Flows,
+TID_MAP_NODE_39_NAME,P.E.K.K.A's Plot,
+TID_MAP_NODE_40_NAME,Searing Sink,
+TID_MAP_NODE_41_NAME,Burnt Bay,
+TID_MAP_NODE_42_NAME,Hot-Hot Hut,
+TID_MAP_NODE_43_NAME,Tropical Tract,
+TID_MAP_NODE_44_NAME,Glaring Gaze,
+TID_MAP_NODE_45_NAME,Sizzling Shore,
+TID_MAP_NODE_46_NAME,Skeletal Sands,
+TID_MAP_NODE_47_NAME,Hound's Home,
+TID_MAP_NODE_48_NAME,Hard Horn Hill,Placeholder name for node 48
+TID_MAP_NODE_49_NAME,Bone Bazaar,Placeholder name for node 49
+TID_MAP_NODE_50_NAME,Prickly Plateau,Placeholder name for node 50
+TID_MAP_NODE_51_NAME,Sunburn Summit,Placeholder name for node 51
+TID_MAP_NODE_52_NAME,Lucky Lagoon,Placeholder name for node 52
+TID_MAP_NODE_53_NAME,Mangy Mesa,Placeholder name for node 53
+TID_MAP_NODE_54_NAME,Spiky Stretch,Placeholder name for node 54
+TID_MAP_NODE_55_NAME,Arid Acres,Placeholder name for node 55
+TID_MAP_NODE_56_NAME,Roasty Ribs,Placeholder name for node 56
+TID_MAP_NODE_57_NAME,Tropical Terrain,Placeholder name for node 57
+TID_MAP_NODE_58_NAME,Canine Cave,Placeholder name for node 58
+TID_MAP_NODE_59_NAME,Sandy Sanctum,Placeholder name for node 59
+TID_MAP_NODE_60_NAME,Placeholder name for node 60,Placeholder name for node 60
+TID_MAP_NODE_61_NAME,Placeholder name for node 61,Placeholder name for node 61
+TID_MAP_NODE_62_NAME,Placeholder name for node 62,Placeholder name for node 62
+TID_MAP_NODE_63_NAME,Placeholder name for node 63,Placeholder name for node 63
+TID_MAP_NODE_64_NAME,Placeholder name for node 64,Placeholder name for node 64
+TID_MAP_NODE_65_NAME,Placeholder name for node 65,Placeholder name for node 65
+TID_MAP_NODE_66_NAME,Placeholder name for node 66,Placeholder name for node 66
+TID_MAP_NODE_67_NAME,Placeholder name for node 67,Placeholder name for node 67
+TID_MAP_NODE_68_NAME,Placeholder name for node 68,Placeholder name for node 68
+TID_MAP_NODE_69_NAME,Placeholder name for node 69,Placeholder name for node 69
+TID_TAB_QUEST,Quest,Quest
+TID_TAB_SQUAD,Crew,Gruppe
+TID_TAB_DAILY_CHALLENGE,League,Liga
+TID_TAB_SOCIAL,Friends,Community
+TID_TAB_SOCIAL_OFFLINE,Go online to access Social,"Gehe online, um auf die Community zuzugreifen."
+TID_TAB_SHOP,Shop,Shop
+TID_TAB_SHOP_OFFLINE,Go online to access Shop,"Gehe online, um auf den Shop zuzugreifen."
+TID_WARNING_LEVEL_NOT_REACHED,You must beat earlier levels before advancing here!,"Du musst niedrigere Level abschließen, bevor du diesen Ort erreichen kannst!"
+TID_WARNING_NODE_NOT_REACHED,You must beat earlier Islands before advancing here!,"Du musst die vorherigen Inseln abschließen, bevor du diesen Ort erreichen kannst!"
+TID_WARNING_NODE_REQUIREMENTS_NOT_MET,You must collect earlier unlocks before advancing here!,"Du musst die vorherigen Belohnungen einsammeln, bevor du diesen Ort erreichen kannst!"
+TID_WARNING_NODE_REWARD_ALREADY_CLAIMED,You've already claimed this reward!,Du hast diese Belohnung bereits abgeholt!
+TID_CARD_BARBARIAN,Barbarian,Barbar
+TID_CARD_BARBARIAN_DESCRIPTION,"Barbarian isn't picky when it comes to choosing targets - he's happy to strike the closest enemy, whatever that may be.","Der Barbar ist nicht wählerisch. Er greift einfach brüllend das gegnerische Ziel an, was ihm am nächsten ist - was auch immer das sein mag."
+TID_CARD_ARCHER,Archer,Bogenschützin
+TID_CARD_ARCHER_DESCRIPTION,"Archer shoots an arrow to the closest target, even over the walls.","Die Bogenschützin schießt einen Pfeil auf das Ziel ab, das ihr am nächsten ist - sogar über Mauern."
+TID_CARD_GIANT,Giant,Riese
+TID_CARD_GIANT_DESCRIPTION,"Giant attacks defense buildings first. When those are taken care of, he heads towards whatever is left on the battlefield. As a big guy, he can soak up a lot of damage.","Der Riese greift bevorzugt Verteidigungsanlagen an. Sobald diese Geschichte sind, nimmt er sich vor, was auch immer auf dem Schlachtfeld noch übrig ist. Da er ein großer Kerl ist, kann er einiges an Schaden einstecken."
+TID_CARD_WIZARD,Wizard,Magier
+TID_CARD_WIZARD_DESCRIPTION,Wizard casts a Fireball at the closest enemy. This fiery blast also damages all surrounding enemies!,"Der Magier schleudert einen Feuerball auf den Gegner, der ihm am nächsten ist. Auch neben dem Ziel stehende Gegner werden davon getroffen."
+TID_CARD_SPEAR_GOBLIN,Spear Goblin,Speerkobold
+TID_CARD_SPEAR_GOBLIN_DESCRIPTION,Spear Goblin description goes here.,Speerkobold-Beschreibung hier einfügen.
+TID_CARD_PRINCE,Prince,Prinz
+TID_CARD_PRINCE_DESCRIPTION,"Prince charges straight ahead, dealing a good deal of damage to the enemy foolish enough to be standing on his way... if any actually do stand on his way.","Der Prinz galoppiert in gerader Linie voraus und fügt einem Gegner, der es wagt, ihm im Weg zu stehen, mächtigen Schaden zu."
+TID_CARD_PEKKA,P.E.K.K.A,P.E.K.K.A.
+TID_CARD_PEKKA_DESCRIPTION,"P.E.K.K.A deals a great amount of damage to the closest enemy. Due to her heavy armoring, she can also withstand a lot of enemy fire.","P.E.K.K.A. fügt dem Gegner, der ihr am nächsten ist, eine riesige Menge Schaden zu. Dank ihrer starken Rüstung kann sie auch feindlichen Attacken gut die Stirn bieten."
+TID_CARD_BOMBER,Bomber,Bombenwerfer
+TID_CARD_BOMBER_DESCRIPTION,"Bomber chucks a bomb to the enemy side of the battlefield, dealing extra damage to walls. Due to monotonous training, he can only hit the spot exactly parallel to where he's standing.","Der Bombenwerfer schleudert eine Bombe auf die gegnerische Seite des Schlachtfelds. Dabei fügt er Mauern zusätzlichen Schaden zu. Aufgrund seines einseitigen Trainings trifft er allerdings nur die Stelle, die exakt parallel zu seiner eigenen Position ist."
+TID_CARD_GOBLIN,Goblin,Kobold
+TID_CARD_GOBLIN_DESCRIPTION,"Goblins attack the nearest Defense building, unless they are distracted by something Golden!","Der Kobold wird in erster Linie von Gold angezogen und fügt Goldlagern doppelten Schaden zu. Wenn keine Goldlager mehr übrig sind, greift er den Gegner an, der ihm am nächsten ist."
+TID_CARD_BABY_DRAGON,Baby Dragon,Drachenbaby
+TID_CARD_BABY_DRAGON_DESCRIPTION,Baby Dragon flies above the battlefield and attacks straight across the battlefield - breathing fire on all enemies along the way.,Das Drachenbaby fliegt in gerader Linie über das Schlachtfeld und spuckt dabei aus der Luft Feuer auf alle Gegner unter ihm.
+TID_CARD_FIREBALL,Fireball,Feuerball
+TID_CARD_FIREBALL_DESCRIPTION,A ball of fire that deals damage to a 3x3 area. Enemies take Fire damage every turn after impact!,"Ein Projektil aus reinem Feuer, das Schaden auf einer Fläche von 3x3 Feldern verursacht."
+TID_CARD_ZAP,Zap,Knallzauber
+TID_CARD_ZAP_DESCRIPTION,Zap deals damage and stuns enemies for few turns.,Der Knallzauber verursacht Schaden und betäubt Feinde für ein paar Züge.
+TID_CARD_LOG,The Log,Kampfholz
+TID_CARD_LOG_DESCRIPTION,"The Log rolls through the battlefield, dealing damage to enemies along its path.",Das Kampfholz rollt über das Schlachtfeld und fügt allen Feinden in seinem Weg Schaden zu.
+TID_CARD_ROCKET,Rocket,Rakete
+TID_CARD_ROCKET_DESCRIPTION,Rocket deals very high damage to a single target.,Eine Rakete verursacht sehr hohen Schaden an einem einzelnen Ziel.
+TID_CARD_RUSH,Rush,Vorstoß
+TID_CARD_RUSH_DESCRIPTION,"Attack with a single troop with triple damage, without spending your turn!","Lasse eine Einheit mit doppeltem Schaden angreifen, ohne deinen Zug aufzubrauchen."
+TID_CARD_RETREAT,Retreat,Rückzug
+TID_CARD_RETREAT_DESCRIPTION,Pull a troop back to your reserves. The troop gets fully healed before rejoining the battle!,"Hole eine bereits kämpfende Einheit zu den Reserven zurück. Sie wird vollständig geheilt, bevor sie wieder in den Kampf geschickt wird."
+TID_CARD_STEP,Swap,Positionstausch
+TID_CARD_STEP_DESCRIPTION,"Swap the placing of two adjacent troops, or move a unit to an empty square next to it.",Tausche die Position von zwei nebeneinander stehenden Einheiten oder bewege eine Einheit auf ein leeres Feld neben ihr.
+TID_CARD_CHARGE,Charge,Sturmangriff
+TID_CARD_CHARGE_DESCRIPTION,"Attack with all troops of the same type, regardless of their location on the battlefield.","Alle Truppen desselben Typs greifen gemeinsam an, unabhängig von ihrer Position auf dem Schlachtfeld."
+TID_CARD_HEAL,Bless,
+TID_CARD_HEAL_DESCRIPTION,"Increases maximum Health points of a selected troop, and then fully heals them.",
+TID_CARD_MINION,Minion,
+TID_CARD_MINION_DESCRIPTION,Minions are flying troops that attack the closest enemy on the battlefield.,
+TID_CARD_FRONTLINE,Frontline,
+TID_CARD_FRONTLINE_DESCRIPTION,Pushes the selected troop to the front of the Column.,
+TID_CARD_HOGRIDER,Hog Rider,
+TID_CARD_HOGRIDER_DESCRIPTION,Hog Riders target defensive towers before any other enemy!,
+,,
+TID_CARD_MAX,MAX!,
+TID_CARD_MAX_LEVEL,MAX LEVEL,MAXIMALER LEVEL
+TID_CARD_LEVEL_COLOR,<caaaaaa>Level</c> <level>,<caaaaaa>Level</c> <level>
+TID_STAGE_CLEARED_HEADER,Stage <number>/<total>,Phase <number>/<total>
+TID_STAGE_CLEARED_HEADER_ENDLESS,Stage <number>,Phase <number>
+TID_STAGE_CLEARED_FOOTER,CLEARED!,ABGESCHLOSSEN!
+TID_ENERGY_DUMPED_FOOTER,EXPLORED!,
+TID_TURNS_LEFT,TURNS LEFT,
+TID_TURNS_LEFT_SINGULAR,TURN LEFT,
+,,
+TID_LEVEL_END_HEADER_STAGES_CLEARED,YOU'VE CLEARED\n<number>/<total> stages,
+TID_LEVEL_END_HEADER_STAGES_CLEARED_SINGULAR,YOU'VE CLEARED\n<number>/1 stage,
+,,
+TID_LEVEL_END_HEADER_DUNGEON,YOU'VE CLEARED\n<number>/<total> stages,
+TID_LEVEL_END_HEADER_BOSS_VICTORY,YOU DEFEATED THE\n<boss_name>,
+TID_LEVEL_END_HEADER_BOSS_DEFEAT,YOU LOST TO THE\n<boss_name>,
+TID_LEVEL_END_HEADER_NAMED_LEVEL_COMPLETED,LEVEL <level_name>\nCOMPLETED!,
+TID_LEVEL_END_HEADER_COMPLETED,LEVEL\nCOMPLETED!,
+TID_LEVEL_END_HEADER_COMPLETED_DUNGEON,DUNGEON\nCLEARED!,
+TID_LEVEL_END_HEADER_QUEST_COMPLETED,QUEST\nCOMPLETED!,
+,,
+TID_LEVEL_END_QUEST_COMPLETED,QUEST\nCOMPLETED!,
+,,
+TID_LEVEL_END_HEADER_CLAN,YOU CLEARED\n<number>/<total> stages,
+TID_LEVEL_END_HEADER_CLAN_SINGULAR,YOU CLEARED\n<number>/1 stage,
+TID_LEVEL_END_HEADER_DUNGEON_CLAN,CLAN HAS CLEARED\n<number>/<total> stages,
+TID_LEVEL_END_HEADER_BOSS_VICTORY_CLAN,CLAN DEFEATED THE\n<boss_name>,
+TID_LEVEL_END_HEADER_BOSS_DEFEAT_CLAN,THE BATTLE CONTINUES\n<boss_name>,
+TID_LEVEL_END_HEADER_COMPLETED_CLAN,LEVEL\nCOMPLETED!,
+TID_LEVEL_END_HEADER_COMPLETED_DUNGEON_CLAN,DUNGEON\nCLEARED!,
+TID_LEVEL_END_HEADER_ENDLESS,YOU CLEARED\n<number> stages,
+TID_LEVEL_END_HEADER_ENDLESS_SINGULAR,YOU CLEARED\n1 stage,
+,,
+TID_LEVEL_END_ENDLESS_DEFENSES,<number> defenses,<number> Verteidigungen
+TID_LEVEL_END_ENDLESS_DEFENSES_SINGULAR,1 defense,1 Verteidigung
+TID_CHEST_GAINED,,
+TID_NEXT_LEVEL_UNLOCKED,Next level unlocked!,Nächstes Level freigeschaltet!
+TID_NEXT_NODE_UNLOCKED,Island unlocked!,Insel freigeschaltet!
+TID_NEXT_NODES_UNLOCKED,Islands unlocked!,Inseln freigeschaltet!
+TID_NEW_HIGHSCORE,New highscore!,Neuer Highscore!
+TID_BOSS_NAME_LAVAGOLEM,Lava Golem,Lavagolem
+TID_BOSS_NAME_PAPADRAGON,Papa Dragon,Drachenvater
+TID_BOSS_NAME_GOBLIN,Goblin King,Koboldkönig
+TID_BOSS_NAME_GOBLINBARON,Goblin Baron,
+TID_BOSS_NAME_WITCH,Witch Queen,
+TID_BOSS_NAME_LAVAHOUND,Lava Hound,
+TID_BOSS_NAME_DUNGEONDOGS,Dungeon Dogs,
+TID_GOLD,Gold,Gold
+TID_ELIXIR,Elixir,Elixier
+TID_STAR,Star,
+TID_CLAN_POINTS,Clan Points,
+TID_INFO_CLAN_POINTS,Collect Clan Points from Clan Quests. Defeating harder Quests will give your clan more Clan points!,
+TID_NOT_ENOUGH_ELIXIR,You need more <cFD35ED>Elixir</c> for this upgrade.\n\nGet more <cFD35ED>Elixir</c> by clearing levels.,"Du brauchst mehr <cFD35ED>Elixier</c> für diese Verbesserung.\n\nSammle mehr <cFD35ED>Elixier</c>, indem du Level abschließt."
+TID_NOT_ENOUGH_GOLD,You need more <cF8A203>Gold</c> for this upgrade.\n\nGet more <cF8A203>Gold</c> by destroying enemy defenses.,"Du brauchst mehr <cF8A203>Gold</c> für diese Verbesserung.\n\nSammle mehr <cF8A203>Gold</c>, indem du feindliche Verteidigungen zerstörst."
+TID_NOT_ENOUGH_ENERGY_SCROLL,You don't have enough Quest Tokens!,Du hast nicht genug Questmarken!
+TID_POPUP_NOT_ENOUGH_ENERGY_TITLE,Out of Energy!,Energie vollständig verbraucht!
+TID_POPUP_NOT_ENOUGH_ENERGY_TEXT,Do you want to use a Quest Token to play?\n\nYou have <number> Quest Tokens.,"Willst du eine Questmarke verwenden, um zu spielen?\n\nDu hast <number> Questmarken."
+TID_POPUP_NOT_ENOUGH_ENERGY_TEXT_SINGULAR,Do you want to use a Quest Token to play?\n\nYou have <number> Quest Token.,"Willst du eine Questmarke verwenden, um zu spielen?\n\nDu hast <number> Questmarke."
+TID_POPUP_NOT_ENOUGH_ENERGY_BUTTON,Use Token,Marke verwenden
+TID_POPUP_NOT_ENOUGH_ENERGY_AND_BATTLE_TOKENS_TITLE,Out of Energy!,Energie vollständig verbraucht!
+TID_POPUP_NOT_ENOUGH_ENERGY_AND_BATTLE_TOKENS_TEXT,You're out of Energy and Quest Tokens.\n\nDo you want to buy a Quest Token to play?,"Du hast keine Energie und Questmarken mehr.\n\nWillst du eine Questmarke kaufen, um zu spielen?"
+TID_POPUP_CHALLENGE_FREE_TRIES_USED_TITLE,Free attack used!,Freiversuch verwendet!
+TID_POPUP_CHALLENGE_ATTACKS_USED_TITLE,Attacks used!,
+TID_POPUP_CHALLENGE_FREE_TRIES_USED_TEXT,You have one free attack per day. Do you want to use a League Token to play?\n\nYou have <number> League Tokens.,"Du hast einen Freiversuch pro Tag. Willst du eine Ligamarke verwenden, um zu spielen?\n\nDu hast <number> Ligamarken."
+TID_POPUP_CHALLENGE_FREE_TRIES_USED_TEXT_SINGULAR,You have one free attack per day. Do you want to use a League Token to play?\n\nYou have <number> League Token.,"Du hast einen Freiversuch pro Tag. Willst du eine Ligamarke verwenden, um zu spielen?\n\nDu hast <number> Ligamarke."
+TID_POPUP_USE_CHALLENGE_BUTTON,Use Token,Marke verwenden
+TID_POPUP_CHALLENGE_FREE_TRIES_AND_CHALLENGE_TOKENS_USED_TEXT,You're out of Free Tries and League Tokens.,Du hast keine Freiversuche und Ligamarken mehr.
+TID_POPUP_SHOP_UNLOCKED_TITLE,Shop unlocked!,Shop freigeschaltet!
+TID_POPUP_SHOP_UNLOCKED_TEXT,Good progress on your Quest!\n\nYou can now check what's available in the Shop.,"Du hast schon viel Fortschritt auf deiner Quest gemacht!\n\nJetzt kannst du dir ansehen, was im Shop verfügbar ist!"
+TID_POPUP_ENDLESS_MODE_UNLOCKED_TITLE,League unlocked!,Liga freigeschaltet!
+TID_POPUP_ENDLESS_MODE_UNLOCKED_TEXT,Good progress on your Quest!\n\nYou can now access the League and compete in the Leaderboards!,Du hast guten Fortschritt in deiner Quest gemacht!\n\nDu kannst jetzt in der Liga antreten und um deinen Platz in der Bestenliste kämpfen!
+TID_POPUP_CLANS_UNLOCKED_TITLE,Clan League unlocked!,Liga freigeschaltet!
+TID_POPUP_CLANS_UNLOCKED_TEXT,Good progress on your Quest!\n\nYou can now access the Clan League and compete in the Leaderboards!,
+TID_CLAN_NOT_IN_LEAGUE,Joining Clan League requires <REQUIREMENT> members. Current clan size <SIZE>,
+TID_POPUP_SPEED_UP_ENERGY_TITLE,More Energy needed!,Energie vollständig verbraucht!
+TID_POPUP_SPEED_UP_ENERGY_TEXT,Get one Energy right away?,
+TID_POPUP_SPEED_UP_SIDE_QUEST_SPAWN_TITLE,Waiting for Side Quest,
+TID_POPUP_SPEED_UP_SIDE_QUEST_SPAWN_TEXT,Get a Side Quest right away?,
+TID_POPUP_SPEED_UP_SIDE_QUEST_SPAWN_TIME,Next in <TIME>,
+TID_POPUP_SPEED_UP_ENERGY_SPAWN_TIME,More in <TIME>,
+TID_POPUP_DUNGEON_HOTSPOT_UNLOCKED_TITLE,Daily Dungeon Unlocked,
+TID_POPUP_DUNGEON_HOTSPOT_UNLOCKED_TEXT,Completing all Side Quests has unlocked a Daily Dungeon!,
+TID_POPUP_DUNGEON_HOTSPOT_COOLDOWN_TITLE,New Daily Dungeon,
+TID_POPUP_DUNGEON_HOTSPOT_COOLDOWN_TEXT,New Daily Dungeon available in <TIME>,
+TID_POPUP_DUNGEON_HOTSPOT_LOCKED_POPOVER,Complete all Side Quests to unlock Daily Dungeon,
+TID_POPUP_SIDE_QUEST_HOTSPOT_REWARDS_MAXED_OUT_POPOVER,"Side Quest pool empty, no more resources available.",
+TID_POPUP_SIDE_QUEST_HOTSPOT_DEPLETED_POPOVER,Side Quests completed! Discover more on the next island!,
+TID_AREA_ATTACK,Area Attack,Flächenangriff
+TID_HEALTH,Health,Trefferpunkte
+TID_STUN,Stun turns,Betäubungsdauer (Züge)
+TID_BUTTON_UPGRADE,Upgrade,Verbesserung
+TID_BUTTON_CLAIM,Claim!,
+TID_ITEMS,Item,Gegenstände
+TID_STATS,Stats,Werte
+TID_MAX_CAP,/<VALUE>,/<VALUE>
+TID_BUTTON_EQUIP,Equip,Ausrüsten
+TID_BUTTON_CLOSE,Close,Schließen
+TID_EQUIPPED,Equipped,Ausgerüstet
+TID_EQUIPPED_UPPER_CASE,EQUIPPED,AUSGERÜSTET
+TID_ALREADY_EQUIPPED,Already equipped!,Bereits ausgerüstet!
+TID_ITEM_UNAVAILABLE,You haven't found this item yet!,Du hast diesen Gegenstand noch nicht gefunden!
+TID_ITEM_LEVEL_REQUIREMENT_NOT_MET,Troop needs to be at Level <TROOP_LEVEL> or higher!,
+TID_ITEM_MISSING_ELIXIR,Not enough Elixir!,
+TID_ITEM_REQUIREMENT,x combo required.,
+TID_ITEM_REQUIREMENT_ACTIVE,Attack with <NUMBER> or more Crew to activate the Weapon power.,"Greife mit <NUMBER> oder mehr Einheiten an, um die Kraft des Gegenstands zu aktivieren."
+TID_ITEM_REQUIREMENT_PASSIVE,Build a group of <NUMBER> or more Crew on your board to activate the Weapon power.,"Bilde eine Gruppe von <NUMBER> oder mehr Einheiten auf deinem Spielfeld, um die Kraft des Gegenstands zu aktivieren."
+TID_BADGE_NEW,NEW,NEU
+TID_CAP_EXPLANATION_SINGULAR,"You have 1 <NAME> in your Crew, out of maximum of <MAX>.",Du hast 1 <NAME> von maximal <MAX>.
+TID_CAP_EXPLANATION,You have <NUMBER> <NAME>s in your Crew.,Du hast <NUMBER> <NAME> von maximal <MAX>.
+TID_QUEST_DESCRIPTION_BARREL,"A squad of Bombers has rigged the base with explosive barrels. There's a nice reward for taking care of them! But beware, the rest will flee after the fight!","Eine Gruppe Bombenwerfer hat diese Basis mit explosiven Fässern befestigt. Es gibt eine nette Belohnung, wenn du dich um sie kümmerst! Aber nimm dich in Acht, der Rest wird nach dem Kampf fliehen!"
+TID_QUEST_DESCRIPTION_WAGON,Spear Goblins are escorting a treasure wagon through the base. Now would be a good time to relieve them of the burden!,"Speerkobolde eskortieren einen Wagen mit Schätzen durch die Basis. Jetzt wäre ein guter Zeitpunkt, um sie ihrer Last zu entledigen!"
+TID_BUTTON_TEMP_UNIT,Locked,Temporäre Einheit
+TID_CARD_NOT_YET_UNLOCKED,"You haven't unlocked this yet, but you can use it in today's League battles!","Du hast diese Einheit noch nicht entdeckt, aber du kannst sie in den heutigen Ligakämpfen einsetzen!"
+TID_BUTTON_MAXED,Maxed Out!,Voll!
+TID_HEADER_YOUR_ARMY,Your Army,Deine Armee
+TID_HEADER_SPELLS_AND_TACTICS,Spells & Tactics,Zauber & Taktiken
+TID_HEADER_REWARDS,Rewards,Belohnungen
+TID_HEADER_REINFORCEMENTS,Refills,Einheiten auffüllen
+TID_HEADER_SELECT_REINFORCEMENTS,Select a refill,Was soll aufgefüllt werden?
+TID_HEADER_SELECT_REFILL_SPELL,Select a refill,Was soll aufgefüllt werden?
+TID_HEADER_SELECT_REFILL_UNIT,Select a refill,Was soll aufgefüllt werden?
+TID_HEADER_SELECT_REFILL_TACTIC,Select a refill,Was soll aufgefüllt werden?
+TID_CHEST_ALREADY_OPENED,You´ve already looted this Chest.,Du hast diese Truhe bereits geplündert.
+TID_CHEST_AVAILABLE,Get this Chest by clearing the level.,
+TID_HEADER_CHALLENGE,Day <DAY>/<SEASON>,Tag <DAY>/<SEASON>
+TID_HEADER_LEAGUE,League,Liga
+TID_LABEL_DAY,Day,Tag
+TID_RARITY_1,Level 1,Level 1
+TID_RARITY_2,Level 2,Level 2
+TID_RARITY_3,Level 3,Level 3
+TID_RARITY_4,Level 4,Level 4
+TID_BOW_1,Fire Bow,Feuerbogen
+TID_BOW_2,Quick Bow,Schnellbogen
+TID_BOW_3,Strong Bow,Starkbogen
+TID_SWORD_1,Heavy Sword,Breitschwert
+TID_SWORD_2,Guarding Sword,Hüterschwert
+TID_SWORD_3,Rage Sword,Zornesschwert
+TID_BRACELET_1,Fire Robe,Feuerrobe
+TID_BRACELET_2,Explosive Robe,Explosivrobe
+TID_BRACELET_3,Armor Robe,Panzerrobe
+TID_LANCE_1,Piercing Lance,Doppellanze
+TID_LANCE_2,Power Lance,Kraftlanze
+TID_LANCE_3,Shield Lance,Schildlanze
+TID_DAGGER_1,Triple Dagger,Dreifachdolch
+TID_DAGGER_2,Fury Dagger,Wutdolch
+TID_DAGGER_3,Dodgy Dagger,Dynamikdolch
+TID_GAUNTLET_1,Rage Gauntlet,Verstärkter Handschutz
+TID_GAUNTLET_2,Power Gauntlet,Krafthandschutz
+TID_GAUNTLET_3,Healing Gauntlet,Heilungshandschutz
+TID_PEKKASWORD_1,Lightning Blade,Blitzklinge
+TID_PEKKASWORD_2,Defensive Blade,Abwehrklinge
+TID_PEKKASWORD_3,Dual Blade,Doppelklinge
+TID_BOMB_1,Ice Bomb,Eisbombe
+TID_BOMB_2,Heavy Bomb,Schwere Bombe
+TID_BOMB_3,Rage Bomb,Wutbombe
+TID_MINIONGAUNTLET_1,Explosive Gloves,Explosive Handschuhe
+TID_MINIONGAUNTLET_2,Revenge Gloves,Dynamikhandschuhe
+TID_MINIONGAUNTLET_3,Double Gloves,Starke Handschuhe
+TID_COLLAR_1,Scattering Collar,Streukragen
+TID_COLLAR_2,Fire Collar,Feuerkragen
+TID_COLLAR_3,Force Collar,Machtkragen
+TID_AXE_1,Fast Axe,Schnelle Axt
+TID_AXE_2,Parry Axe,Parieraxt
+TID_AXE_3,Lightning Axe,Blitzaxt
+TID_BATTERY_1,Sparky Battery,Knisternde Batterie
+TID_BATTERY_2,Overcharged Battery,Überladene Batterie
+TID_BATTERY_3,Shielding Battery,Abschirmende Batterie
+TID_QUIVER_1,Large Quiver,Großer Köcher
+TID_QUIVER_2,Fine Quiver,Edler Köcher
+TID_QUIVER_3,Dark Quiver,Dunkler Köcher
+TID_BOW_1_INFO,Enemies hit catch Fire (<ATTRIBUTE%_1> damage per turn). Fire has a <ATTRIBUTE%_2> chance to spread.,"Steckt Ziele in Brand (<ATTRIBUTE%_1> Schaden pro Runde). Die benachbarten Felder haben eine 50%ige Wahrscheinlichkeit, ebenfalls in Brand zu geraten."
+TID_BOW_2_INFO,"Each Archer attacks twice, the 2nd attack dealing <ATTRIBUTE%_1> damage.",<CHANCE%_1>ige Chance auf einen zusätzlichen Schuss (<ATTRIBUTE%_1> Schaden).
+TID_BOW_3_INFO,Attacks deal <ATTRIBUTE%_1> more damage.,Verursacht <ATTRIBUTE%%_1> mehr Schaden.
+TID_SWORD_1_INFO,Each Barbarian gains <+ATTRIBUTE_1> base damage. (Group bonuses increase this damage too),<CHANCE%_1>ige Chance auf einen kritischen Treffer (2-facher Schaden).
+TID_SWORD_2_INFO,Blocks <ATTRIBUTE%_1> of incoming damage.,Blockt <ATTRIBUTE%_1> des Schadens.
+TID_SWORD_3_INFO,Attacks deal <+ATTRIBUTE%_1> damage when Barbarian is wounded.,Verleiht einen <ATTRIBUTE%_1>igen Angriffsboost bei Verwundung.
+TID_BRACELET_1_INFO,Enemies hit burn from <ATTRIBUTE_1> Fire damage each turn. Fire effects can stack!,
+TID_BRACELET_2_INFO,"<CHANCE%_1> chance of summoning 2 fireballs to random targets, each dealing <ATTRIBUTE%_1> damage.","<CHANCE%_1>ige Chance, zwei kleinere Feuerbälle (<ATTRIBUTE%_1> des regulären Schadens) bei zufälligen Zielen zu beschwören."
+TID_BRACELET_3_INFO,Blocks <ATTRIBUTE%_1> of incoming damage.,<RARITY_COLOR>Blockt <ATTRIBUTE_1> %</c> des Schadens.
+TID_LANCE_1_INFO,"After defeating an enemy, Prince attacks again dealing <ATTRIBUTE%_1> damage.","Treffe, nachdem du ein Ziel zerstört hast, ein weiteres Ziel dahinter mit <ATTRIBUTE%_1> des regulären Schadens."
+TID_LANCE_2_INFO,Attacks hit surrounding squares dealing <ATTRIBUTE%_1> damage.,Verursacht <ATTRIBUTE%_1> Schaden auf angrenzenden Feldern.
+TID_LANCE_3_INFO,Blocks <ATTRIBUTE%_1> of incoming damage.,Blockt <ATTRIBUTE%_1> des Schadens.
+TID_DAGGER_1_INFO,<CHANCE%_1> chance to Triple Strike (attack three times instead of once).,"<CHANCE%_1>ige Chance, dreimal zuzuschlagen, statt einmal (3-facher Schaden)."
+TID_DAGGER_2_INFO,"If an enemy survives the first Attack, attack again dealing <ATTRIBUTE%_1> damage.","Gewährt, nachdem du ein Ziel zerstört hast, einen zweiten Angriff mit <ATTRIBUTE%_1> Schaden."
+TID_DAGGER_3_INFO,<CHANCE%_1> chance to Dodge (-100% Damage) an enemy attack.,"<CHANCE%_1>ige Chance, einem feindlichen Angriff auszuweichen."
+TID_GAUNTLET_1_INFO,Attacks deal bonus damage in proportion to missing health (Maximum of <+ATTRIBUTE%_1> damage).,Verleiht einen Angriffsboost bei Verwundung.
+TID_GAUNTLET_2_INFO,Attacks hit surrounding squares dealing <ATTRIBUTE%_1> damage.,Verursacht <ATTRIBUTE%_1> des regulären Schadens auf angrenzenden Feldern.
+TID_GAUNTLET_3_INFO,Heals self and surrounding allies for <ATTRIBUTE_1> Health per turn.,Heilt sich selbst und benachbarte Verbündete um <ATTRIBUTE_1> Trefferpunkte pro Zug.
+TID_PEKKASWORD_1_INFO,"<CHANCE%_1> chance to zap to a nearby target, dealing <ATTRIBUTE_1> damage and stunning the enemy for 2 turns.","<CHANCE%_1>ige Chance, einen Blitzschlag auf ein Ziel in der Nähe abzufeuern, der <ATTRIBUTE_1> Schadenspunkte verursacht und den Gegner 2 Züge lang betäubt."
+TID_PEKKASWORD_2_INFO,Blocks <ATTRIBUTE%_1> of incoming damage. <CHANCE%_2> chance to zap back dealing <ATTRIBUTE_2> damage and 2-turn Stun.,"Blockt <ATTRIBUTE%_1> des Schadens und hat eine <CHANCE%_2>ige Chance, einen Knallzauber (<ATTRIBUTE_2> Schadenspunkte) auf einen Gegner in der Nähe abzufeuern."
+TID_PEKKASWORD_3_INFO,<CHANCE%_1> chance to Double Strike (attack twice instead of once).,<CHANCE%_1>ige Chance auf einen zweiten Angriff mit <ATTRIBUTE%_1> des regulären Schadens.
+TID_BOMB_1_INFO,Attacks have a <CHANCE%_1> chance to Freeze enemies hit for 3 turns.,"<CHANCE%_1>ige Chance, Gegner innerhalb des Zielbereichs 2 Züge lang einzufrieren."
+TID_BOMB_2_INFO,<+ATTRIBUTE%_1> more damage to the center space of the blast zone.,"Verursacht <ATTRIBUTE%_1> mehr Schaden an der Stelle, wo die Bombe einschlägt."
+TID_BOMB_3_INFO,"After attacking, gives surrounding allies <+ATTRIBUTE%_1> Damage for their next Attack.",Verleiht benachbarten Verbündeten einen <ATTRIBUTE_1>igen Angriffsboost.
+TID_MINIONGAUNTLET_1_INFO,"Drops bombs that hit two random surrounding tiles, each dealing <ATTRIBUTE%_1> damage.","Wirft Bomben, die ebenfalls 2 zufälligen angrenzenden Feldern Schaden zufügen."
+TID_MINIONGAUNTLET_2_INFO,"<CHANCE%_1> chance to Dodge (-100% Damage) an incoming attack. After a Dodge, gain a <+ATTRIBUTE%_2> Damage boost.","Chance, dem Angriff auszuweichen"
+TID_MINIONGAUNTLET_3_INFO,"If an enemy survives the first Attack, Attack again dealing <ATTRIBUTE%_1> damage.",Mächtigerer Angriff
+TID_COLLAR_1_INFO,Attacks also hit neighboring columns dealing <ATTRIBUTE%_1> damage.,Verursacht ebenfalls <ATTRIBUTE%_1> Schaden an Ziele in angrenzenden Reihen.
+TID_COLLAR_2_INFO,Enemies hit burn for <ATTRIBUTE_1> Fire damage per turn. Fire effects can stack!,
+TID_COLLAR_3_INFO,The first enemy hit takes <+ATTRIBUTE%_1> damage.,Verursacht <ATTRIBUTE%_1> zusätzlichen Schaden </c> am ersten Gegner.
+TID_AXE_1_INFO,Chance to do an extra spin,Chance auf eine zusätzliche Umdrehung
+TID_AXE_2_INFO,Damage reduction,Schadensreduktion
+TID_AXE_3_INFO,"if attacked, chance for lightning strike","Chance, einen Blitzschlag zu verschießen, wenn Schaden erlitten wird"
+TID_BATTERY_1_INFO,chance for the zap to jump on additional building,"Chance, dass der Knallzauber auf ein zusätzliches Gebäude überspringt"
+TID_BATTERY_2_INFO,small chance for causing super damage,"Geringe Chance, Superschaden zu verursachen"
+TID_BATTERY_3_INFO,damage reduction,Schadensreduktion
+TID_QUIVER_1_INFO,Princess can shoot extra arrow,Prinzessin kann zusätzlichen Pfeil abschießen
+TID_QUIVER_2_INFO,each shot does extra damage,Jeder Schuss verursacht zusätzlichen Schaden.
+TID_QUIVER_3_INFO,"If damaged, chance to return back to the supply","Chance, zu Reserven zurückzukehren, falls Schaden erlitten wird."
+TID_COMBO_MULTIPLIER,<number>x <cF3F2C8>Combo</c>,<number>-fache Combo
+TID_COMBO_PERCENTAGE,+<number>%,+<number> %
+TID_COMBO_DAMAGE,damage,Schaden
+TID_REWARD_TYPE_RESOURCE,Resource: <name>,Ressource: <name>
+TID_REWARD_TYPE_CAP,One more <name>,1x <name>
+TID_REWARD_TYPE_CAP_MULTIPLE,<number> more <name>s,<number>x <name>
+TID_REWARD_TYPE_CAP_TOTAL,Now <number> in total!,Jetzt <number> insgesamt!
+TID_REWARD_TYPE_ELIXIR,<name> Elixir,Elixier
+TID_REWARD_TYPE_ITEM_ELIXIR,<name> Item Fragment,
+TID_REWARD_TYPE_RUNE_ELIXIR,<name> Rune Fragment,
+TID_REWARD_TYPE_ITEM,Item: <name>,Gegenstand: <name>
+TID_REWARD_TYPE_ITEM_UPGRADE,Item Upgrade: <name>,Verbesserung: <name>
+TID_REWARD_TYPE_RUNE,Rune: <name>,
+TID_REWARD_TYPE_RUNE_UPGRADE,Rune Upgrade: <name>,
+TID_REWARD_TYPE_UNLOCK,Unlocked: <name>,Freigeschaltet: <name>
+TID_REWARD_TYPE_LABEL_GOLD,<number> Gold,<number> Gold
+TID_REWERD_TYPE_LABEL_QUEST_TOKENS,<number> Quest Tokens,<number> Questmarken
+TID_REWARD_TYPE_INFO_CAP,Grow your army! Add one more unit to take to battle!,Vergrößere deine Armee und ziehe mit noch mehr Einheiten in den Kampf!
+TID_REWARD_TYPE_PUZZLE_CONSUMABLE,Magic Item: <name>,
+TID_REWARD_TYPE_CRATE,Crate,Ressource: <name>
+TID_CARD_ARCHER_CAP,Grow your army! Get +1 Archer for ALL levels with Archers!,
+TID_CARD_GIANT_CAP,Grow your army! Get +1 Giant for ALL levels with Giants!,
+TID_CARD_PRINCE_CAP,Grow your army! Get +1 Prince for ALL levels with Princes!,
+TID_CARD_FIREBALL_CAP,Care for another? Add +1 Fireball for ALL levels with Fireballs!,
+TID_CARD_BARBARIAN_CAP,Grow your army! Get +1 Barbarian for ALL levels with Barbarians!,
+TID_CARD_WIZARD_CAP,Grow your army! Get +1 Wizard for ALL levels with Wizards!,
+TID_CARD_PEKKA_CAP,Grow your army! Get +1 P.E.K.K.A for ALL levels with P.E.K.K.A!,
+TID_CARD_GOBLIN_CAP,Grow your army! Get +1 Goblin for ALL levels with Goblins!,
+TID_CARD_BOMBER_CAP,Grow your army! Get +1 Bomber for ALL levels with Bombers!,
+TID_CARD_BABY_DRAGON_CAP,Grow your army! Get +1 Baby Dragon for ALL levels with Baby Dragons!,
+TID_CARD_RETREAT_CAP,How about another Retreat? Add +1 for ALL levels with Retreat!,
+TID_CARD_STEP_CAP,How about another Swap? Add +1 for ALL levels with Swap!,
+TID_CARD_CHARGE_CAP,How about another Charge? Add +1 for ALL levels with Charge!,
+TID_CARD_LOG_CAP,Care for another? Add +1 Log for ALL levels with Logs!,
+TID_CARD_ROCKET_CAP,Care for another? Add +1 Rocket for ALL levels with Rockets!,
+TID_CARD_RUSH_CAP,How about another Rush? Add +1 for ALL levels with Rush!,
+TID_CARD_MINION_CAP,Grow your army! Get +1 Minion for ALL levels with Minions!,
+TID_CARD_HEAL_CAP,Care for another? Add +1 Bless for ALL levels with Bless Spells!,
+TID_CARD_FRONTLINE_CAP,How about another Frontline? Add +1 for ALL levels with Frontlines!,
+TID_CARD_ZAP_CAP,Care for another? Add +1 Zap for ALL levels with Zaps!,
+TID_CARD_ARCHER_CAP_CLAIMED,You now have <number> Archers in ALL levels with Archers!,
+TID_CARD_GIANT_CAP_CLAIMED,You now have <number> Giants in ALL levels with Giants!,
+TID_CARD_PRINCE_CAP_CLAIMED,You now have <number> Princes in ALL levels with Princes!,
+TID_CARD_FIREBALL_CAP_CLAIMED,You now have <number> Fireballs in ALL levels with Fireballs!,
+TID_CARD_BARBARIAN_CAP_CLAIMED,You now have <number> Barbarians in ALL levels with Barbarians!,
+TID_CARD_WIZARD_CAP_CLAIMED,You now have <number> Wizards in ALL levels with Wizards!,
+TID_CARD_PEKKA_CAP_CLAIMED,You now have <number> P.E.K.K.As in ALL levels with P.E.K.K.A!,
+TID_CARD_GOBLIN_CAP_CLAIMED,You now have <number> Goblins in ALL levels with Goblins!,
+TID_CARD_BOMBER_CAP_CLAIMED,You now have <number> Bombers in ALL levels with Bombers!,
+TID_CARD_BABY_DRAGON_CAP_CLAIMED,You now have <number> Baby Dragons in ALL levels with Baby Dragons!,
+TID_CARD_RETREAT_CAP_CLAIMED,You now have <number> Retreats in ALL levels with Retreats!,
+TID_CARD_STEP_CAP_CLAIMED,You now have <number> Swaps in ALL levels with Swaps!,
+TID_CARD_CHARGE_CAP_CLAIMED,You now have <number> Charges in ALL levels with Charges!,
+TID_CARD_LOG_CAP_CLAIMED,You now have <number> Logs in ALL levels with Logs!,
+TID_CARD_ROCKET_CAP_CLAIMED,You now have <number> Rockets in ALL levels with Rockets!,
+TID_CARD_RUSH_CAP_CLAIMED,You now have <number> Rushes in ALL levels with Rushes!,
+TID_CARD_MINION_CAP_CLAIMED,You now have <number> Minions in ALL levels with Minions!,
+TID_CARD_HEAL_CAP_CLAIMED,You now have <number> Blesses in ALL levels with Blesses!,
+TID_CARD_FRONTLINE_CAP_CLAIMED,You now have <number> Frontlines in ALL levels with Frontlines!,
+TID_CARD_ZAP_CAP_CLAIMED,You now have <number> Zaps in ALL levels with Zaps!,
+TID_CARD_SWITCH_CAP_CLAIMED,You now have <number> Switches in ALL levels with Switches!,
+TID_CARD_EARTHQUAKE_CAP_CLAIMED,You now have <number> Earthquakes in ALL levels with Earthquakes!,
+TID_CARD_SKELETON,Skeleton,
+TID_CARD_DUNE_DRAGON,Dune Dragon,
+TID_INFO_CLAN_CRATE,"Contains item, army increase or magic item.",
+TID_REWARD_TYPE_INFO_ELIXIR,Elixir is used together with Gold to upgrade your units to make them stronger.,"Elixier und Gold werden verwendet, um deine Einheiten zu verbessern und sie stärker zu machen."
+TID_REWARD_TYPE_INFO_ITEM,Items give additional powers to your troops. Some powers require minimum group size to activate.,Gegenstände verleihen deinen Truppen zusätzliche Kräfte. Manche Kräfte können nur ab einer bestimmten Gruppengröße aktiviert werden.
+TID_REWARD_TYPE_INFO_ITEM_ELIXIR,Collect Item Fragments to upgrade Items for your Crew!,
+TID_REWARD_TYPE_INFO_ITEM_UPGRADE,Items have different levels of power. You just found a more powerful version of this Item.,Gegenstände haben verschiedene Kraftstufen. Du hast gerade eine mächtigere Version dieses Gegenstands gefunden.
+TID_REWARD_TYPE_INFO_RUNE,"Runes have powerful effects, that can activate in battle (if you are lucky!)",
+TID_REWARD_TYPE_INFO_RUNE_ELIXIR,Collect Rune Fragments to upgrade Runes for your Crew!,
+TID_REWARD_TYPE_INFO_RUNE_UPGRADE,Runes can increase in power. You just upgraded this Rune to a higher level!,
+,,
+TID_REWARD_TYPE_INFO_UNLOCK,You can now use this in Battle!,Du kannst dies nun im Kampf einsetzen!
+TID_INFO_GEMS,These precious Gems are used to buy things from the shop and to continue playing even if you're out of energy.,"Diese kostbaren Juwelen können verwendet werden, um Dinge im Shop zu kaufen und um weiterzuspielen, nachdem deine Energie verbraucht ist."
+TID_POPOVER_GEM,These precious <c3CB01D>Gems</c> are used to buy things from the shop and to continue playing even if you're out of energy.,"Diese kostbaren <c3CB01D>Juwelen</c> können verwendet werden, um Dinge im Shop zu kaufen und um weiterzuspielen, nachdem deine Energie verbraucht ist."
+TID_INFO_GOLD,Gold is used for upgrading troops and spells and shopping!,Gold wird zum Verbessern von Truppen und Zaubern und zum Kauf von Dingen im Shop verwendet!
+TID_POPOVER_COINS,Spend <cF8A203>Gold</c> to upgrade your troops and spells.,Mit <cF8A203>Gold</c> kannst du Truppen und Zauber verbessern.
+TID_INFO_STARS,Collect Stars from Chests to unlock Islands!,"Gesamtanzahl an <ccd9b6f>Sterntruhen</c>, die du gesammelt hast."
+TID_INFO_PUZZLE_ENERGY,Quest Energy is used to play the battles in Quest.,"Questenergie wird verwendet, um Quest-Kämpfe zu spielen."
+TID_INFO_ENERGY_SCROLL,Quest Tokens can be used to play battles in Quest when you´re out of Energy.,"Questmarken können verwendet werden, um Kämpfe zu spielen, wenn deine Energie verbraucht ist."
+TID_INFO_CHALLENGE_TOKEN,League Tokens can be used to play battles in League.,"Ligamarken können verwendet werden, um Kämpfe in der Liga zu spielen."
+TID_POPVOER_ENERGY,You have <number>/<maxnumber> <c78b4cd>Quest Energy.</c> Use Energy to play the levels.,"Du hast <number>/<maxnumber> <c78b4cd>Questenergie.</c> Verwende Energie, um die Level zu spielen."
+TID_POPOVER_ENERGY_COUNTER_EMPTY,You're out of <c78b4cd>Quest Energy.</c>,Du hast keine <c78b4cd>Questenergie</c> mehr.
+TID_POPOVER_ENERGY_COUNTER,\nMore in: <time>,\nMehr in: <time>
+TID_POPOVER_ENERGY_COUNTER_FULL,Your <c78b4cd>Quest Energy</c> is maxed out! Go play some levels.,Deine <c78b4cd>Questenergie</c> ist am Limit! Spiele erst ein paar Level.
+TID_POPOVER_ENERGY_SCROLL_COUNT,You have <number>/<maxnumber> <c78b4cd>Quest Tokens.</c> Quest Tokens can be used to play levels when out of Energy.,"Du hast <number>/<maxnumber> <c78b4cd>Questmarken.</c> Questmarken können verwendet werden, um Level zu spielen, wenn deine Energie verbraucht ist."
+TID_POPOVER_ENERGY_SCROLL_COUNT_SINGULAR,You have <number>/<maxnumber> <c78b4cd>Quest Token.</c> Quest Tokens can be used to play levels when out of Energy.,"Du hast <number>/<maxnumber> <c78b4cd>Questmarken.</c> Questmarken können verwendet werden, um Level zu spielen, wenn deine Energie verbraucht ist."
+TID_POPOVER_CHALLENGE,You get one free attack per League Day.\n\nYou have <number>/<maxnumber> <ce48810>League Tokens</c>. Use a Token to play if you're out of attacks. Get more tokens from Season End Chests.,"Du bekommst einen Freiversuch pro Ligatag.\n\nDu hast <number>/<maxnumber> <ce48810>Ligamarken</c>. Verwende eine Marke, um zu spielen, wenn du keine Versuche mehr hast. Hol dir mehr Marken aus Truhen am Saisonende."
+TID_RANDOM_LOOT,Looted from defenses,Von Verteidigungsanlagen geplündert
+TID_WIN_CHALLENGE_CHEST_1,League Chest,Ligatruhe
+TID_WIN_CHEST_N,Island Tresure Chest,Inselschatz-Truhe
+TID_CHALLENGE_CHEST_1,League Chest Bronze XVI,Stufenbelohnung (Level 1)
+TID_CHALLENGE_CHEST_2,League Chest Bronze XV,Stufenbelohnung (Level 2)
+TID_CHALLENGE_CHEST_3,League Chest Bronze XIV,Stufenbelohnung (Level 3)
+TID_CHALLENGE_CHEST_4,League Chest Bronze XIII,
+TID_CHALLENGE_CHEST_5,League Chest Bronze XII,
+TID_CHALLENGE_CHEST_6,League Chest Bronze XI,
+TID_CHALLENGE_CHEST_7,League Chest Bronze X,
+TID_CHALLENGE_CHEST_8,League Chest Bronze IX,
+TID_CHALLENGE_CHEST_9,League Chest Bronze VIII,
+TID_QUEST_CHEST_1,Awesome reward inside!,
+TID_BUTTON_SEARCH,Search,Suchen
+TID_CLAN_NAME,Clan name,Clanname:
+TID_CLAN_DESCRIPTION,Clan description,Clanbeschreibung:
+TID_BUILDING_CANNON,Cannon,Kanone
+TID_BUILDING_GOLD_STORAGE,Gold Storage,Goldlager
+TID_BUILDING_WALL,Wall,Mauer
+TID_BUILDING_XBOW,X-Bow,X-Bogen
+TID_BUILDING_WIZARD_TOWER,Wizard Tower,Magierturm
+TID_BUILDING_ARCHER_TOWER,Archer Tower,Bogenschützenturm
+TID_BUILDING_MORTAR,Mortar,Minenwerfer
+TID_BUILDING_WAGON,Gold Wagon,Goldwagen
+TID_BUILDING_BARREL,Barrel,Fass
+TID_BUILDING_TESLA,Tesla,Tesla
+TID_BUILDING_INFERNO_TOWER,Inferno Tower,Infernoturm
+TID_BUILDING_DRAFT_TACTICS,Tactic Storage,Taktiklager
+TID_BUILDING_DRAFT_TROOPS,Crew Cage,Kaserne
+TID_BUILDING_DRAFT_SPELLS,Spell Storage,Zauberlager
+TID_BUILDING_GOBLIN_HUT,Goblin Hut,
+TID_BUILDING_AIR_DEFENSE,Air Defense,
+TID_BUILDING_TOMBSTONE,Tombstone,
+TID_BUILDING_GOBLINTOWER,Goblin Tower,
+TID_BUILDING_TARGETDUMMY,Target Dummy,
+TID_BUILDING_ESCAPECART,Escaping Gold Cart,
+TID_BUILDING_ESCAPEGOBLIN,Escaping Gold Cart,
+TID_CARD_FIRE_SPIRIT,Fire Spirits,Feuergeister
+TID_CARD_LAVA_PUPPY,Lava Puppy,
+,,
+TID_TROOP_LEVEL_NOT_HIGH_ENOUGH,Troop Level <TROOP_LEVEL> required,
+TID_BACK_BUTTON_PRESSED_DURING_TUTORIAL,Please follow the tutorial!,Bitte folge dem Tutorial!
+TID_NOTIFICIATION_ONE_ENERGY_RESTORED,Energy available again!,Energie wieder verfügbar!
+TID_NOTIFICATION_PUZZLE_ENERGY_RESTORED_ALL,Your Energy is full! Time to battle!,Deine Energie ist voll! Zeit zu kämpfen!
+TID_NOTIFICATION_ENDLESS_MODE_SEASON_CHANGE,New League Season is starting,Neue Ligasaison beginnt
+TID_NOTIFICATION_ENDLESS_MODE_DAY_CHANGE,New League Day has started,Neuer Ligatag hat begonnen
+TID_NOTIFICATION_ENDLESS_MODE_DAY_NOT_YET_PLAYED,Last chance to play League today!,"Letzte Chance, heute in der Liga zu spielen!"
+TID_NOTIFICATION_CLAN_SEASON_CHANGE,New Clan League Season is starting,
+TID_NOTIFICATION_CLAN_SEASON_DAY_CHANGE,New Clan League Day has started,
+TID_NOTIFICATION_CLAN_SEASON_DAY_NOT_YET_PLAYED,Last chance to play Clan League today!,
+TID_NOTIFICATION_NEW_QUEST_AVAILABLE,New side quest is available!,Neue Quest verfügbar!
+TID_NOTIFICATION_NEW_DEALS_IN_SHOP,New deals available in shop!,Neue Angebote im Shop verfügbar!
+TID_NOTIFICATION_COME_BACK_SMALL,Your troops want to attack.,Deine Truppen wollen angreifen.
+TID_NOTIFICATION_COME_BACK_MEDIUM,Your troops want to attack.,Deine Truppen wollen angreifen.
+TID_NOTIFICATION_COME_BACK_LARGE,Your troops want to attack.,Deine Truppen wollen angreifen.
+TID_QUEST_COMPLETED,Side Quest complete!,Nebenquest abgeschlossen!
+TID_QUEST_EXPIRED,Side Quest expired,Nebenquest abgelaufen.
+TID_ENERGY_SCROLL,Quest Tokens,Questmarken
+TID_CHALLENGE_TOKEN,League Tokens,Ligamarken
+TID_ENDLESS_TRIES_LEFT,<NUM> Free Attacks!,<NUM> Freiversuche!
+TID_ENDLESS_TRIES_LEFT_SINGULAR,Free Attack!,Freiversuch!
+TID_ENDLESS_BEST_SCORE_FOR_TODAY,Best score:,Bestleistung:
+TID_ENDLESS_DAY_TIME_LEFT,<TIME>,<TIME>
+TID_ENDLESS_DAY_TIME_LEFT_GAME,<TIME>,<TIME>
+TID_ENDLESS_SEASON_TIME_LEFT,<cF3F2C8>Season ends in</c> <TIME>,<cF3F2C8>Saison endet in</c> <TIME>.
+TID_ENDLESS_SEASON_DAY,<cF3F2C8>Day</c> <DAY>,<cF3F2C8>Tag</c> <DAY>
+TID_ENDLESS_MODE_UNLOCKED_AT,Unlock by reaching\nMain Quest <cf3f2c8><LEVEL></c>,
+TID_CLANS_UNLOCKED_AT,Unlock by reaching\nMain Quest <cf3f2c8><LEVEL></c>,
+TID_CHALLENGE_STAY,Staying on current League level,Du bleibst auf der aktuellen Ligastufe.
+TID_CHALLENGE_MOVE_UP,Moving up to a higher League level,Du steigst auf die nächste Ligastufe auf.
+TID_CHALLENGE_MOVE_DOWN,Moving down to a lower League level,Du steigst auf die vorherige Ligastufe ab.
+TID_CHALLENGE_LEADERBOARD_LEGEND,Total of daily high scores,Gesamtsumme der täglichen Highscores
+TID_CHALLENGE_SEASON_OVER,Season over,Saison vorbei
+TID_BUTTON_RANKING,Ranking,Ranking
+TID_LEAGUE_LEGENDARY_1,Legendary I,Legendär I
+TID_LEAGUE_LEGENDARY_2,Legendary II,Legendär II
+TID_LEAGUE_LEGENDARY_3,Legendary III,Legendär III
+TID_LEAGUE_PLATINUM_1,Platinum I,Platin I
+TID_LEAGUE_PLATINUM_2,Platinum II,Platin II
+TID_LEAGUE_PLATINUM_3,Platinum III,Platin III
+TID_LEAGUE_GOLD_1,Gold I,Gold I
+TID_LEAGUE_GOLD_2,Gold II,Gold II
+TID_LEAGUE_GOLD_3,Gold III,Gold III
+TID_LEAGUE_SILVER_1,Silver I,Silber I
+TID_LEAGUE_SILVER_2,Silver II,Silber II
+TID_LEAGUE_SILVER_3,Silver III,Silber III
+TID_LEAGUE_BRONZE_1,Bronze I,Bronze I
+TID_LEAGUE_BRONZE_2,Bronze II,Bronze II
+TID_LEAGUE_BRONZE_3,Bronze III,Bronze III
+TID_LEAGUE_BRONZE_4,Bronze IV,Bronze IV
+TID_LEAGUE_BRONZE_5,Bronze V,Bronze V
+TID_LEAGUE_BRONZE_6,Bronze VI,Bronze VI
+TID_LEAGUE_BRONZE_7,Bronze VII,Bronze VII
+TID_LEAGUE_BRONZE_8,Bronze VIII,Bronze VIII
+TID_LEAGUE_BRONZE_9,Bronze IX,Bronze IX
+TID_LEAGUE_BRONZE_10,Bronze X,Bronze X
+TID_LEAGUE_BRONZE_11,Bronze XI,Bronze XI
+TID_LEAGUE_BRONZE_12,Bronze XII,Bronze XII
+TID_LEAGUE_BRONZE_13,Bronze XIII,Bronze XIII
+TID_LEAGUE_BRONZE_14,Bronze XIV,Bronze XIV
+TID_LEAGUE_BRONZE_15,Bronze XV,Bronze XV
+TID_LEAGUE_BRONZE_16,Bronze XVI,Bronze XVI
+TID_FORCE_ONLINE,Go Online to continue playing!,"Gehe online, um weiterzuspielen!"
+TID_BUILDING_FURNACE,Furnace,Ofen
+TID_QQ_LOGIN_BUTTON,QQ Login,Bei QQ anmelden
+TID_QQ_LOGGED_IN,Logged in to QQ,Bei QQ angemeldet
+TID_WECHAT_LOGIN_BUTTON,WeChat Login,Bei WeChat anmelden
+TID_WECHAT_NOT_INSTALLED,You haven't installed WeChat yet,Du hast WeChat noch nicht installiert.
+TID_WECHAT_LOGGED_IN,Logged in to WeChat,Bei WeChat angemeldet
+TID_WECHAT_LOGOUT_BUTTON,Log out,Abmelden
+TID_GUEST_LOGIN_BUTTON,Guest Login,Als Gast anmelden
+TID_TAP_UNITS_TO_ATTACK,Tap units to attack!,"Tippe auf Einheiten, um anzugreifen!"
+TID_COLLECTION_LOCKED_CARDS_HEADER,To be found:,Folgendes kannst du finden:
+TID_CARD_FOUND_AFTER_COMPLETING_MAP_NODE,Found after completing <NAME>,Wird nach Abschließen von <NAME> gefunden
+TID_CARD_FOUND_IN_REGION_1,Found somewhere in <NAME> area.,Ist irgendwo im -Gebiet zu finden.
+TID_CARD_FOUND_IN_REGION_2,Rumored to be somewhere in <NAME>.,Befindet sich Gerüchten zufolge in <NAME>
+TID_CARD_FOUND_IN_REGION_3,Somewhere in <NAME>… possibly?,Möglicherweise irgendwo im folgenden Gebiet: <NAME>
+TID_CARD_FOUND_IN_REGION_4,Last seen in <NAME>.,Zuletzt im Gebiet <NAME> gesichtet
+TID_POPUP_SKIP_TUTORIAL_TITLE,Skip tutorial?,Tutorial überspringen?
+TID_POPUP_SKIP_TUTORIAL_TEXT,Are you sure you want to skip this part of the tutorial?\n\nYou will not see this part again.,"Bist du sicher, dass du diesen Teil des Tutorials überspringen willst?\n\nDu wirst nicht mehr hierher zurückkehren."
+TID_POPUP_SKIP_TUTORIAL_POSITIVE,Skip,Überspringen
+TID_PLAYER_STAT_CURRENT_SEASON,Current season:,Aktuelle Saison:
+TID_PLAYER_STAT_SEASON_RANK,<RANK>. in <SEASON_NAME>,<RANK> in <SEASON_NAME>
+TID_PLAYER_STAT_SEASON_NOT_PLAYED,Not played,Nicht gespielt
+TID_PLAYER_STAT_PREVIOUS_SEASON,Previous season:,Vorherige Saison:
+TID_PLAYER_STAT_BEST_SEASON,Best season:,Beste Saison:
+TID_CLAN_STAT_TODAY,Today:,
+TID_CLAN_STAT_COMPLETED_CHALLENGES,Completed challenges:,
+TID_CLAN_STAT_TOTAL_ATTACKS,Total attacks:,
+TID_CLAN_STAT_TOP_CONTRIBUTORS,Top members:,
+TID_BUTTON_CLAN_STATS_MORE,More...,
+TID_CHALLENGE_SEASON_SCORE_EXPLANATION,Season Score: the total of daily high scores (the highest Stages beaten and the number of defenses destroyed on the last Stages).,"Saisonpunktzahl: Die Gesamtsumme der täglichen Highscores (die höchsten abgeschlossenen Stufen und die Anzahl der Verteidigungen, die in den letzten Stufen zerstört wurden)"
+TID_CHALLENGE_SCORE_EXPLANATION,High Score of the Day: the highest Stage beaten and the number of defenses destroyed on the last Stage.,Highscore des Tages: Die höchste abgeschlossene Stufe und die Anzahl der in der letzten Phase zerstörten Verteidigungsanlagen
+TID_CHALLENGE_REFILL_EXPLANATION,These units are only available as refills from draft buildings and between Stages.,Diese Einheiten sind nur als Nachschub von Auswahlgebäuden und zwischen Stufen verfügbar.
+TID_PLAYER_STAT_DAILY_SCORES,Daily high scores:,Tägliche Highscores:
+TID_PLAYER_STAT_BEST_DAILY,Best daily score:,Bester Tageswert:
+TID_PLAYER_STAT_TOTAL_STAGES,Total stages defeated:,Insgesamt abgeschlossene Stufen:
+TID_PLAYER_STAT_DAY,Day,Tag
+TID_YOU,You,Du
+TID_POPUP_SURVEY_TITLE,Help Make Clash Quest Better!,"Hilf dabei, Clash Quest zu verbessern!"
+TID_POPUP_SURVEY_TEXT,Want to take part in a survey? Answer all the questions and finish the survey and you'll receive <REWARD_GEMS> gems.,"Möchtest du an einer Umfrage teilnehmen? Beantworte alle Fragen und schließe den Fragebogen ab, um <REWARD_GEMS> Juwelen zu erhalten."
+TID_POPUP_SURVEY_ACCEPT_BUTTON,Take survey,An Umfrage teilnehmen
+TID_POPUP_SURVEY_DECLINE_BUTTON,Decline,Ablehnen
+,,
+TID_PLAYER_RESEARCH_TITLE,Share Feedback on Clash Quest,
+TID_PLAYER_RESEARCH_TEXT,Would you like to take part in a video survey with our research partner Mindswarms?,
+TID_PLAYER_RESEARCH_ACCEPT_BUTTON,Yes,
+TID_PLAYER_RESEARCH_DECLINE_BUTTON,No,
+,,
+TID_SURVEY_COMPLETED,Thanks for taking the survey!,"Vielen Dank, dass du an der Umfrage teilgenommen hast!"
+TID_SURVEY_TITLE,Clash Quest Survey,Clash Quest-Umfrage
+TID_TENCENT_LOGIN_AGREEMENT_POPUP_TITLE,Important notice,Wichtiger Hinweis
+TID_TENCENT_LOGIN_AGREEMENT_POPUP,"Before using Tencent services, please carefully read <TOS>Tencent Game License and Service Agreement</TOS>, <PP>Tencent Game Privacy Protection Guidelines</PP> and <CHILDREN>Tencent Game Children Privacy Protection Guidelines</CHILDREN> and ensure that you fully understand the items and our processing rules. Meanwhile, please pay attention to items in these agreements that exempt or limit our liability, items that limit your right, appointed solution of dispute and jurisdiction clauses. Please press \qAgree\q if you have carefully read and agree with <TOS>, <PP> and <CHILDREN>.","Bevor du Tencent-Dienste nutzt, lies bitte Folgendes: <TOS>Tencent Games‘ Lizenz- und Nutzungsvertrag</TOS>, <PP>Tencent Games‘ Datenschutzrichtlinien</PP> und <CHILDREN>Tencent Games‘ Datenschutzrichtlinien für junge Spieler</CHILDREN>. Stelle sicher, dass du alle Inhalte und unsere Verarbeitungsregeln verstehst. Bitte achte auf Inhalte in diesen Vereinbarungen, die Haftungsverpflichtungen unsererseits begrenzen oder vollständig ausschließen oder deine eigenen Rechte einschränken, sowie auf Streitschlichtungs- und Zuständigkeitsklauseln. Bitte tippe auf \qZustimmen\q, wenn du <TOS>, <PP> und <CHILDREN> sorgfältig gelesen hast und einverstanden bist."
+TID_TENCENT_LOGIN_AGREEMENT_POPUP_AGREE,Agree,Zustimmen
+TID_TENCENT_LOGIN_AGREEMENT_POPUP_REFUSE,Refuse,Ablehnen
+TID_TENCENT_LOGIN_AGREEMENT_POPUP_2,"Please note that you need to carefully read and agree with\n<TOS>Tencent Game License and Service Agreement</TOS>,\n<PP>Tencent Game Privacy Protection Guidelines</PP> and\n<CHILDREN>Tencent Game Children Privacy Protection Guidelines</CHILDREN>\nbefore accessing the game.","Bitte beachte, dass du\n<TOS>Tencent Games‘ Lizenz und Nutzungsvertrag</TOS>,\n<PP>Tencent Games‘ Datenschutzrichtlinien</PP> und\n<CHILDREN>Tencent Games‘ Datenschutzrichtlinien für junge Spieler</CHILDREN>\nsorgfältig lesen und ihnen zustimmen musst, bevor du auf das Spiel zugreifen kannst."
+TID_TENCENT_LOGIN_AGREEMENT_POPUP_BACK,Back,Zurück
+TID_TENCENT_LOGIN_AGREEMENT_POPUP_NO,No,Nein
+TID_TERMS_OF_SERVICE_BUTTON_TENCENT,Tencent Game License and Service Agreement,Tencent Games Spiellizenz und Nutzungsvertrag
+TID_PRIVACY_POLICY_BUTTON_TENCENT,Tencent Game Privacy Protection Guidelines,Tencent Games Datenschutzrichtlinien
+TID_PARENTS_GUIDE_BUTTON_TENCENT,Tencent Game Children Privacy Protection Guidelines,Tencent Games Datenschutzrichtlinien für junge Spieler
+TID_TENCENT_LOGIN_AGREEMENTS,"I have carefully read and agree with <TOS>Tencent Game License and Service Agreement</TOS>, <PP>Tencent Game Privacy Protection Guidelines</PP> and <CHILDREN>Tencent Game Children Privacy Protection Guidelines</CHILDREN>.","Ich habe <TOS>Tencent Games‘ Spiellizenz und Nutzungsvertrag</TOS>, <PP>Tencent Games‘ Datenschutzrichtlinien</PP> und <CHILDREN>Tencent Games‘ Datenschutzrichtlinien für junge Spieler</CHILDREN> sorgfältig gelesen und stimme ihnen zu."
+TID_TENCENT_LOGIN_AGREEMENT_NOTE,"You need to carefully read and agree with\n<TOS>Tencent Game License and Service Agreement</TOS>,\n<PP>Tencent Game Privacy Protection Guidelines</PP> and\n<CHILDREN>Tencent Game Children Privacy Protection Guidelines</CHILDREN>\nbefore accessing the game.","Du musst\n<TOS>Tencent Games‘ Lizenz und Nutzungsvertrag</TOS>,\n<PP>Tencent Game‘s Datenschutzrichtlinien</PP> und\n<CHILDREN>Tencent Games‘ Datenschutzrichtlinien für junge Spieler</CHILDREN>\nsorgfältig lesen und ihnen zustimmen, bevor du auf das Spiel zugreifen kannst."
+TID_TENCENT_GUEST_LOGIN_WARNING_TITLE,Log in as guest?,Als Gast einloggen?
+TID_TENCENT_GUEST_LOGIN_WARNING,"In accordance with the latest anti-addiction rules, you will be unable to complete real-name verification when logged in with a Guest account, and your playtime is restricted to 1 hour every 15 days. To ensure the very best gaming experience, we highly recommend logging in with either QQ or WeChat and completing your real-name verification.",Die geltenden Bestimmungen zur Suchtbekämpfung verbieten eine Namensverifizierung mittels Gastkonto und beschränken die Spielzeit auf eine Stunde alle 15 Tage. Für höchsten Spielgenuss raten wir daher dringend zu einer Anmeldung via QQ oder WeChat zur Verifizierung deines bürgerlichen Namens.
+TID_ENERGY_DUMP_EXPLANATION,Use <c78b4cd>Quest Energy</c> to Explore this wreck.\n\nYou´ll get at least <cF8A203><number> Gold</c> and possibly more…,
+TID_ENERGY_DUMP_EXPLANATION_TOKENS,Use <c78b4cd>Quest Tokens</c> to Explore this wreck.\n\nYou´ll get at least <cF8A203><number> Gold</c> and possibly more…,
+TID_ENERGY_DUMP_NODE_LOCKED,You need to unlock this Island before you can Explore this wreck.,
+TID_ENERGY_DUMP_WAIT,You have some rewards already pending. Wait a bit.,
+TID_ENERGY_DUMP_GENERIC_ERROR,You can´t access this right now...\n\n(error <number>),
+TID_BUTTON_EXPLORE,Explore,
+TID_ENERGY_DUMP_1,Shipwreck,
+TID_CLAIM_REWARD,Claim reward,Belohnung einfordern
+TID_SEASON_END_TITLE,League Season Ended,Ligasaison ist zu Ende
+TID_SEASON_END_TEXT_UP,You moved up to the <cffc620><league></c>!\nCongratulations!,Du bist in <cffc620><league></c> aufgestiegen!\nGlückwunsch!
+TID_SEASON_END_TEXT_SAME,You stayed on the <cffc620><league></c>.\nGood work!,Du bist in <cffc620><league></c> geblieben.\nGut gemacht!
+TID_SEASON_END_TEXT_DOWN,You moved down to the <cffc620><league></c>.,Du bist in <cffc620><league></c> abgestiegen.
+TID_CLAN_SEASON_END_TITLE,Clan League Season Ended,
+TID_CLAN_SEASON_END_TEXT_UP,Your clan moved up to <cffc620><league></c>!\nCongratulations!,
+TID_CLAN_SEASON_END_TEXT_SAME,Your clan stayed on <cffc620><league></c>.\nGood work!,
+TID_CLAN_SEASON_END_TEXT_DOWN,Your clan moved down to <cffc620><league></c>.,
+TID_ACCOUNT_LOCKED_TITLE,Account Locked,Konto gesperrt
+TID_ACCOUNT_LOCKED_TEXT,Your account has been locked for security reasons. Enter the unlock code to recover your account.,"Dein Konto wurde aus Sicherheitsgründen gesperrt. Gib den Freischaltcode ein, um dein Konto wiederherzustellen."
+TID_ACCOUNT_LOCKED_TEXT2,Enter unlock code here:,Freischaltcode hier eingeben:
+TID_ACCOUNT_LOCKED_INVALID_CODE,Invalid unlock code!,Ungültiger Freischaltcode!
+TID_OFFER_STARTER_PACK,Starter Pack,
+TID_OFFER_LEAGUE_PACK,League Pack,
+TID_OFFER_GOBLIN_PACK,Goblin Pack,
+TID_OFFER_PEKKA_PACK,P.E.K.K.A Pack,
+TID_OFFER_BABY_DRAGON_PACK,Baby Dragon Pack,
+TID_OFFER_BOMBER_PACK,Bomber Pack,
+TID_OFFER_MINION_PACK,Minion Pack,
+TID_OFFER_REGION_2_PACK,Lava Land Pack,
+TID_OFFER_REGION_3_PACK,Shock Shores Pack,
+TID_OFFER_REGION_4_PACK,Elixir Springs Pack,
+TID_OFFER_REGION_5_PACK,Lava Jungle Pack,
+TID_OFFER_REGION_6_PACK,Boneyard Beach Pack,
+TID_OFFER_ARMY_PACK,Army Pack,
+TID_OFFER_ADVENTURER_PACK,Adventurer Pack,
+TID_OFFER_ITEM_PACK,Item Pack,
+TID_OFFER_ADVENTURER_GOLD_PACK,Adventurer Gold Pack,
+TID_OFFER_BIG_QUEST_PACK,Big Quest Pack,
+TID_OFFER_BOMB_MINER_PACK,Bomb Miner Pack,
+TID_OFFER_MAGIC_BELL,Magic Summoner Pack,
+TID_OFFER_MAGIC_MISSILE,Magic Missile Pack,
+TID_OFFER_VALUE,value,
+TID_BARBARIAN_ITEM,Barbarian Item,
+TID_ARCHER_ITEM,Archer Item,
+TID_WIZARD_ITEM,Wizard Item,
+TID_GIANT_ITEM,Giant Item,
+TID_PRINCE_ITEM,Prince Item,
+TID_GOBLIN_ITEM,Goblin Item,
+TID_PEKKA_ITEM,P.E.K.K.A Item,
+TID_BABY_DRAGON_ITEM,Baby Dragon Item,
+TID_BOMBER_ITEM,Bomber Item,
+TID_MINION_ITEM,Minion Item,
+TID_BARBARIAN_RUNE,Barbarian Rune,
+TID_ARCHER_RUNE,Archer Rune,
+TID_GIANT_RUNE,Giant Rune,
+TID_WIZARD_RUNE,Wizard Rune,
+TID_PRINCE_RUNE,Prince Rune,
+TID_PEKKA_RUNE,P.E.K.K.A Rune,
+TID_BABY_DRAGON_RUNE,Baby Dragon Rune,
+TID_BOMBER_RUNE,Bomber Rune,
+TID_MINION_RUNE,Minion Rune,
+TID_GOBLIN_RUNE,Goblin Rune,
+TID_BOMB_MINER_RUNE,Bomb Miner Rune,
+TID_HOGRIDER_ITEM,Hog Rider Item,
+TID_HOGRIDER_RUNE,Hog Rider Rune,
+TID_OFFER_INFO_RESOURCES,<NUM> <RESOURCE>,
+TID_OFFER_INFO_CONSUMABLES,<NUM> <CONSUMABLE>,
+TID_POPOVER_CLAN_CRATE,<NUM> Crate,
+TID_POPOVER_CLAN_CRATE_MULTIPLE,<NUM> Crates,
+TID_CLAN_DAILY_LOOT_POPOVER_HEADER,Clan rewards today so far:,
+TID_OFFER_RANDOM_ITEM_FOR_RANDOM_TROOP_SINGULAR,1 random item (for random troop),
+TID_OFFER_RANDOM_ITEM_FOR_RANDOM_TROOP,<NUM> random items (for random troops),
+TID_OFFER_RANDOM_ITEM_FOR_TROOP_SINGULAR,1 random item (for <TROOP>),
+TID_OFFER_RANDOM_ITEM_FOR_TROOP,<NUM> random items (for <TROOP>),
+TID_OFFER_RANDOM_ITEM,Random item,
+TID_OFFER_RANDOM_RUNE_FOR_RANDOM_TROOP_SINGULAR,Rune (for random troop),
+TID_OFFER_RANDOM_RUNE_FOR_RANDOM_TROOP,<NUM> runes (for random troops),
+TID_OFFER_RANDOM_RUNE_FOR_TROOP_SINGULAR,Rune (for <TROOP>),
+TID_OFFER_RANDOM_RUNE_FOR_TROOP,<NUM> runes (for <TROOP>),
+TID_OFFER_RANDOM_RUNE,Random rune,
+TID_OFFER_RANDOM_ARMY_INCREASE_TITLE,Random army increase,
+TID_OFFER_RANDOM_ARMY_INCREASE_SINGULAR,1 random army increase (for random troop or spell),
+TID_OFFER_RANDOM_ARMY_INCREASE,<NUM> random army increases (for random troop or spell),
+TID_OFFER_ARMY_INCREASE_FOR_CARD_SINGULAR,1 army increase (for <CARD>),
+TID_OFFER_ARMY_INCREASE_FOR_CARD,<NUM> army increases (for <CARD>),
+TID_OFFER_ELIXIR_FOR_RANDOM_CARDS,<NUM> Elixir (for random troops),
+TID_OFFER_ELIXIR_FOR_CARD,<NUM> Elixir (for <CARD>),
+TID_OFFER_DONT_MISS_ONE_TIME_CHANCE,Don't miss this <VALUE>x ONE time offer!,
+TID_OFFER_POPOVER_HEADER,You will get:,
+TID_OFFER_PURCHASE_LIMIT_REACHED,Purchase limit reached,
+TID_OFFER_UNABLE_TO_PURCHASE,Unable to purchase,
+TID_SHOP_OFFER_POPOVER,New special deal available!,
+TID_SHOP_OFFERS_POPOVER,New special deals available!,
+TID_DUNGEON,Dungeon,
+TID_DUNGEON_1_NAME,Jungle Bay,
+TID_DUNGEON_2_NAME,Magma Pit,
+TID_DUNGEON_3_NAME,Charged Caverns,
+TID_DUNGEON_4_NAME,Dragontooth Lair,
+TID_DUNGEON_5_NAME,Lava Rift,
+TID_DUNGEON_6_NAME,Bone Cellar,
+TID_BUTTON_ATTACK_DUNGEON_START,Play,
+TID_BUTTON_ATTACK_DUNGEON_CONTINUE,Continue,
+TID_LEAGUE_SEASON_END_CHEST_DESCRIPTION,\nThis season end reward contains:\n• <cF8A203><NUM_GOLD></c> Gold\n• <c3CB01D><NUM_GEMS></c> Gems\n• <ce48810><NUM_TOKENS></c> League Tokens\n• <ce048d8><NUM_ELIXIR></c> Elixir... or even more gold!,
+TID_LEAGUE_SEASON_END_CHEST_DESCRIPTION_NO_ELIXIR,\nThis season end reward contains:\n• <cF8A203><NUM_GOLD></c> Gold\n• <c3CB01D><NUM_GEMS></c> Gems\n• <ce48810><NUM_TOKENS></c> League Tokens,
+TID_CLAN_LEAGUE_SEASON_END_CHEST_DESCRIPTION,\nThis season end reward contains:\n• <cF8A203><NUM_GOLD></c> Gold\n• <c3CB01D><NUM_GEMS></c> Gems\n• <ce048d8><NUM_ELIXIR></c> Elixir... or even more gold!,
+TID_CLAN_LEAGUE_SEASON_END_CHEST_DESCRIPTION_NO_ELIXIR,\nThis season end reward contains:\n• <cF8A203><NUM_GOLD></c> Gold\n• <c3CB01D><NUM_GEMS></c> Gems,
+TID_TREASURE_MAP,Compass,
+TID_INFO_TREASURE_MAP,Discover a Treasure Dungeon on the map!,
+TID_SHOP_DEAL_TREASURE_MAP,Compass,
+TID_ITEM_UPGRADE_MAX,<NAME> is already at max level!,
+TID_RUNE_UPGRADE_MAX,<NAME> is already at max level!,
+TID_CAP_MAX_EXPLANATION,You have all <NUMBER> <NAME>s out of maximum of <MAX>!,Du hast 1 <NAME> von maximal <MAX>.
+TID_BUTTON_REROLL,Reroll,
+TID_EXTRA_HEALTH,Health Increase,
+TID_ACCOUNT_DELETED_ON_REQUEST_TEXT,This account has been disabled due to a deletion request and can no longer be recovered.,
+TID_ACCOUNT_DELETED_DUE_INACTIVITY_TEXT,This account has been disabled due to inactivity and can no longer be recovered.,
+TID_ACCOUNT_DISABLED_TEXT,Account Disabled,
+TID_ACCOUNT_DELETION_WARNING_TITLE,Account Deletion Warning,
+TID_ACCOUNT_DELETION_WARNING_TEXT,Following your request your account will be deleted in <time>. If you have changed your mind contact Help and Support to cancel your deletion request.,
+TID_ACCOUNT_DELETION_SOON_WARNING_TEXT,Following your request your account will be deleted soon.,
+TID_ACCOUNT_DELETION_WARNING_CONTACT_PS,You have requested this account to be deleted. You have <time> left to cancel the deletion.,
+TID_DAILY_DEAL,Daily Deal,
+TID_UNKNOWN_BOSS,???,
+TID_UNABLE_TO_START_CLAN_CHALLENGE,Unable to start Clan Challenge,
+,,
+TID_LEVEL_RECOMMENDATION_HEADER,Recommended levels,
+TID_LEVEL_RECOMMENDATION_WAITING,Wednesday is considering your options…,
+TID_LEVEL_RECOMMENDATION_RESULTS,Wednesday recommends these levels:,
+,,
+TID_CONSUMABLE_REROLL,Restart Token,
+TID_CONSUMABLE_SHUFFLE,Rally Horn,
+TID_CONSUMABLE_UNDO,Undo Clock,
+TID_CONSUMABLE_REINFORCEMENT,Summon Bell,
+TID_CONSUMABLE_MAGICMISSILE,Missile Wand,
+,,
+TID_CONSUMABLE_REROLL_INFO,Start again with a new opening formation!,
+TID_CONSUMABLE_SHUFFLE_INFO,Re-arrange your Crew into groups for bigger attacks!,
+TID_CONSUMABLE_UNDO_INFO,Rewind time to undo your last attack and try again!,
+TID_CONSUMABLE_REINFORCEMENT_INFO,Summon refill troops to your army!,
+TID_CONSUMABLE_MAGICMISSILE_INFO,Fire three magic missiles (200 damage each) at random enemies!,
+TID_CONSUMABLE_UNDO_NOT_POSSIBLE,You can Undo only after a spell or a troop attack.,
+TID_CONSUMABLE_REROLL_NOT_POSSIBLE,You can Restart only at the start of the game.,
+TID_CONSUMABLE_SHUFFLE_NOT_POSSIBLE,You can use Rally Horn only when there are troops on board.,
+TID_CONSUMABLE_NOT_FOUND_YET,Magic Item not found yet.,
+TID_LEVEL_END_CONSUMABLES_HINT,You can still use Magic Items to try to clear the level!,
+,,
+TID_GEMS_RECEIVED,Gems received,
+TID_TAP_TO_WRITE,Tap to write a new message,
+TID_CLAN_CHALLENGE_UNABLE_TO_START,Unable to start Clan Challenge. Fail code: <CODE>,
+TID_CLAN_CHALLENGE_MAX_TOTAL_CLAN_ATTACKS_TODAY_FULL,Clan has reached <MAX_COUNT> attacks for today,
+TID_CLAN_CHALLENGE_ALREADY_PLAYED_TODAY,You've already used your Clan Attack for today.,
+TID_CLAN_CHALLENGE_DAY_OVER,Clan League day is over.,
+TID_CLAN_CHALLENGE_SEASON_OVER,Clan League season is over.,
+TID_CLAN_CHALLENGE_SOMEONE_PLAYING,Another player currently playing.,
+TID_CLAN_CHALLENGE_TRY_COUNT_POPOVER,Your Clan has made <NUMBER> Attacks on this Challenge.,
+TID_CLAN_CHALLENGE_TRY_COUNT_POPOVER_SINGULAR,Your Clan has made 1 Attack on this Challenge.,
+TID_CLAN_CHALLENGE_TRY_COUNT_POPOVER_NONE,Your Clan hasn't made any Attacks on this Challenge yet.,
+TID_CLAN_CHALLENGE_COMPLETION_PERCENTAGE_POPOVER,<NUMBER>% of the Level was completed on the best attempt.,
+TID_CLAN_CHALLENGE_COMPLETION_PERCENTAGE_POPOVER_NO_ATTEMPTS,Your Clan hasn't attempted to clear this Level yet.,
+TID_CLAN_CHALLENGE_BOSS_BAR_LABEL,Health: <NUMBER>%,
+TID_CLAN_CHALLENGE_DUNGEON_BAR_LABEL,Completed: <STAGES>/<TOTAL_STAGES>,
+TID_CLAN_CHALLENGE_BOSS_BAR_POPOVER,This boss has <NUMBER>% Health left.,
+TID_CLAN_CHALLENGE_BOSS_BAR_POPOVER_FULL,This boss is still in full Health.,
+TID_CLAN_CHALLENGE_DUNGEON_BAR_POPOVER_NONE,Your Clan hasn't completed any Stages in this Dungeon.,
+TID_CLAN_CHALLENGE_DUNGEON_BAR_POPOVER,Your Clan has completed <STAGES> out of <TOTAL_STAGES> Stages in this Dungeon.,
+TID_CLAN_CHALLENGE_POINTS_POPOVER_LEVEL,Your Clan gets <COMPLETION_POINTS> Clan Points if you clear this Level.,
+TID_CLAN_CHALLENGE_POINTS_POPOVER_LEVEL_SINGULAR,Your Clan gets 1 Clan Point if you clear this Level.,
+TID_CLAN_CHALLENGE_POINTS_POPOVER_BOSS,Beating this Boss gives <COMPLETION_POINTS> Clan Points to your Clan.,
+TID_CLAN_CHALLENGE_POINTS_POPOVER_BOSS_SINGULAR,Beating this Boss gives 1 Clan Point to your Clan.,
+TID_CLAN_CHALLENGE_POINTS_POPOVER_DUNGEON_COMPLETION_EXTRA,"<POINTS_LEFT> Clan Points can be earned from this Dungeon: 1 Point for each completed Stage, plus extra <COMPLETION_POINTS> Points for clearing the last Stage.",
+TID_CLAN_CHALLENGE_POINTS_POPOVER_DUNGEON,<POINTS_LEFT> Clan Points can be earned from this Dungeon (1 Point for each completed Stage).,
+TID_CLAN_CHALLENGE_POINTS_POPOVER_DUNGEON_SINGULAR,Beating each Stage gives 1 Point to your Clan. Plus 1 additional Point for completing the Dungeon.,
+TID_POPOVER_CLAN_POINTS_TOTAL,Your Clan's total Points for this Season.,
+TID_POPOVER_CLAN_POINTS_TODAY,Your Clan's Points earned on this Day.,
+TID_POPOVER_CLAN_ATTACKS_TODAY,Remaining clan member attacks for this Day.,
+TID_POPOVER_CLAN_TIME_LEFT,Time left on this Day for Clan to do attacks.,
+TID_POPOVER_CLAN_CURRENT_DAY,Current Day of the Season.,
+TID_CLAN_LEAGUE,Clan League,
+TID_TAB_CLAN,Clans,
+TID_CLANS,Clans,
+TID_CLAN,Clan,
+TID_CLANS_DESCRIPTION,Join a Clan and compete in Clan League to unlock rewards!,
+TID_CLANS_JOIN_PROMPT,Find or create a Clan!,
+TID_BUTTON_CLAN_ATTACK_OCCUPIED,Being attacked by,
+TID_BUTTON_CLAN_ATTACK_USED,Attack used,
+TID_BUTTON_CLAN_ATTACK_NOT_AVAILABLE,Not available,
+TID_CLAN_RANKING,Ranking:,
+TID_LABEL_TODAY,Today:,
+TID_SHARE_DIALOG_TITLE,Share,
+TID_SHARE_DIALOG_COPY_ALERT_MESSAGE,Link copied to clipboard,
+TID_SHARE_DIALOG_COPY_ALERT_BUTTON,OK,
+TID_INVITE,Invite,
+TID_CREATE,Create a Clan,
+TID_INFO,Info,
+TID_SEARCH,Search,
+TID_CLAN_SEARCH_PROMPT,Type a Clan name to search,
+TID_CLAN_NAME_PROMPT,Name your Clan,
+TID_CLAN_DESCRIPTION_PROMPT,Enter a short description for your Clan,
+TID_CREATE_CLAN_INFOTEXT,Note: a Clan needs to have at least <NUM> members to enter the Clan League.,
+TID_CREATE_CLAN_POPUP_BUTTON,Create,
+TID_CLAN_TYPE,Clan type,
+TID_CLAN_REQUIREMENT,Required Island,
+TID_CLAN_JOIN_REQUEST_SENT,Join request sent,
+TID_INVALID_DESCRIPTION,Invalid description,
+TID_PLAYER_NAME_PROMPT,Enter player name,
+TID_CLAN_TYPE_OPEN,Open,
+TID_CLAN_TYPE_INVITE_ONLY,Invite only,
+TID_CLAN_TYPE_CLOSED,Closed,
+TID_ALLIANCE_ACCEPTED_BY,<c7CD400>Accepted by <NAME>.</c>,
+TID_ALLIANCE_REJECTED_BY,<cFF6E5D>Rejected by <NAME>.</c>,
+TID_ALLIANCE_JOIN_REQUEST,Player requested to join Clan.,
+,,
+TID_POPUP_MAGIC_ITEMS_TITLE,Magic Items,
+TID_POPUP_MAGIC_ITEMS_MORE_BUTTON,Get more,
+TID_POPUP_MAGIC_ITEMS_INVENTORY,Current inventory:,
+,,
+TID_LEAGUE_CHEST_28,Legendary I Season Reward,
+TID_LEAGUE_CHEST_27,Legendary II Season Reward,
+TID_LEAGUE_CHEST_26,Legendary III Season Reward,
+TID_LEAGUE_CHEST_25,Platinum I Season Reward,
+TID_LEAGUE_CHEST_24,Platinum II Season Reward,
+TID_LEAGUE_CHEST_23,Platinum III Season Reward,
+TID_LEAGUE_CHEST_22,Gold I Season Reward,
+TID_LEAGUE_CHEST_21,Gold II Season Reward,
+TID_LEAGUE_CHEST_20,Gold III Season Reward,
+TID_LEAGUE_CHEST_19,Silver I Season Reward,
+TID_LEAGUE_CHEST_18,Silver II Season Reward,
+TID_LEAGUE_CHEST_17,Silver III Season Reward,
+TID_LEAGUE_CHEST_16,Bronze I Season Reward,
+TID_LEAGUE_CHEST_15,Bronze II Season Reward,
+TID_LEAGUE_CHEST_14,Bronze III Season Reward,
+TID_LEAGUE_CHEST_13,Bronze IV Season Reward,
+TID_LEAGUE_CHEST_12,Bronze V Season Reward,
+TID_LEAGUE_CHEST_11,Bronze VI Season Reward,
+TID_LEAGUE_CHEST_10,Bronze VII Season Reward,
+TID_LEAGUE_CHEST_9,Bronze VIII Season Reward,
+TID_LEAGUE_CHEST_8,Bronze IX Season Reward,
+TID_LEAGUE_CHEST_7,Bronze X Season Reward,
+TID_LEAGUE_CHEST_6,Bronze XI Season Reward,
+TID_LEAGUE_CHEST_5,Bronze XII Season Reward,
+TID_LEAGUE_CHEST_4,Bronze XIII Season Reward,
+TID_LEAGUE_CHEST_3,Bronze XIV Season Reward,
+TID_LEAGUE_CHEST_2,Bronze XV Season Reward,
+TID_LEAGUE_CHEST_1,Bronze XVI Season Reward,
+,,
+TID_CLAN_LEAGUE_CHEST_28,Legendary I Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_27,Legendary II Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_26,Legendary III Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_25,Platinum I Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_24,Platinum II Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_23,Platinum III Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_22,Gold I Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_21,Gold II Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_20,Gold III Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_19,Silver I Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_18,Silver II Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_17,Silver III Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_16,Bronze I Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_15,Bronze II Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_14,Bronze III Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_13,Bronze IV Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_12,Bronze V Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_11,Bronze VI Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_10,Bronze VII Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_9,Bronze VIII Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_8,Bronze IX Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_7,Bronze X Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_6,Bronze XI Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_5,Bronze XII Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_4,Bronze XIII Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_3,Bronze XIV Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_2,Bronze XV Clan Season Reward,
+TID_CLAN_LEAGUE_CHEST_1,Bronze XVI Clan Season Reward,
+,,
+TID_MAGIC_ITEM_BUNDLE_1,Small Magic Bundle,
+TID_MAGIC_ITEM_BUNDLE_2,Medium Magic Bundle,
+TID_MAGIC_ITEM_BUNDLE_3,Large Magic Bundle,
+TID_INFO_MAGIC_ITEM_BUNDLE_1,"1x Missile Wand, 1x Rally Horn,\n1x Summon Bell",
+TID_INFO_MAGIC_ITEM_BUNDLE_2,"3x Missile Wand, 3x Rally Horn,\n3x Summon Bell",
+TID_INFO_MAGIC_ITEM_BUNDLE_3,"5x Missile Wand, 5x Rally Horn,\n5x Summon Bell",
+,,
+TID_CHALLENGE_CHEST_28,League Chest Legendary I,
+TID_CHALLENGE_CHEST_27,League Chest Legendary II,
+TID_CHALLENGE_CHEST_26,League Chest Legendary III,
+TID_CHALLENGE_CHEST_25,League Chest Platinum I,
+TID_CHALLENGE_CHEST_24,League Chest Platinum II,
+TID_CHALLENGE_CHEST_23,League Chest Platinum III,
+TID_CHALLENGE_CHEST_22,League Chest Gold I,
+TID_CHALLENGE_CHEST_21,League Chest Gold II,
+TID_CHALLENGE_CHEST_20,League Chest Gold III,
+TID_CHALLENGE_CHEST_19,League Chest Silver I,
+TID_CHALLENGE_CHEST_18,League Chest Silver II,
+TID_CHALLENGE_CHEST_17,League Chest Silver III,
+TID_CHALLENGE_CHEST_16,League Chest Bronze I,
+TID_CHALLENGE_CHEST_15,League Chest Bronze II,
+TID_CHALLENGE_CHEST_14,League Chest Bronze III,
+TID_CHALLENGE_CHEST_13,League Chest Bronze IV,
+TID_CHALLENGE_CHEST_12,League Chest Bronze V,
+TID_CHALLENGE_CHEST_11,League Chest Bronze VI,
+TID_CHALLENGE_CHEST_10,League Chest Bronze VII,
+,,
+TID_ACCEPT,Accept,
+TID_DECLINE,Decline,
+TID_ATTACK,Attack,
+TID_LABEL_CLEARED,Cleared:,
+TID_LABEL_HEALTH,Health:,
+,,
+TID_CARD_BOMBMINER,Bomb Miner,
+TID_CARD_BOMB_MINER_DESCRIPTION,Bomb Miner attacks the farmost enemy by setting a bomb there. The bomb explodes after one round dealing damage also to the adjacent squares. Any wall pieces will get 2x damage.,
+TID_BOMB_MINER_ITEM,Bomb Miner Item,
+TID_BOSS_NAME_BONEBROS,Dungeon Dogs,
+TID_BOSS_NAME_VOLTVIPER,Volt Viper,
+,,
+TID_MINER_BOMB_1,Fire Bomb,
+TID_MINER_BOMB_2,Charging Bomb,
+TID_MINER_BOMB_3,Zap Bomb,
+TID_MINER_BOMB_1_INFO,Enemies hit catch Fire (<ATTRIBUTE%_1> of bomb's damage per turn). Fire has a <ATTRIBUTE%_2> chance to spread.,
+TID_MINER_BOMB_2_INFO,"After every turn, bomb's damage increases by <ATTRIBUTE%_1>, until reaching full charge after 3 turns.",
+TID_MINER_BOMB_3_INFO,"Targeted enemy is hit by a zap, dealing <ATTRIBUTE%_1> damage and a 2-turn Stun.",
+TID_CARD_BOMB_MINER_CAP,How about another Bomb Miner? Add +1 Bomb Miner to all levels with Bomb Miners.,
+TID_CARD_BOMB_MINER_CAP_CLAIMED,You now have <number> Bomb Miners in ALL levels with Bomb Miners!,
+,,
+TID_CARD_EARTHQUAKE,Earthquake,
+TID_CARD_SWITCH,Switch,
+TID_CARD_EARTHQUAKE_CAP,How about another Earthquake? Add +1 Earthquake to all levels with Earthquakes.,
+TID_CARD_SWITCH_CAP,How about another Switch? Add +1 Switch to all levels with Switch tactics.,
+TID_CARD_SWITCH_DESCRIPTION,Switch positions of any two units on your board!,
+TID_CARD_EARTHQUAKE_DESCRIPTION,Ground trembles dealing damage to all enemies in the same column and same row as the selected tile.,
+,,
+TID_BUTTON_ALL_CONSUMABLES,Show all,
+,,
+TID_BOSS_LEVEL_TEXT,Boss Level <NUM>,
+TID_ALLIANCE_INVITATION_FAILED_ALREADY_IN_ALLIANCE,Player has already joined a clan!,
+TID_ALLIANCE_INVITATION_FAILED_AVATAR_ALREADY_HAS_AN_INVITE,You have already invited that player!,
+TID_ALLIANCE_INVITATION_FAILED_AVATAR_HAS_TOO_MANY_INVITES,"Can't invite, player's inbox is full!",
+TID_ALLIANCE_INVITATION_FAILED_NO_RIGHTS,Only Elders and Leader can invite new members,
+TID_ALLIANCE_INVITATION_FAILED_USER_BANNED,"Can't invite, player has been banned from your clan!",
+TID_CLAN_JOIN_FAIL_ALREADY_SENT,Wait before sending another request to join this clan!,
+TID_CLAN_JOIN_FAIL_NO_SCORE,You have not reached high enough Island to join this clan!,
+TID_CLAN_JOIN_FAIL_TOO_MANY_PENDING_REQUESTS,Unable to join the clan at this time. Please try again later.,
+TID_CLAN_JOIN_FAIL_GENERIC,Unable to join the clan!,
+TID_TARGET_ALREADY_IN_ALLIANCE,Player is already in a Clan.,
+TID_CLAN_JOIN_FAIL_FULL,"<CLAN_NAME> is full, wait for someone to leave before joining",
+TID_KICK_RESULT_COOLDOWN,You must wait before kicking out more members.,
+TID_KICK_RESULT_FAILED,Kicking out member failed.,
+,,
+TID_LEVEL_END_HEADER_SIDEQUEST,Side Quest,
+TID_LEVEL_END_MAIN_SIDEQUEST_COMPLETED,Completed!,
+TID_LEVEL_END_MAIN_SIDEQUEST_FAILED,Failed!,
+,,
+TID_CLAN_LEADERBOARD_LEGEND,Total of daily Clan Scores,
+,,
+TID_DEAL_TIER1,Gold Deal,
+TID_DEAL_TIER2,Silver Deal,
+TID_DEAL_TIER3,Bronze Deal,
+TID_DAILY_GIFT,Free Gift,
+,,
+TID_CHAT_ITEM_RANK,Rank:,
+TID_CHAT_ITEM_CLAN_POINTS,Clan Points:,
+TID_CHAT_ITEM_ATTACKS,<cF2F0CA>Total Attacks:</c> <NUMBER>,
+TID_CHAT_BOSS_DAMAGE_DONE,<ced7563>Damage done:</c> <NUMBER>,
+TID_CHAT_DUNGEON_STAGES_CLEARED,<cf3c645>Stages cleared:</c> <NUMBER>,
+TID_CHAT_LEVEL_COMPLETION,<cf3f2d0>Completion-%%:</c> <NUMBER>,
+TID_CHAT_ATTACK_STARTED_DUNGEON,Player entered a Dungeon.,
+TID_CHAT_ATTACK_STARTED_SINGLE_STAGE,Player attacked an Enemy Base.,
+TID_CHAT_ATTACK_STARTED_BOSS,Player attacked <BOSS_NAME>.,
+TID_CHAT_ATTACK_ENDED_DUNGEON,Attack ended.,
+TID_CHAT_ATTACK_ENDED_SINGLE_STAGE,Attack ended.,
+TID_CHAT_ATTACK_ENDED_BOSS,<BOSS_NAME> battle ended.,
+TID_CHAT_COMPLETED_DUNGEON,Player completed a Dungeon!,
+TID_CHAT_COMPLETED_SINGLE_STAGE,Player cleared Enemy Base!,
+TID_CHAT_COMPLETED_BOSS,Player defeated <BOSS_NAME>!,
+TID_CHAT_CLAN_SEASON_END_TEXT_UP,Your Clan moved up to,
+TID_CHAT_CLAN_SEASON_END_TEXT_SAME,Your Clan stayed on,
+TID_CHAT_CLAN_SEASON_END_TEXT_DOWN,Your clan moved down to,
+,,
+TID_CLAN_CHALLENGE_TYPE_DUNGEON,Dungeon,
+TID_CLAN_CHALLENGE_TYPE_BOSS,Boss Battle,
+TID_CLAN_CHALLENGE_TYPE_LEVEL,Enemy Base,
+,,
+,,
+TID_SINGLE_USE_DEAL,1 Left,
+,,
+TID_ONLINE,Online,
+TID_LAST_SEEN,Last online <TIME> ago,
+,,
+TID_POPOVER_CLANS,You get one Clan attack per Clan League Day.,
+TID_CONFIRM_OFFER_PURCHASE,Confirm purchase?,
+,,
+TID_RUNE_ARCHER,Magic Arrow,
+TID_RUNE_ARCHER_TEXT,"Each attack has a <CHANCE%> chance to cast Magic Arrow in the same column, dealing <DAMAGE> damage. (Attacking twice gives 2 chances!)",
+TID_RUNE_PRINCE,Shiny Armor,
+TID_RUNE_PRINCE_TEXT,"After taking damage, Prince has a <CHANCE%> chance to shine brightly, dealing <DAMAGE> damage to the attacker's row.",
+TID_RUNE_WIZARD,Flame Burst,
+TID_RUNE_WIZARD_TEXT,"Every turn, Wizard has a <CHANCE%> chance to cast Fireball, dealing <DAMAGE> Fire damage per turn to all enemies hit.",
+TID_RUNE_GOBLIN,Big Sister,
+TID_RUNE_GOBLIN_TEXT,Each attack has a <CHANCE%> chance summon a <LEVEL> P.E.K.K.A to your Reinforcements. (Attacking twice gives 2 chances!),
+TID_RUNE_PEKKA,Electro Storm,
+TID_RUNE_PEKKA_TEXT,"Every turn, each P.E.K.K.A has a <CHANCE%> chance to cast an Electro Storm on ALL enemies, dealing <DAMAGE> damage and a 2-turn Stun.",
+TID_RUNE_BOMBMINER,Mini Earthquake,
+TID_RUNE_BOMBMINER_TEXT,"Every turn, Bomb Miner has a <CHANCE%> chance to cast a Mini Earthquake at a random target (<DAMAGE> damage).",
+TID_RUNE_BOMBER,Mini Rocket,
+TID_RUNE_BOMBER_TEXT,"When attacking, Bomber has a <CHANCE%> chance to cast a Mini Rocket at a random enemy (<DAMAGE> damage).",
+TID_RUNE_BABYDRAGON,Dragon Fire,
+TID_RUNE_BABYDRAGON_TEXT,"Each turn, <CHANCE%> chance to spit at two random enemies, dealing <DAMAGE> Fire damage each turn. Fire can stack!",
+TID_RUNE_MINION,Mega Zap,
+TID_RUNE_MINION_TEXT,"When attacking, Minion has a <CHANCE%> chance to cast a Mega Zap at all enemies (<DAMAGE> damage + 2 turn stun).",
+TID_RUNE_GIANT,Tremble,
+TID_RUNE_GIANT_TEXT,"When hit, Giant has a <CHANCE%> chance to cast Tremble on ALL enemies, dealing <DAMAGE> damage.",
+TID_RUNE_BARBARIAN,War Cry,
+TID_RUNE_BARBARIAN_TEXT,"When attacking, <CHANCE%> chance that every Barbarian in this group gains <+MOD_AMOUNT> base damage. (This bonus can stack!)",
+TID_RUNES,Rune,
+TID_LEVEL_STRING,<RCOL>Level <LEVEL_NUM></c>,
+,,
+TID_REPLAYING,Replaying...,
+TID_PAUSED,Paused,
+TID_BUTTON_VIEW_UPGRADE,View Upgrade,
+,,
+TID_LEVEL_END_MAIN_SIDEQUEST_PARTIALLY_COMPLETED,Quest Complete!,
+,,
+TID_CURRENT_AMOUNT,Current amount:,
+TID_SIDE_QUEST_TIMER_POPOVER,Next Side Quest in:\n<TIME>,
+,,
+TID_LEVEL_END_HEADER_COMPLETED_WIN_CONDITION,QUEST COMPLETED!\n<won_text>,
+TID_LEVEL_END_HEADER_LOST_WIN_CONDITION,QUEST FAILED!\n<lost_text>,
+TID_LEVEL_END_HEADER_COMPLETED_WIN_CONDITION_CLAN,CLAN CHALLENGE COMPLETED!\n<won_text>,
+TID_LEVEL_END_HEADER_LOST_WIN_CONDITION_CLAN,CLAN CHALLENGEG FAILED!\n<lost_text>,
+TID_LEVEL_END_HEADER_LOST_SIDEQUEST,SIDE QUEST FAILED!\n<lost_text>,
+TID_LEVEL_END_HEADER_WON_SIDEQUEST,SIDE QUEST COMPLETED!\n<won_text>,
+TID_ISLAND_COMPLETE,<island_name>\nCOMPLETED!,
+TID_STORY_QUEST_COMPLETE,QUEST COMPLETED!\n<story_title>!,
+TID_NEW_STORY_QUEST,NEW QUEST!\n<story_title>!,
+TID_LEVEL_END_HEADER_WON_SIDEQUEST_GENERIC,Objectives reached!,
+TID_LEVEL_END_HEADER_LOST_SIDEQUEST_GENERIC,Objectives failed!,
+,,
+TID_WINLOSE_INFOCART,Use Cannon Cart's attack on the front row to help you defeat the enemy!,
+TID_WINLOSE_INFOSPARKY,Use Sparky's attack on the front row to help you defeat the enemy!,
+TID_WINLOSE_TRADER,Keep Toni the Trader alive until you defeat all enemies!,
+TID_WINLOSE_TIMELIMIT,Complete the level before time's up!,
+TID_WINLOSE_MOVELIMIT,Complete the level in 5 turns or less!,
+TID_WINLOSE_WAGON,Destroy the Gold Cart!,
+TID_WINLOSE_BARREL,Destroy the Barrels,
+TID_WINLOSE_SKELETON,Keep the Skellies alive until you defeat all enemies!,
+TID_WINLOSE_HUNTGOBLINHUTS,Destroy all Goblin Huts!,
+TID_WINLOSE_HUNTINFERNOS,Destroy all Inferno Towers!,
+TID_WINLOSE_HUNTFURNACES,Destroy all Furnaces!,
+TID_WINLOSE_HUNTARCHERS,Destroy all Archer Towers!,
+TID_WINLOSE_HUNTTESLAS,Destroy all Teslas!,
+TID_WINLOSE_HUNTGOLDSTORAGES,Destroy all Gold Storages!,
+TID_WINLOSE_HUNTCANNONS,Destroy all Cannons!,
+TID_WINLOSE_HUNTAIRDEFENSE,Destroy all Air Defenses!,
+TID_WINLOSE_DELIVERTARGETS,Get Hogs to the front row to Rescue them!,
+,,
+TID_SQ_DESTROYALL_WON,All Defenses destroyed!,
+TID_SQ_DESTROYALL_LOST,Some Defenses Remain...,
+TID_SQ_HUNTCANNON,Hunt: Cannons,
+TID_SQ_HUNTCANNON_TEXT,Destroy all Cannons!,
+TID_SQ_HUNTCANNON_LOST,Some Cannons Remain...,
+TID_SQ_HUNTCANNON_WON,All Cannons Destroyed!,
+TID_SQ_HUNTTESLA,Hunt: Teslas,
+TID_SQ_HUNTTESLA_TEXT,Destroy all Teslas!,
+TID_SQ_HUNTTESLA_LOST,Some Teslas Remain...,
+TID_SQ_HUNTTESLA_WON,All Teslas Destroyed!,
+TID_SQ_RESCUEPIGS,Rescue: Hogs,
+TID_SQ_RESCUEPIGS_TEXT,Rescue Hogs by getting them to the front row!,
+TID_SQ_RESCUEPIGS_LOST,Not Enough Hogs Rescued,
+TID_SQ_RESCUEPIGS_WON,8 Hogs Rescued!,
+TID_SQ_HUNTARCHERS,Hunt: Archer Towers,
+TID_SQ_HUNTARCHERS_TEXT,Destroy all Archer Towers!,
+TID_SQ_HUNTARCHERS_LOST,Some Archer Towers Remain...,
+TID_SQ_HUNTARCHERS_WON,Archer Towers Destroyed!,
+TID_SQ_HUNTFURNACE,Hunt: Furnaces,
+TID_SQ_HUNTFURNACE_TEXT,Destroy all Furnaces!,
+TID_SQ_HUNTFURNACE_LOST,Some Furnaces Remain...,
+TID_SQ_HUNTFURNACE_WON,All Furnaces Destroyed!,
+TID_SQ_HUNTINFERNO,Hunt: Infernos,
+TID_SQ_HUNTINFERNO_TEXT,Destroy all Infernos!,
+TID_SQ_HUNTINFERNO_LOST,Some Infernos Remain...,
+TID_SQ_HUNTINFERNO_WON,All Infernos Destroyed!,
+TID_SQ_METEORS,Meteor Showers,
+TID_SQ_METEORS_TEXT,Defeat all enemies while Meteors rain down on the battlefield!,
+TID_SQ_LIGHTNING,Lightning Storm,
+TID_SQ_LIGHTNING_TEXT,Defeat all enemies while Lightning strikes on the battlefield!,
+TID_SQ_HUNTGOBLINHUT,Hunt: Goblin Huts,
+TID_SQ_HUNTGOBLINHUT_TEXT,Destroy all Goblin Huts!,
+TID_SQ_HUNTGOBLINHUT_LOST,Some Goblin Huts Remain...,
+TID_SQ_HUNTGOBLINHUT_WON,All Goblin Huts Destroyed!,
+TID_SQ_HUNTGOLDCART,Hunt: Gold Cart,
+TID_SQ_HUNTGOLDCART_TEXT,Destroy the Gold Cart!,
+TID_SQ_HUNTGOLDCART_LOST,The Gold Cart Survived!,
+TID_SQ_HUNTGOLDCART_WON,Gold Cart Destroyed!,
+TID_SQ_GOLDSTORAGE,Hunt: Gold Storages,
+TID_SQ_GOLDSTORAGE_TEXT,Destroy all Gold Storages!,
+TID_SQ_GOLDSTORAGE_LOST,Some Gold Storages Remain...,
+TID_SQ_GOLDSTORAGE_WON,All Gold Storages Destoyed!,
+TID_SQ_GOLDCARTESCAPE,Chase: Gold Cart,
+TID_SQ_GOLDCARTESCAPE_TEXT,Destroy the Gold Cart! It will attempt to escape!,
+TID_SQ_GOLDCARTESCAPE_LOST,The Gold Cart Escaped!,
+TID_SQ_GOLDCARTESCAPE_WON,Gold Cart Destroyed!,
+TID_SQ_BARRACKS,Barracks,
+TID_SQ_BARRACKS_TEXT,There are Barracks and stuff. Placeholder.,
+TID_SQ_BARRACKS_LOST,,
+TID_SQ_BARRACKS_WON,,
+TID_SQ_REGULAR,Defeat All Enemies,
+TID_SQ_REGULAR_TEXT,Clear all enemies from all stages!,
+TID_SQ_REGULAR_LOST,Only <number>/<total> Stages Cleared,
+TID_SQ_REGULAR_WON,All Enemies Defeated!,
+TID_SQ_FORTRESS,Enemy Fort,
+TID_SQ_FORTRESS_TEXT,Clear all stages of enemies. Placeholder,
+TID_SQ_FORTRESS_LOST,,
+TID_SQ_FORTRESS_WON,,
+TID_SQ_DUNGEON,Dungeon,
+TID_SQ_DUNGEON_TEXT,Find and Defeat the Dungeon Boss! Each encounter continues your search...,
+TID_SQ_DUNGEON_LOST,There is more Dungeon to explore...,
+TID_SQ_DUNGEON_WON,Dungeon Boss Defeated!,
+TID_SQ_TRADER,Protect the Trader,
+TID_SQ_TRADER_TEXT,Defeat all enemies while protecting Toni the Trader!,
+TID_SQ_TRADER_LOST,Trader Defeated!,
+TID_SQ_TRADER_WON,Trader is Protected!,
+TID_SQ_SKELETONS,Protect All Skellies,
+TID_SQ_SKELETONS_TEXT,Defeat all enemies while protecting all the Skellies!,
+TID_SQ_SKELETONS_LOST,Skellies Defeated!,
+TID_SQ_SKELETONS_WON,Skellies Protected!,
+TID_SQ_MOVELIMIT,5 Turn Battle,
+TID_SQ_MOVELIMIT_TEXT,Defeat all enemies in just 5 turns!,
+TID_SQ_MOVELIMIT_LOST,Out of Turns!,
+TID_SQ_MOVELIMIT_WON,All Enemies Defeated!,
+TID_SQ_TONIVSKING,Toni vs. King,
+TID_SQ_TONIVSKING_TEXT,Beat the Goblin King while protecting Toni the Trader!,
+TID_SQ_TONIVSKING_LOST,,
+TID_SQ_TONIVSKING_WON,,
+TID_SQ_EPICBOSS,Epic Bosses,
+TID_SQ_EPICBOSS_TEXT,"Bosses, pretty epic. Placeholder",
+TID_SQ_DELIVER,Deliver Supplies,
+TID_SQ_DELIVER_TEXT,Get 3 Barrels to the front row to deliver the supplies!,
+TID_SQ_DELIVER_LOST,Barrels not delivered,
+TID_SQ_DELIVER_WON,Barrels delivered!,
+TID_SQ_HUNTBARRELS,Destroy Barrels,
+TID_SQ_HUNTBARRELS_TEXT,Defeat all enemy Supply Barrels to win!,
+TID_SQ_HUNTBARRELS_LOST,Barrels not destroyed,
+TID_SQ_HUNTBARRELS_WON,Barrels destroyed!,
+TID_SQ_ESCORTCART,Assist: Cannon Cart,
+TID_SQ_ESCORTCART_TEXT,Bring the Cannon Cart to the front row and defeat all enemies!,
+TID_SQ_ESCORTCART_LOST,Some Enemies Remain...,
+TID_SQ_ESCORTCART_WON,All Enemies Defeated!,
+TID_SQ_ESCORTSPARKY,Assist: Sparky,
+TID_SQ_ESCORTSPARKY_TEXT,Bring Sparky to the front row and defeat all enemies!,
+TID_SQ_ESCORTSPARKY_LOST,Some Enemies Remain...,
+TID_SQ_ESCORTSPARKY_WON,All Enemies Defeated!,
+TID_SQ_HUNTAIRDEFENSES,Hunt: Air Defenses,
+TID_SQ_HUNTAIRDEFENSES_TEXT,Destroy all Air Defenses!,
+TID_SQ_HUNTAIRDEFENSES_LOST,Some Air Defenses Remain...,
+TID_SQ_HUNTAIRDEFENSES_WON,All Air Defenses Destroyed!,
+TID_SQ_TYPE,Side Quest,
+TID_MQ_TYPE,Main Quest,
+TID_DUNGEON_TYPE,Dungeon,
+TID_BOSS_FIGHT_TYPE,Boss Fight,
+TID_REWARD,Reward,
+,,
+TID_NEUTRAL_TRADER,Toni the Trader,
+TID_NEUTRAL_SKELETON,Shaky Skelly,
+TID_NEUTRAL_DELIVER,Supply Barrel,
+TID_NEUTRAL_SPARKY,Sparky,
+TID_NEUTRAL_CANNONCART,Cannon Cart,
+TID_NEUTRAL_DELIVERPIG,Lost Hog,
+TID_NEUTRAL_SPELLPIG,Spell Pouch Hog,
+,,
+TID_CHAPTER_1,Chapter I,
+TID_CHAPTER_2,Chapter II,
+TID_CHAPTER_3,Chapter III,
+TID_CHAPTER_4,Chapter IV,
+TID_CHAPTER_5,Chapter V,
+TID_CHAPTER_6,Chapter VI,
+TID_CHAPTER_7,Chapter VII,
+TID_CHAPTER_8,Chapter VIII,
+TID_CHAPTER_9,Chapter IX,
+TID_CHAPTER_10,Chapter X,
+,,
+TID_DOT_FIRE_NAME,Fire,
+TID_DOT_FREEZE_NAME,Freeze,
+TID_DOT_POISON_NAME,Poison,
+TID_DOT_HEAL_NAME,Heal,
+TID_DOT_SHOCK_NAME,Shock,
+TID_DOT_RAGE_NAME,Rage,
+TID_DOT_SHIELD_NAME,Shield,
+TID_DOT_FAINT_NAME,Faint,
+TID_DOT_DAMAGEBUFF_NAME,Damage Buff,
+TID_DOT_FIRE_STATUS,<amount> Fire damage/turn,
+TID_DOT_FREEZE_STATUS,<count> turns,
+TID_DOT_POISON_STATUS,"<count> turns, Health: -<amount>/turn",
+TID_DOT_HEAL_STATUS,Heal: <amount> Health/turn for <count> turns,
+TID_DOT_SHOCK_STATUS,Shocked: <count> turns,
+TID_DOT_RAGE_STATUS,"<count> turns, <amount>% dmg",
+TID_DOT_SHIELD_STATUS,Shielded,
+TID_DOT_FAINT_STATUS,<count> turns,
+TID_DOT_DAMAGEBUFF_STATUS,<amount>+ dmg,
+,,
+TID_ONESHOT,One-Shot!,
+,,
+TID_WIN_CHEST_DEFAULT,25 Gold inside!,
+,,
+TID_TUTORIAL_TAP_1,Tap on Barbarian to attack.,
+TID_TUTORIAL_TAP_2,Next tap Archer. Larger groups deal more damage!,
+TID_TUTORIAL_TAP_3,Keep attacking until you've cleared out the level.,
+,,
+TID_TUTORIAL_ENEMY_ATTACKS_1,Look out! Enemies can attack you too!,
+TID_TUTORIAL_ENEMY_ATTACKS_2,The enemy's number indicates how many turns until they will attack.,
+,,
+TID_TUTORIAL_BOARD_UNFINISHED_1,"If you run out our reserves, no more Crew will come to your aid.",
+TID_TUTORIAL_BOARD_UNFINISHED_2,Using your last Crew before finishing the battle means defeat.,
+,,
+TID_TUTORIAL_SPELLS_1,Spells can attack the enemy directly. Tap on the spell!,
+TID_TUTORIAL_SPELLS_2,"Now, tap on the enemy you want to damage.",
+TID_TUTORIAL_SPELLS_3,Spells always recharge after battle. Make sure to use them!,
+,,
+TID_TUTORIAL_HOLD_1,Hold down on a Crew to preview their attack.,
+,,
+TID_TUTORIAL_UPGRADE_CARD_1,"Now that you have enough Gold and Elixir, let's upgrade our Crew.",
+TID_TUTORIAL_UPGRADE_CARD_2,Tap the Crew tab.,
+TID_TUTORIAL_UPGRADE_CARD_3,Archer is ready for an upgrade! Tap her to learn more.,
+TID_TUTORIAL_UPGRADE_CARD_4,"Finally, tap the Upgrade button.",
+,,
+TID_TUTORIAL_UNLOCK_RUNE_1,You have just acquired your first Rune. Let's equip it!,
+TID_TUTORIAL_UNLOCK_RUNE_2,Tap the Crew tab.,
+TID_TUTORIAL_UNLOCK_RUNE_3,Select Archer to equip the rune.,
+TID_TUTORIAL_UNLOCK_RUNE_4,"Finally, tap the Rune button.",
+,,
+TID_TUTORIAL_ARCHER_RUNE_1,Archer's Rune ability is about to blast off!,
+TID_TUTORIAL_ARCHER_RUNE_2,"Runes have powerful effects, but they trigger rarely.",
+,,
+TID_MAGIC_ITEMS_1,Magic Items can be used at any time to help beat levels.,
+TID_MAGIC_ITEMS_2,Tapping the bag icon to see your Magic Items inventory.,
+,,
+TID_POPOVER_NEW_TROOP,New Troop!,
+TID_POPOVER_NEW_SPELL,New Spell!,
+TID_POPOVER_NEW_TACTIC,New Tactic!,
+,,
+TID_QUEST_1_1_NAME,Find the Prince,
+TID_QUEST_1_2_NAME,Confront the Goblin Baron,
+TID_QUEST_1_3_NAME,Search for an Escape,
+TID_QUEST_1_4_NAME,Follow the Goblin,
+TID_QUEST_1_5_NAME,Find the Royal Boat,
+TID_QUEST_1_6_NAME,Defeat the Goblin King,
+TID_QUEST_2_1_NAME,What's Cooking?,
+TID_QUEST_2_2_NAME,Find the Mysterious Fountain,
+TID_QUEST_2_3_NAME,Find a Way Out,
+TID_QUEST_2_4_NAME,Explore the Island,
+TID_QUEST_2_5_NAME,Loot the Booty,
+TID_QUEST_2_6_NAME,Face the Consequences,
+TID_QUEST_2_7_NAME,Tactical Retreat,
+TID_QUEST_2_8_NAME,Liberate the Skellies,
+TID_QUEST_2_9_NAME,Find a new Friend,
+TID_QUEST_2_10_NAME,Follow the Baby Dragon,
+TID_QUEST_3_1_NAME,Train Your Dragon,
+TID_QUEST_3_2_NAME,Seek Out Snakes,
+TID_QUEST_3_3_NAME,Barbarian Charges On!,
+TID_QUEST_3_4_NAME,Discover New Technology,
+TID_QUEST_3_5_NAME,Look for More Power,
+TID_QUEST_3_6_NAME,Battle Bone Bros,
+TID_QUEST_3_7_NAME,Helpless Hogs,
+TID_QUEST_3_8_NAME,The Gentle Giant,
+TID_QUEST_3_9_NAME,Use Toni as Bait,
+TID_QUEST_3_10_NAME,Hunt the Volt Viper,
+,,
+TID_STORY_1_1_INTRO_1,SHIPWRECKED! ... where are we?,
+TID_STORY_1_1_INTRO_2,"Where? A magnificent new ADVENTURE, that's where!",
+TID_STORY_1_1_INTRO_3,...Where Pony?,ƒffra
+TID_STORY_1_1_INTRO_4,"Pony? Oh! Prince! Where are you, Prince? Quit horsing around!",
+TID_STORY_1_1_INTRO_5,Amazing! Our first quest - to find our friend!,
+TID_STORY_1_1_END_1,These Goblins must have taken him! We have to save Prince!,
+TID_STORY_1_1_END_2,Save him from... that.. monstrous... Goblin?,
+TID_STORY_1_1_END_3,Hey! I ain't no monster! I am the GOBLIN BARON!,
+TID_STORY_1_2_END_1,Oww! Stop! Wait until my father hears about this... *sniff* I'm not crying! You are!,
+TID_STORY_1_2_END_2,Incredulous! That massive Goblin is just a big baby.,
+TID_STORY_1_2_END_3,We took him down! We had to save our friend.,
+TID_STORY_1_2_END_4,"Greetings, peasants! I knew you'd rescue me. I'm too important to abandon!",
+TID_STORY_1_2_END_5,Maybe \qfriend\q was too nice...,
+TID_STORY_1_2_END_6,"We can make a raft from the ship wreck, let's get out of here!",
+TID_STORY_1_2_END_7,"When I see that large child again, I plan to engage in fisticuffs!",
+,,
+TID_STORY_1_3_END_1,"Unhand me, Goblin! I do not wish to scrap and scuff with you!",
+TID_STORY_1_3_END_2,We need a boat to sail out of here! Please help us!,
+TID_STORY_1_3_END_3,"Oi! I'm a Goblin who knows a fella who got a boat, follow me...",
+,,
+TID_STORY_1_4_END_1,This isn't a boat - just someone's Gold Storage. Where's the boat?,
+TID_STORY_1_4_END_2,"Thanks for the help, gang! We just looted the GOBLIN BARON'S coffers, hah ha!",
+TID_STORY_1_4_END_3,"That big lug has a Royal Boat - take 'em out, take the boat - understand?",
+,,
+TID_STORY_1_5_END_1,Wonderous! The Royal Boat is within view! A climatic crescendo!,
+TID_STORY_1_5_END_2,WE STEAL BOAT!,
+TID_STORY_1_5_END_3,"Hey! They are the bad guys, you are the good guys. When have I lied to you?",
+TID_STORY_1_5_END_4,Every time you have spoken.,
+,,
+TID_STORY_1_6_END_1,Hey! That's MY toy boat! You can't take it! WAAHHHH!,
+TID_STORY_1_6_END_2,"Hah! Cry about it, kid! That's what you get for poking my eye out!",
+TID_STORY_1_6_END_3,Like taking candy from a baby. Maybe too literally.,
+TID_STORY_1_6_END_4,Plot twists! Ulterior motives! A dramatic finale to our first ADVENTURE!,
+TID_STORY_1_6_END_5,"Goblin! Join us, my cycloptic friend. Past misdeeds are forgiven!",
+TID_STORY_1_6_END_6,"Me? Yeah I can hang around, but I am driving this thing!",
+TID_STORY_1_6_END_7,Great. Cool. HEY. Can you read this map? Do you know where it's taking us?,
+,,
+,,
+TID_STORY_2_1_END_1,Spiked shooters and fiery flows! My doom is imminent!,
+TID_STORY_2_1_END_2,"Worry not, my servants! YOUR PRINCE shall protect you.",
+TID_STORY_2_1_END_3,This island feels dangerous. What are we doing here?,
+TID_STORY_2_1_END_4,You ever hear about the FOUNTAIN OF INFINITE ELIXIR?,
+TID_STORY_2_1_END_5,Another scheme! I can not believe you!,
+TID_STORY_2_1_END_6,"It'll be easy, goblin legend says the Fountain is just up ahead!",
+,,
+TID_STORY_2_2_END_1,What FOE was that? Able to withstand our MIGHT so well?,
+TID_STORY_2_2_END_2,"My bad, he looked like a big fountain to me!",
+TID_STORY_2_2_END_3,You thought THAT was... that's it! No more Goblin schemes! Let's get out of here!,
+,,
+TID_STORY_2_3_END_1,I can harness the POWER of ELECTRICITY!,
+TID_STORY_2_3_END_2,Whoa! Did you find a new Spell? My new Bow has been pretty awesome.,
+TID_STORY_2_3_END_3,And my new Lance is exceptional! Befitting of my status!,
+TID_STORY_2_3_END_4,LOVE SWORD,
+TID_STORY_2_3_END_5,What other glorious treasures do these islands hold?,
+,,
+TID_STORY_2_4_END_1,ZAP! That Gold Cart is toast! Unlimited power!,
+TID_STORY_2_4_END_2,"I'll be taking those coins, thank you very much!",
+TID_STORY_2_4_END_3,We can use this loot to get better prepared. We should get more of it!,
+TID_STORY_2_4_END_4,You had me at LOOT.,
+,,
+TID_STORY_2_5_END_1,Pillaging! Looting! This is everything I have dreamed of!,
+TID_STORY_2_5_END_2,Told ya! We are gonna run roughshod over this joint forever!,
+TID_STORY_2_5_END_3,We are never going to face the consequences of our actions!,
+,,
+TID_STORY_2_6_END_1,"You all barely survived. Are you done with your power trip, now?",
+TID_STORY_2_6_END_2,A visage of mortality! Have we met our demise?,
+TID_STORY_2_6_END_3,"What? No, I am Toni. I run the shops on these islands.",
+TID_STORY_2_6_END_4,"Sorry, Wizard is a drama queen. What do you want? We were raiding.",
+TID_STORY_2_6_END_5,"I have seen you running around, making a dang mess everywhere!",
+TID_STORY_2_6_END_6,"You got to be smart, use your brain. You can sail off the north side of the island",
+,,
+TID_STORY_2_7_END_1,I used my Intelligence and my Brawn! The total package!,
+TID_STORY_2_7_END_2,"Proud of ya, kid. But you all need a better plan than destroying everything in sight.",
+TID_STORY_2_7_END_3,We got Skellies that could use your help. They are fragile!,
+TID_STORY_2_7_END_4,"Save some lives, you'll find that more rewarding.",
+,,
+TID_STORY_2_8_END_1,Righteous victory! We are glorious and justified!,
+TID_STORY_2_8_END_2,See? You kids can do some good while you are gettin' beefed up.,
+TID_STORY_2_8_END_3,"See! I told ya, we ARE the good guys!",
+TID_STORY_2_8_END_4,Where were you while we were saving those Skellies?,
+TID_STORY_2_8_END_5,"Me? I was lootin', where were you?",
+,,
+TID_STORY_2_9_END_1,*purrr purrr*,
+TID_STORY_2_9_END_2,CUTE BABY,
+TID_STORY_2_9_END_3,"A magical dragon? At this time of the year, on this island?",
+TID_STORY_2_9_END_4,*squee squee*,
+TID_STORY_2_9_END_5,We could sell it for a fortune! Don't let it fly away!,
+TID_STORY_2_9_END_6,We aren't selling anyone! Follow that adorable beast!,
+,,
+TID_STORY_2_10_END_1,Third time's a charm! Those Golems must quiver before our dominance!,
+TID_STORY_2_10_END_2,Where did that Baby Dragon go?,
+TID_STORY_2_10_END_3,*pant pant*,
+TID_STORY_2_10_END_4,There you are! Who's a good dragon? You are a good dragon!,
+TID_STORY_2_10_END_5,*purrr purrr*,
+TID_STORY_2_10_END_6,CAN WE KEEP IT,
+,,
+,,
+TID_STORY_3_1_END_1,Shocking electricity and fiery foes! I can feel the magic here!,
+TID_STORY_3_1_END_2,What could possibly live in a place like this?,
+TID_STORY_3_1_END_3,*whimper whimper*,
+TID_STORY_3_1_END_4,*sniff* SMELL SNAKE,
+TID_STORY_3_1_END_5,There is a rattling sound coming from that hill...,
+,,
+TID_STORY_3_2_END_1,A voracious viper! Surely it sought my demise!,
+TID_STORY_3_2_END_2,"That thing don't care about you, tinhead. We used to hear stories about Volt Vipers",
+TID_STORY_3_2_END_3,"Oh I remember, I heard they could zap your head bald!",
+TID_STORY_3_2_END_4,MY HAIR!,
+TID_STORY_3_2_END_5,"Ok, calm down Barbarian. Let's not charge in - we need to be sneaky and clever.",
+,,
+TID_STORY_3_3_END_1,TIRED NOW,
+TID_STORY_3_3_END_2,We're getting pretty good at getting into trouble! I like it!,
+TID_STORY_3_3_END_3,This island must be teeming with new discoveries!,
+TID_STORY_3_3_END_4,"Be careful, we don't know what these things are capable of",
+TID_STORY_3_3_END_5,I think we are crafty enough - let's explore!,
+,,
+TID_STORY_3_4_END_1,This is getting ridiculous,
+TID_STORY_3_4_END_2,This is the most fun I ain't getting paid for!,
+TID_STORY_3_4_END_3,BIG BOOM!,
+TID_STORY_3_4_END_4,"Hello, everyone, my name is Wizard. And I am a SPARKY ADDICT!",
+,,
+TID_STORY_3_5_END_1,*bark bark*,
+TID_STORY_3_5_END_2,"What is it, Baby Dragon? Is there danger on this island?",
+TID_STORY_3_5_END_3,Did Goblin fall down a old mine shaft?,
+TID_STORY_3_5_END_4,Maybe Barbarian smells something?,
+TID_STORY_3_5_END_5,STINKY,
+TID_STORY_3_5_END_6,"Through magic, I could combine them into one useful pet.",
+TID_STORY_3_5_END_7,There are massive paw prints on the ground... where do they lead?,
+,,
+TID_STORY_3_6_END_1,"Down, you dogs! Heel before me! Respect your master!",
+TID_STORY_3_6_END_2,I'm not sure that sounds as cool as you think it does.,
+TID_STORY_3_6_END_3,BAD DOGS,
+TID_STORY_3_6_END_4,"Shocking snakes, cartilage canines, what amazing creatures will we encounter next?",
+,,
+TID_STORY_3_7_END_1,Where did all these Hogs come from? Where are the Riders?,
+TID_STORY_3_7_END_2,Sorry... Giant let the hogs out.,
+TID_STORY_3_7_END_3,"You're a bit big to be riding anything, buddy.",
+TID_STORY_3_7_END_4,Giant try to lose weight.,
+TID_STORY_3_7_END_5,"Knock it off Goblin! Hey, Giant, do you know how to get off this rock?",
+TID_STORY_3_7_END_6,Oh yeah. Giant go back with Hogs. Follow Giant.,
+,,
+TID_STORY_3_8_END_1,*whimper whimper*,
+TID_STORY_3_8_END_2,Curses! This omen means danger is afoot!,
+TID_STORY_3_8_END_3,"Keep calm! If there is danger, we just need to think tactically. Right, Toni?",
+TID_STORY_3_8_END_4,"Now you are getting it! Just pick a smart, safe plan to avoid anyone getting hurt.",
+TID_STORY_3_8_END_5,"I think we should use a big, juicy, target as bait.",
+TID_STORY_3_8_END_6,Why is everyone looking at me? Giant is way bigger!,
+TID_STORY_3_8_END_7,Giant scared of snakes,
+,,
+TID_STORY_3_9_END_1,I got into the shop business so I wouldn't have to fight!,
+TID_STORY_3_9_END_2,The bravery! The courage! I admire your inevitable sacrifice!,
+TID_STORY_3_9_END_3,You are doing great! We couldn't do this without you!,
+TID_STORY_3_9_END_4,"Don't worry, old timer. When you get eaten, I will take care of your gold.",
+TID_STORY_3_9_END_5,Volt Viper! I have come for my revenge!,
+TID_STORY_3_9_END_6,SQUISH SNAKE,
+,,
+TID_STORY_3_10_END_1,"Hey, I can't believe this worked! I'm alive!",
+TID_STORY_3_10_END_2,Giant witness glorious battle. No fear no more.,
+TID_STORY_3_10_END_3,GIANT STAY?,
+TID_STORY_3_10_END_4,Giant stay with tiny buddy.,
+TID_STORY_3_10_END_5,*purr purr*,
+TID_STORY_3_10_END_6,"Hey, we make a pretty good team! Want to keep sailing?",
+TID_STORY_3_10_END_7,I am enamored with this adventure! To glory! For my glory!,
+TID_STORY_3_10_END_8,The thrill of victory! The defeat of a rival! There is no greater rush! I am in!,
+TID_STORY_3_10_END_9,Wow! What's that island in the distance?,
+TID_STORY_3_10_END_10,Just saying - it looks like the Fountain of Infinite Elixir to me.,
+TID_STORY_3_10_END_11,"For once, I am choosing to believe you. Sail on!",
+,,
+TID_POPUP_MAIN_QUEST_FINISHED_TITLE,To Be Continued...,
+TID_POPUP_MAIN_QUEST_FINISHED_TEXT,You have destroyed the Volt Viper and unlocked Giant! The adventure continues with new islands soon!,
+TID_POPUP_MIGRATION_DONE_TITLE,Account Update,
+TID_POPUP_MIGRATION_DONE_TEXT,We have reset all players progress back to level 1 as part of our beta testing. You have received all purchased Gems back to your account AND 100 Gems per Star earned before the update. Enjoy the all new Clash Quest!,
+,,
+TID_DIFFICULTY_1,<cFFF9D9>Hard!</c>,
+TID_DIFFICULTY_2,<cFFEC68>Very Hard!</c>,
+TID_DIFFICULTY_3,<cFF743E>Extreme!</c>,
+,,
+TID_LATER,Some hours later...,
+,,
+TID_BUILDING_DRAFT_TACTICS_DESCRIPTION,Destroy to choose a Tactic,
+TID_BUILDING_DRAFT_TROOPS_DESCRIPTION,Destroy to reinforce your Crew,
+TID_BUILDING_DRAFT_SPELLS_DESCRIPTION,Destroy to choose a Spell,
+TID_NEUTRAL_TRADER_DESCRIPTION,"Toni is a lover, not a fighter - keep him safe!",
+TID_NEUTRAL_SKELETON_DESCRIPTION,Skellies are fragile - keep them safe!,
+TID_NEUTRAL_DELIVER_DESCRIPTION,,
+TID_NEUTRAL_SPARKY_DESCRIPTION,Bring Sparky to the front row to unleash a powerful attack (Charging up takes 1 turn),
+TID_NEUTRAL_CANNONCART_DESCRIPTION,Bring Cannon Cart to the front row to unleash a powerful attack,
+TID_NEUTRAL_DELIVERPIG_DESCRIPTION,Bring Lost Hogs to the front row to Rescue them,
+TID_NEUTRAL_SPELLPIG_DESCRIPTION,,
+,,
+TID_TUTORIAL_STEP_1,Tap the Spell book!,
+TID_TUTORIAL_STEP_2,Tap a unit to start rearranging your troops!,
+TID_TUTORIAL_STEP_3,Tap another unit to swap places,
+TID_TUTORIAL_STEP_4,"You can also swipe if you like, good luck!",

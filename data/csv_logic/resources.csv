@@ -1,0 +1,17 @@
+Sig:ÌòDþ5é³¥ä¿H(™°5 ’Ž÷„lýyÁ!q\¡Ú°øwôËŽ‚Xð}¦sº
+§:Bz>
+3vÚ1ÖName,TID,InfoTID,IconSWF,IconExportName,IconSmallExportName,PremiumCurrency,ShownAsTime,StartingAmount,ResourceCap,GainedSound,DropEffect,IsInChronos,GemCost100,ImageFileName,ImageExportName,Disabled,FlyingAssetFileName,FlyingAssetExportName
+String,String,String,String,String,String,Boolean,Boolean,int,int,String,String,boolean,int,String,String,boolean,String,String
+Gems,TID_GEMS,TID_INFO_GEMS,sc/ui.sc,icon_gem,icon_gem_small,TRUE,,150,,,GainCoins,TRUE,,sc/ui_cards.sc,gems_fistful,,sc/ui.sc,gain_gem
+Gold,TID_GOLD,TID_INFO_GOLD,sc/ui.sc,icon_coin,icon_coin_small,,,250,1000000,,GainCoins,TRUE,5,sc/ui_cards.sc,coins_fistful,,sc/ui.sc,gain_coin
+Stars,TID_STAR,TID_INFO_STARS,sc/ui.sc,icon_star,icon_star_small,,,,,,,,,,,TRUE,sc/ui.sc,gain_star
+PuzzleEnergy,TID_PUZZLE_ENERGY,TID_INFO_PUZZLE_ENERGY,sc/ui.sc,icon_sword,icon_sword_small,,,5,5,,,,,,,,,
+InfinitePuzzleEnergyTime,TID_INFINITE_PUZZLE_ENERGY_TIME,,sc/ui.sc,icon_sword,icon_sword_small,,TRUE,,,,,,,,,TRUE,,
+ExperiencePoints,,,sc/ui.sc,icon_sword,icon_crate_small,,,,,,,,,,,,,
+EnergyScroll,TID_ENERGY_SCROLL,TID_INFO_ENERGY_SCROLL,sc/ui.sc,icon_battle_token,icon_battle_token_small,,,,60,,,TRUE,3000,sc/ui_cards.sc,tokens_single,TRUE,sc/ui.sc,gain_quest_token
+ChallengeToken,TID_CHALLENGE_TOKEN,TID_INFO_CHALLENGE_TOKEN,sc/ui.sc,icon_challenge_token,icon_challenge_token_small,,,3,10,,,TRUE,,,,,sc/ui.sc,gain_league_token
+TreasureMap,TID_TREASURE_MAP,TID_INFO_TREASURE_MAP,sc/ui.sc,icon_compass,icon_crate_small,,,,,,,,,,,TRUE,,
+ClanPoints,TID_CLAN_POINTS,TID_INFO_CLAN_POINTS,sc/ui.sc,icon_clanmedal,icon_clanmedal_small,,,,,,,,,,,TRUE,sc/ui.sc,gain_clanmedal
+ClanGold,TID_GOLD,TID_INFO_GOLD,sc/ui.sc,icon_coin,icon_coin_small,,,,,,GainCoins,,,sc/ui_cards.sc,coins_fistful,TRUE,sc/ui.sc,gain_coin
+ClanElixir,TID_ELIXIR,TID_REWARD_TYPE_INFO_ELIXIR,sc/ui.sc,icon_elixir,icon_elixir_small,,,,,,,,,,,TRUE,sc/ui.sc,icon_elixir_small
+ClanCrate,TID_REWARD_TYPE_CRATE,TID_INFO_CLAN_CRATE,sc/ui.sc,icon_crate,icon_crate_small,,,,,,,,,,,TRUE,sc/ui.sc,icon_crate_small

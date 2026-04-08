@@ -1,0 +1,8 @@
+Sig:€GcƒÃ›Éj{pj·√ÉΩq]+jØJ^Íù.˜Ò„ZQÌeXR~j0ÓÚ+X"H‚öI’H{˘¬«2"name","Cap","TID","InfoTID","destinationBoard","noTargets","type","IconSWF","IconExportName","projectile","effect","areaPattern","level","upgradeCostGold","upgradeCostPoints","damage","freezeTurns","combatValue","DropEffect","animation","menuAnimation","ColorPrimary","ColorSecondary","Targeting","Sound","Disabled","BaseDamageMultiplier","DamageType","FrozenUnitsAllowed","ImageFileName","ImageExportName","CapImageFileName","CapImageExportName","DeckSpellReference","ModType","ModTurns","ModAmount","ProjectilesImmediate"
+"string","String","string","string","string","int","string","string","string","string","string","string","int","int","int","int","int","int","String","string","string","string","string","string","string","boolean","int","string","boolean","string","string","string","string","string","string","int","int","boolean"
+"Meteor",,,,"enemy",1,"attack",,,"weather_meteor_1",,"2x2",1,,,150,,120,,,,,,,"Fireball_Spell",,,,"true",,,,,,"Fire",99,50,
+"Lightning",,,,"enemy",1,"attack",,,"invisible","weather_thunderstorm",,1,,,70,2,70,,,,,,,"Zap_Spell",,,,"true",,,,,,Shock,3,,
+"Meteor2",,,,"enemy",1,"attack",,,"weather_meteor_2",,"2x2",1,,,300,,120,,,,,,,"Fireball_Spell",,,,"true",,,,,,"Fire",99,50,
+"Lightning2",,,,"enemy",1,"attack",,,"invisible","weather_thunderstorm2",,1,,,240,2,70,,,,,,,"Zap_Spell",,,,"true",,,,,,Shock,3,,
+"ElixirRain",,,,"player",2,"defense",,,"invisible",,,1,,,,,,,,,,,"random",,,,,"TRUE",,,,,,"Rage",100,150,"true"
+"HealFairy",,,,"player",4,"defense",,,"invisible","dot_heal_instant",,1,,,-200,,,,,,,,"random",,,,,"TRUE",,,,,,,,,"true"

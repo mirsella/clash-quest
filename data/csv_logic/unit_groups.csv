@@ -1,0 +1,14 @@
+Sig:ÅÚsþ³ÿ¨ÐÑk<»…sø!À¨í·'€´•´Òl’^õ+ $Ä”®¯}ˆ¶3j¡ê™uöaÄðcR÷§^name,isWall,isBuilding,isNotAffectStageCompletion,isStorage,isAir,isSpawner,isTacticsDraft,isTroopsDraft,isSpellsDraft
+string,boolean,boolean,boolean,boolean,boolean,boolean,boolean,boolean,boolean
+ground,,,,,,,,,
+air,,,,,TRUE,,,,
+wall,TRUE,TRUE,TRUE,,,,,,
+frontwall,TRUE,TRUE,TRUE,,,,,,
+defense,,TRUE,,,,,,,
+storage,,TRUE,,TRUE,,,,,
+spawner,,TRUE,,,,TRUE,,,
+tacticsdraft,,TRUE,,,,,TRUE,,
+troopsdraft,,TRUE,,,,,,TRUE,
+spellsdraft,,TRUE,,,,,,,TRUE
+dummy,,TRUE,,,,,,,
+golden,,TRUE,,TRUE,,,,,

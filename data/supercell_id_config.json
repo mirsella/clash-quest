@@ -1,0 +1,16 @@
+{
+  "Enabled": true,
+  "ScFileName": "sc/supercell_id.sc",
+  "UseNative": true,
+  "Game": "crash",
+  "PreloadingEnabled": true,
+  "InternalDomains": ["www.google.com"],
+  "EnabledCountries": ["ALL"],
+  "DisabledCountries": ["CN"],
+  "UseNativeCountries": ["ALL"],
+  "UseSocialCountries": ["ALL"],
+  "UseNativeFastSwitch": true,
+  "DisableIngameFriends": true,
+  "GameURLScheme": "clashquest:",
+  "ShareURL": "https://link.clashquest.clash.com"
+}

@@ -1,0 +1,26 @@
+{
+	"uuid":"238131fe-5070-4a70-b07c-b41943bdb7a9",
+	"assetType":"scAssetJSONBundle",
+	"data":{
+		"childKeys":["debris_elixir_large","debris_elixir_small","debris_gold_large","debris_iron_large","debris_planks","debris_stone_large","debris_stone_small","debris_wallboneyardbon_01","debris_wallboneyardbon_02","debris_walllava_01",
+			"debris_walllava_02","debris_wallspell_01","debris_wallspell_02","debris_wallspell_03","debris_wallspell_04","debris_wood_splinters"]
+	},
+	"bundled":{
+		"debris_elixir_large":{"uuid":"21fb952f-0000-404c-8c45-761ad37298cd","assetType":"MovieClipEmitterData"},
+		"debris_elixir_small":{"uuid":"21fb952f-0000-40c4-84bd-457559e53f10","assetType":"MovieClipEmitterData"},
+		"debris_gold_large":{"uuid":"21fb952f-0000-40a1-a137-9558f79adf44","assetType":"MovieClipEmitterData"},
+		"debris_iron_large":{"uuid":"21fb952f-0000-40dd-9de6-fb9f20f1d222","assetType":"MovieClipEmitterData"},
+		"debris_planks":{"uuid":"21fb952f-0000-408e-8ec5-7bf2a9e081cd","assetType":"MovieClipEmitterData"},
+		"debris_stone_large":{"uuid":"21fb952f-0000-4040-8088-5235f4239e93","assetType":"MovieClipEmitterData"},
+		"debris_stone_small":{"uuid":"21fb952f-0000-40e8-a82c-cb8d94e6a165","assetType":"MovieClipEmitterData"},
+		"debris_wallboneyardbon_01":{"uuid":"21fb952f-aff5-4e46-8d50-14d77cd8e561","assetType":"MovieClipEmitterData"},
+		"debris_wallboneyardbon_02":{"uuid":"21fb952f-6f72-474c-8f2b-9b7db27fc4f3","assetType":"MovieClipEmitterData"},
+		"debris_walllava_01":{"uuid":"21fb952f-48a7-4dc1-af52-3719c43a64fa","assetType":"MovieClipEmitterData"},
+		"debris_walllava_02":{"uuid":"21fb952f-4e74-4f4a-aad2-0c27e4055769","assetType":"MovieClipEmitterData"},
+		"debris_wallspell_01":{"uuid":"21fb952f-5c12-4d6e-8768-253fb2930392","assetType":"MovieClipEmitterData"},
+		"debris_wallspell_02":{"uuid":"21fb952f-e425-41f4-b102-18836ffc6a05","assetType":"MovieClipEmitterData"},
+		"debris_wallspell_03":{"uuid":"21fb952f-554e-401f-a648-deb1663d36ad","assetType":"MovieClipEmitterData"},
+		"debris_wallspell_04":{"uuid":"21fb952f-2b98-46b3-a49f-7ad9058ed46c","assetType":"MovieClipEmitterData"},
+		"debris_wood_splinters":{"uuid":"21fb952f-0000-40f7-b767-ca38766a20ec","assetType":"MovieClipEmitterData"}
+	}
+}

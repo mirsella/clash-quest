@@ -1,0 +1,26 @@
+Sig:°X„fíãÐq•²EÏ:,ü<Ô;…)òÃúÀáá<ÄìÒêMHß_®9zO¦ƒÂk½Ç@ A—Žò5Name,Width,Height,Weight1,Weight2,Weight3,Weight4,DefenceType1,DefenceType2,DefenceType3,DefenceType4,UnitType1,UnitType2,UnitType3,UnitType4,UnitLevel1,UnitLevel2,UnitLevel3,UnitLevel4,TileType1,TileType2,TileType3,TileType4,TileItemType1,TileItemType2,TileItemType3,TileItemType4
+String,Int,Int,int,int,int,int,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String
+Vanilla3x3,3,3,,,,,,,,,,,,,,,,,,,,,,,,
+Vanilla3x4,3,4,,,,,,,,,,,,,,,,,,,,,,,,
+Vanilla4x4,4,4,,,,,,,,,,,,,,,,,,,,,,,,
+Corners3x3,3,3,10,,10,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,10,,10,,,,,,,,,,,,,,,,,,,,,
+FrontTanky4x4,4,4,3,5,5,3,Special,Special,Special,Special,,,,,,,,,,,,,,,,
+,,,1,5,5,1,RangedTroop,Storage,Storage,RangedTroop,,,,,,,,,,,,,,,,
+,,,2,2,2,2,,Regular,Regular,,,,,,,,,,,,,,,,,
+,,,10,10,10,10,Regular,Regular,Regular,Regular,,,,,,,,,,,,,,,,
+FrontTanky3x3,3,3,3,3,3,,Special,Special,Special,,,,,,,,,,,,,,,,,
+,,,1,5,1,,RangedTroop,Storage,RangedTroop,,,,,,,,,,,,,,,,,
+,,,10,10,10,,Regular,Regular,Regular,,,,,,,,,,,,,,,,,
+Center3x3,3,3,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,10,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,
+Center4x4,4,4,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,10,10,,,,,,,,,,,,,,,,,,,,,
+,,,,10,10,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,
+Corner4x4,4,4,10,,,10,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,10,,,10,,,,,,,,,,,,,,,,,,,,

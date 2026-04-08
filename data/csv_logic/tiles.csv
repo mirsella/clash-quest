@@ -1,0 +1,8 @@
+Sig:j¢‰/~Ä·Sõù˙◊¿—k≥œ)äK%øUΩ†ÚN_Ï·∫êUœ2ÏY˚0≠≈†±k%Ï§÷)GQœõJname,isDefaultTile,execPhase,affectsUnitGroups,operation,operationAmount,operationDelay,operationDelayRandom,modifierType,modifierAmount,modifierTurns,removeAfterOperation,showCounter,baseEffect,activationEffect,mesh,meshScale,meshPitch
+string,boolean,string,string,string,int,int,int,string,int,int,boolean,boolean,string,string,string,int,int
+standard,true,,,,,,,,,,,,,,,,
+quicksand,,betweenattackandfill,ground,KILL,,3,2,,,,true,true,tile_quick_sand,tile_quick_sand_activation,,,
+lava,,afterplayer,ground,DAMAGE,40,,,FIRE,0,2,,,tile_lava,tile_lava_activation,,,
+lavaDmg+,,afterplayer,ground,DAMAGE,80,,,FIRE,0,2,,,tile_lava,tile_lava_activation,,,
+lavaDmg++,,afterplayer,ground,DAMAGE,120,,,FIRE,0,2,,,tile_lava,tile_lava_activation,,,
+blocker,,,#any;-air,BLOCK,,,,,,,,,,,,,
